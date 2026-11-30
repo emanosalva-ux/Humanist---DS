@@ -6,7 +6,7 @@ disable-model-invocation: true
 metadata:
   author: "practicanteux (GreenApps)"
   source: "ds-humanist"
-  version: "1.0.0"
+  version: "1.1.0"
   created: "2026-11-29"
 ---
 
@@ -36,7 +36,13 @@ Si hay cambios sin commitear, detente y pregunta al usuario qué hacer con ellos
 
 ## 3. Documentación: `ds-architect`
 
-Lanza el agente `ds-architect` con la URL (o la lista de elementos aprobados) y pídele que siga su sección «Sincronización con Figma»: comparar, actualizar `tokens/` y `design/`, actualizar `last_synced` y `sync`, y añadir la entrada en `CHANGELOG.md`. Guarda la lista de cambios que devuelva.
+`ds-architect` no aplica ningún cambio sin aprobación, así que este paso tiene dos fases:
+
+1. **Propuesta:** lanza `ds-architect` con la URL (o la lista de elementos elegidos) y pídele solo la propuesta de cambios de su sección «Sincronización con Figma».
+2. **Validación:** muestra la propuesta al usuario y **espera su aprobación**. Puede aprobar todo, una parte o nada.
+3. **Aplicación:** lanza `ds-architect` de nuevo con la lista exacta de cambios aprobados para que los aplique. Si el usuario no aprobó nada, termina aquí.
+
+Guarda la lista de cambios aplicados.
 
 ## 4. Código: `storybook-dev`
 

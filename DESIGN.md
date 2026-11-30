@@ -63,6 +63,16 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 | `ds-architect` | todas | todos | `tokens/`, `decisions/`, `CHANGELOG.md` — es el responsable de mantenerlos |
 | `storybook-dev` | motion, accessibility | `style.md`, `accessibility.md`, `code.md` | `tokens/` |
 
+## Diseñar una funcionalidad
+
+`/disenar <funcionalidad o historia de Eywa> [url de Figma]` encadena los agentes con una pausa de aprobación entre cada paso:
+
+1. `ux-architect`: especificación, a partir de las historias de Eywa.
+2. `ds-architect`: propone lo que falta en el sistema y solo aplica lo que apruebes.
+3. `figma-designer`: diseña en Figma y revisa la accesibilidad.
+
+`ds-architect` nunca edita ni crea nada del sistema de diseño (documentación, tokens o librería de Figma) sin tu aprobación.
+
 ## Sincronización con Figma
 
 Cuando cambies algo en Figma, ejecuta `/sync-figma <url de Figma>`:
