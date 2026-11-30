@@ -19,6 +19,7 @@ design/
 ├── shell/               ← estructura global de la aplicación (navegación, cabeceras, layout)
 ├── templates/           ← plantillas de página completas
 ├── decisions/           ← registro de decisiones (ADR)
+├── element-types.md     ← reglas para decidir si algo es componente, pattern, shell o template
 ├── figma-projects.md    ← cómo se organizan los proyectos y archivos en Figma
 └── _element-template/   ← plantilla para crear un elemento nuevo
 ```

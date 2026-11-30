@@ -18,6 +18,7 @@ Convención de nombres del design system Humanist en Figma y en código. Regla p
 | Documentación | `.DS/Nombre` | `.DS/Header` | no existe |
 
 - El tipo (componente, pattern, shell, template) lo indica la página y la documentación, **no** un prefijo en el nombre. No se usan `CMP/`, `UDL/`, etc.
+- **Excepción:** las piezas que se insertan en un slot desde otros archivos (por ejemplo `Pagination Item`, `Radio Button Item`, `Segmented Button Item`) no llevan `_`, porque tienen que seguir publicadas para poder usarse.
 - Las piezas internas empiezan por `_` para que Figma no las publique en la librería. Se documentan en la anatomía (`style.md`) del componente al que pertenecen.
 - Cada nombre es único en toda la librería. Nada de nombres genéricos (`Row`, `Field`) sin contexto.
 - En código: todos los segmentos unidos en PascalCase, sin espacios ni barras (`Icon Button` → `IconButton`, `Card/KPI Status` → `CardKpiStatus`).
