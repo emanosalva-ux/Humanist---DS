@@ -68,7 +68,7 @@ Nombres que describen la pieza, en minúscula con guiones: `container`, `label`,
 Formato general: `categoría/propiedad/rol/variante`.
 
 - **Sufijo `-event`** en variables semánticas: se refiere a cualquier evento de interacción (hover, focus, mouse enter, pressed…), hasta que se defina otra cosa. Ejemplo: `color/background/action/base-solid-event`.
-- **Espaciado:** las variables `gap/size N` se renombran a `space/…` sin espacios. Formato del número pendiente de decidir (ver `design/decisions/`).
+- **Espaciado:** `space/<paso>`, donde el paso es el mismo número que la primitiva a la que apunta (`scale/<paso>`). Ejemplos: `space/50` = 4 px, `space/100` = 8 px, `space/400` = 32 px. Antes se llamaban `gap/size N`.
 
 - El resto de variables conserva sus nombres actuales por ahora.
 - Las variables solo se renombran. No se eliminan, y crear una nueva requiere aprobación.
