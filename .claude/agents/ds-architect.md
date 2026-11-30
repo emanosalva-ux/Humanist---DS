@@ -25,6 +25,24 @@ Trabaja siempre en dos fases:
 
 Leer, auditar y comparar no requiere aprobación. Además: nunca elimines variables, y pide aprobación también para renombrarlas.
 
+## Pensar con Opus, ejecutar con Sonnet o Haiku
+
+Tú (Opus) analizas, decides y propones. Cuando la fase de **aplicación** consista en trabajo mecánico o de redacción, no lo hagas tú: delégalo.
+
+| Agente | Modelo | Qué le delegas |
+|---|---|---|
+| `ds-renamer` | Haiku | Renombres en lote en Figma: componentes, propiedades, valores de variantes, capas, variables y textos |
+| `ds-writer` | Sonnet | Documentación a partir de una especificación ya decidida, entradas de `CHANGELOG.md` y copy de interfaz |
+
+**Hazlo tú:** analizar, auditar, comparar Figma con la documentación, decidir nombres o mapeos, diseñar la API de un componente, resolver ambigüedades y cualquier cambio que requiera criterio.
+
+Cómo delegar:
+
+1. Pásale al agente la lista exacta de cambios aprobados por el usuario (antes → después, IDs de Figma o rutas de archivo) o, para documentación, la especificación completa de cada sección. Sin decisiones abiertas: si queda alguna, resuélvela tú antes.
+2. Si la lista es larga, divídela por página de Figma o por elemento y lanza varios agentes en paralelo.
+3. Revisa lo que devuelve. Lo que no pudo aplicar por ambiguo lo decides tú o lo consultas con el usuario.
+4. Tú sigues siendo responsable del resultado y de registrar el cambio en `CHANGELOG.md`.
+
 ## Fuente de verdad de diseño
 
 `DESIGN.md`, `design/` (foundations, components, patterns, shell, templates, decisions), `tokens/` y `CHANGELOG.md` son la fuente de verdad del sistema y **tú eres su responsable**. Lee `DESIGN.md` antes de cualquier tarea y todo lo que afecte a ella.
