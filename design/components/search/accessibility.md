@@ -30,7 +30,7 @@ sync: pending-code
 
 - El foco real se queda en el campo; el resultado activo se indica con `aria-activedescendant`.
 - Tras borrar con el botón, el foco vuelve al campo.
-- Indicador de foco: effect style `focus` y borde `color/border/action/primary-event`.
+- Indicador de foco: effect style `focus/ring` y borde `color/border/action/primary-event`.
 
 ## Lectores de pantalla (ARIA)
 

@@ -40,7 +40,7 @@ No tiene hover ni disabled.
 | Estado | Fondo | Texto e icono | Sombra |
 |---|---|---|---|
 | No seleccionado (`selected=false`) | Ninguno (se ve el fondo del contenedor) | `color/text-icon/secondary` | — |
-| Seleccionado (`selected=true`) | `color/background/page` | `color/text-icon/base` | Effect style `shadow/segmented button` |
+| Seleccionado (`selected=true`) | `color/background/page` | `color/text-icon/base` | Effect style `elevation/1` |
 
 Foco: no está definido en Figma (ver accessibility.md).
 
@@ -59,7 +59,7 @@ Foco: no está definido en Figma (ver accessibility.md).
 | Item | Separación icono–texto | `space/50` |
 | Item | Radio | `border/radius/sm` |
 | Item seleccionado | Fondo | `color/background/page` |
-| Item seleccionado | Sombra | `shadow/segmented button` (variables `effects/drop-shadow/soft`, `effects/drop-shadow/blur-size 1`, `effects/drop-shadow/position-size 1`) |
+| Item seleccionado | Sombra | `elevation/1` (variables `effects/shadow/color/subtle`, `effects/shadow/blur/2`, `effects/shadow/offset/2`) |
 | `icon` | Tamaño | `dimension/size 7` |
 | `icon` | Color | Hereda el del texto: `color/text-icon/secondary` / `color/text-icon/base` |
 | `label` | Tipografía | Text style `body/sm/semibold` |

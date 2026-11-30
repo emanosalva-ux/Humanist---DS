@@ -51,7 +51,7 @@ sync: pending-code
 
 ## Tokens por parte
 
-Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `space/150` / `space/100`, gap `space/100`, `border/radius/sm`, `border/width/sm`; texto `body/sm/regular`; iconos `dimension/size 6`; separación campo–menú `space/50`; foco con effect style `focus`.
+Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `space/150` / `space/100`, gap `space/100`, `border/radius/sm`, `border/width/sm`; texto `body/sm/regular`; iconos `dimension/size 6`; separación campo–menú `space/50`; foco con effect style `focus/ring`.
 
 ## Comportamiento técnico
 
