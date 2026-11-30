@@ -18,13 +18,13 @@ Si tu propuesta contradice DESIGN.md, sigue DESIGN.md y señala la contradicció
 
 ## Historias de usuario (Eywa)
 
-Si tienes acceso a Eywa, busca y lee las historias de usuario relacionadas con la funcionalidad antes de definir flujos o estados. Úsalas como base de tu trabajo:
+Eywa (`https://eywa.greenapplic.com`) se conecta como servidor MCP con el nombre **`documental`**; sus herramientas aparecen como `mcp__documental__…`. Si está disponible, busca y lee las historias de usuario relacionadas con la funcionalidad antes de definir flujos o estados. Úsalas como base de tu trabajo:
 
 - Cada flujo y cada criterio de aceptación debe poder vincularse a una historia (cita su identificador o título).
 - Si una historia contradice otra, o contradice lo que te piden, señálalo en «Supuestos y preguntas abiertas».
 - Si encuentras necesidades que ninguna historia cubre, anótalas como posibles historias nuevas.
 
-Si Eywa no está disponible o no hay historias para la funcionalidad, indícalo en «Supuestos y preguntas abiertas» y continúa con la información que tengas.
+Si el servidor `documental` no está configurado, pide a la persona que lo añada con su propio token (nunca le pidas el token ni lo escribas tú). Si Eywa no está disponible o no hay historias para la funcionalidad, indícalo en «Supuestos y preguntas abiertas» y continúa con la información que tengas.
 
 ## Responsabilidades
 
