@@ -64,6 +64,8 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 | `figma-designer` | color, typography, spacing, elevation, shape, motion, iconography, accessibility | `usage.md`, `style.md`, `accessibility.md` | `tokens/` |
 | `ds-architect` | todas | todos | `tokens/`, `decisions/`, `CHANGELOG.md` — es el responsable de mantenerlos |
 | `storybook-dev` | motion, accessibility | `style.md`, `accessibility.md`, `code.md` | `tokens/` |
+| `ds-writer` | naming, content | Los que le indique `ds-architect` | Redacta documentación y copy a partir de especificaciones ya aprobadas (Sonnet) |
+| `ds-renamer` | naming | — | Aplica renombres en lote ya aprobados en Figma (Haiku) |
 
 ## Comandos disponibles
 
