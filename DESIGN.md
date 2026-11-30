@@ -65,7 +65,7 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 
 ## Diseñar una funcionalidad
 
-`/disenar <funcionalidad o historia de Eywa> [url de Figma]` encadena los agentes con una pausa de aprobación entre cada paso:
+`/design-feature <funcionalidad o historia de Eywa> [url de Figma]` encadena los agentes con una pausa de aprobación entre cada paso:
 
 1. `ux-architect`: especificación, a partir de las historias de Eywa.
 2. `ds-architect`: propone lo que falta en el sistema y solo aplica lo que apruebes.
