@@ -58,6 +58,23 @@ Ejemplo: `state=empty-error` → `state=default, filled=false, validation=error`
 - En camelCase: `waitTime`, `lastAttention`, `infoColumn2`.
 - Las booleanas que muestran u ocultan algo empiezan por `show`: `showIcon`, `showNote`.
 - Las propiedades que dependen de otra llevan delante `↳ `: `↳ icon`, `↳ subtitle`.
+- Los slots se nombran en plural según lo que contienen: `items`, `steps`, `pages`, `options`.
+
+### Flechas `↳` y `↴`
+
+| Símbolo | Dónde va | Significado | Ejemplo |
+|---|---|---|---|
+| `↳` | Al inicio del nombre de una **propiedad** | Depende de otra propiedad del mismo componente y va justo debajo de ella en el panel. Solo tiene efecto cuando la propiedad de la que depende está activa | `showIcon` → `↳ icon` |
+| `↴` | Al final del nombre de una **capa** que es una instancia anidada | La capa se expone como *nested instance*: sus propiedades aparecen en una sección aparte del panel de propiedades, debajo de las del componente principal | `field ↴`, `menu ↴` |
+
+`↳` relaciona dos propiedades del **mismo** componente; `↴` indica que hay que entrar a **otro** componente (la instancia anidada) para cambiar sus propiedades.
+
+### Orden en el panel
+
+1. Propiedades de variante.
+2. Propiedades de texto.
+3. Cada booleana `show…` seguida de sus propiedades dependientes `↳ …`.
+4. Slots.
 
 ## 4. Capas
 
@@ -70,6 +87,7 @@ Formato general: `categoría/propiedad/rol/variante`.
 - **Sufijo `-event`** en variables semánticas: se refiere a cualquier evento de interacción (hover, focus, mouse enter, pressed…), hasta que se defina otra cosa. Ejemplo: `color/background/action/base-solid-event`.
 - **Espaciado:** `space/<paso>`, donde el paso es el mismo número que la primitiva a la que apunta (`scale/<paso>`). Ejemplos: `space/50` = 4 px, `space/100` = 8 px, `space/400` = 32 px. Antes se llamaban `gap/size N`.
 
+- **Escalas:** la tipografía usa tallas de camisa (`xsm · sm · md · lg · xlg · 2xlg…`). El resto de valores numéricos usa escala ordinal (`space/<paso>`, `dimension/size N`). Excepciones: `border/radius` y `border/width` usan tallas de camisa porque tienen pocas variantes, y los efectos usan una escala por propiedad (`blur-size N`, `spread-size N`, `position-size N`).
 - El resto de variables conserva sus nombres actuales por ahora.
 - Las variables solo se renombran. No se eliminan, y crear una nueva requiere aprobación.
 

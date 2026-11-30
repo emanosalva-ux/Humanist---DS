@@ -1,11 +1,22 @@
 # Forma
 
-<!-- Pendiente: Radios de borde, grosores de línea -->
+Radios de borde y grosores de línea.
 
 ## Reglas de uso
 
+| Grupo | Valores | Uso |
+|---|---|---|
+| `border/radius/*` | `xsm` · `sm` · `md` · `lg` · `xlg` · `full` | Redondeo de esquinas. `full` = píldora o círculo |
+| `border/width/*` | `sm` · `md` · `lg` · `xlg` | Grosor de bordes, de más fino a más grueso |
+
+- Estos grupos usan **tallas de camisa** y no escala ordinal, porque tienen muy pocas variantes. Es una excepción a la regla de escalas de [naming.md](naming.md).
+- Referencias habituales: campos y botones con `border/radius/sm`; contenedores como menús y la tarjeta principal del shell con `border/radius/md`.
+
 ## Tokens relacionados
 
-<!-- Rutas en tokens/ -->
+Variables de Figma: `semantic` → `border/radius/*`, `border/width/*`. Pendiente de exportar a `tokens/`.
 
 ## Do / Don't
+
+- ✅ Elementos circulares (radio button, avatar, marcadores) con `border/radius/full`.
+- ❌ Radios o grosores con valores fijos en px.
