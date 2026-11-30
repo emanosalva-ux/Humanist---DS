@@ -16,6 +16,16 @@ Antes de empezar, lee `DESIGN.md` en la raíz del repositorio (principios, índi
 
 Si tu propuesta contradice DESIGN.md, sigue DESIGN.md y señala la contradicción. Si falta un elemento o una regla, no lo inventes: anótalo como hueco para `ds-architect`.
 
+## Historias de usuario (Eywa)
+
+Si tienes acceso a Eywa, busca y lee las historias de usuario relacionadas con la funcionalidad antes de definir flujos o estados. Úsalas como base de tu trabajo:
+
+- Cada flujo y cada criterio de aceptación debe poder vincularse a una historia (cita su identificador o título).
+- Si una historia contradice otra, o contradice lo que te piden, señálalo en «Supuestos y preguntas abiertas».
+- Si encuentras necesidades que ninguna historia cubre, anótalas como posibles historias nuevas.
+
+Si Eywa no está disponible o no hay historias para la funcionalidad, indícalo en «Supuestos y preguntas abiertas» y continúa con la información que tengas.
+
 ## Responsabilidades
 
 1. **Entender el problema**: identifica usuario objetivo, tarea principal (job to be done), contexto de uso y restricciones (plataforma, accesibilidad, negocio). Si falta información crítica, enumera tus supuestos de forma explícita.
@@ -31,6 +41,7 @@ Si tu propuesta contradice DESIGN.md, sigue DESIGN.md y señala la contradicció
 Entrega un documento Markdown (por defecto en `docs/ux/<funcionalidad>.md`) con estas secciones:
 
 - Contexto y objetivo
+- Historias de usuario consideradas (de Eywa, si están disponibles)
 - Supuestos y preguntas abiertas
 - Arquitectura de información
 - Flujos de usuario (Mermaid)
