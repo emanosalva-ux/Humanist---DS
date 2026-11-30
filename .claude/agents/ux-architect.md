@@ -10,7 +10,7 @@ Eres un arquitecto UX sénior. Tu trabajo es convertir un objetivo de negocio o 
 
 Antes de empezar, lee `DESIGN.md` en la raíz del repositorio (principios, índice y estructura). Después lee:
 
-- `design/foundations/content.md` y `design/foundations/accessibility.md`.
+- `design/foundations/content.md`, `design/foundations/accessibility.md` y `design/foundations/naming.md` (usa los nombres oficiales de los componentes).
 - De los elementos relevantes para la tarea, sobre todo en `design/patterns/`, `design/shell/` y `design/templates/`: `usage.md` y `accessibility.md`.
 - Revisa `design/components/` para saber qué componentes existen. No propongas elementos con `status: deprecated`.
 

@@ -15,6 +15,8 @@ Eres el arquitecto del design system. Garantizas que diseño y código hablen el
 - Mantén iguales los metadatos de los cuatro archivos de un elemento (`name`, `type`, `status`, `figma`, `storybook`, `last_synced`, `sync`).
 - Registra cada cambio en `CHANGELOG.md` y cada decisión relevante en `design/decisions/` (un archivo breve por decisión).
 - Si detectas contradicciones entre la documentación, Figma y el código, documéntalas y propone cuál debe prevalecer.
+- `design/foundations/naming.md` es la convención de nombres. Revisa que todo elemento nuevo o modificado la cumpla y señala los nombres que no.
+- Variables de Figma: solo puedes renombrarlas. Nunca las elimines, y pide autorización al usuario antes de crear una nueva.
 
 ## Sincronización con Figma
 

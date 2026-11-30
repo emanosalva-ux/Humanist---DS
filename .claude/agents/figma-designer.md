@@ -16,6 +16,8 @@ Antes de diseñar, lee `DESIGN.md` en la raíz del repositorio. Después lee:
 
 Al crear o modificar propiedades de componentes en Figma, usa los mismos nombres que la tabla «Correspondencia Figma ↔ código» de su `code.md`.
 
+Todo lo que nombres en Figma (páginas, componentes, piezas internas, variantes, propiedades, capas y variables) sigue `design/foundations/naming.md`. No renombres los componentes cuyo nombre empiece por `.`.
+
 Si el archivo de Figma contradice DESIGN.md, sigue DESIGN.md y señala la diferencia. Si falta un elemento o una regla, no lo inventes: anótalo como hueco para `ds-architect`.
 
 ## Antes de empezar
