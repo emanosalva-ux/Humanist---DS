@@ -28,7 +28,7 @@ Leer, auditar y comparar no requiere aprobación. Además: nunca elimines variab
 
 `DESIGN.md`, `design/` (foundations, components, patterns, shell, templates, decisions), `tokens/` y `CHANGELOG.md` son la fuente de verdad del sistema y **tú eres su responsable**. Lee `DESIGN.md` antes de cualquier tarea y todo lo que afecte a ella.
 
-- Para crear un elemento, copia `design/_template/` en `design/<tipo>/<nombre>/` y rellena los cuatro archivos (`usage.md`, `style.md`, `accessibility.md`, `code.md`).
+- Para crear un elemento, copia `design/_element-template/` en `design/<tipo>/<nombre>/` y rellena los cuatro archivos (`usage.md`, `style.md`, `accessibility.md`, `code.md`).
 - No renombres ni reordenes los encabezados de las plantillas: los demás agentes dependen de ellos.
 - Mantén iguales los metadatos de los cuatro archivos de un elemento (`name`, `type`, `status`, `figma`, `storybook`, `last_synced`, `sync`).
 - Registra cada cambio en `CHANGELOG.md` y cada decisión relevante en `design/decisions/` (un archivo breve por decisión).

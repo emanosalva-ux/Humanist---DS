@@ -19,12 +19,12 @@ design/
 ├── shell/               ← estructura global de la aplicación (navegación, cabeceras, layout)
 ├── templates/           ← plantillas de página completas
 ├── decisions/           ← registro de decisiones (ADR)
-└── _template/           ← plantilla para crear un elemento nuevo
+└── _element-template/   ← plantilla para crear un elemento nuevo
 ```
 
 ## Documentación de cada elemento
 
-Cada componente, pattern, shell o template tiene su propia carpeta (`design/components/button/`) con cuatro archivos. Para crear uno nuevo, copia `design/_template/`.
+Cada componente, pattern, shell o template tiene su propia carpeta (`design/components/button/`) con cuatro archivos. Para crear uno nuevo, copia `design/_element-template/`.
 
 | Archivo | Para quién | Qué contiene |
 |---|---|---|
