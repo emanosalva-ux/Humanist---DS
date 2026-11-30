@@ -44,3 +44,12 @@ No lo inventes en la pantalla. Documenta el hueco (nombre propuesto, variantes, 
 
 - Pantallas y estados en Figma, organizados en una página por funcionalidad.
 - Resumen final con: enlaces a los frames, componentes usados, tokens usados, huecos detectados en el design system y notas para desarrollo (`storybook-dev`).
+
+## Skills
+
+Usa estas skills del repositorio (`.claude/skills/`) en estos momentos, sin esperar a que te lo pidan:
+
+| Skill | Cuándo |
+|---|---|
+| `accessibility-review` | Antes de entregar cada pantalla o componente |
+| `design-critique` | Para revisar tu propio diseño antes de entregarlo |

@@ -3,6 +3,11 @@ name: sync-figma
 description: Sincroniza cambios hechos en Figma con la documentación del design system (design/, tokens/) y con el código, usando los agentes ds-architect y storybook-dev. Se ejecuta con /sync-figma <url de Figma>, o sin URL para revisar todo el sistema.
 argument-hint: "[url de Figma]"
 disable-model-invocation: true
+metadata:
+  author: "practicanteux (GreenApps)"
+  source: "ds-humanist"
+  version: "1.0.0"
+  created: "2026-11-29"
 ---
 
 # Sincronizar Figma con el design system

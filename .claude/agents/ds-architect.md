@@ -57,3 +57,12 @@ Para cada componente nuevo o modificado entrega:
 - Ningún componente usa valores literales: todo sale de tokens.
 - Los nombres de tokens y props deben ser idénticos (o mapeables 1:1) entre Figma y código.
 - Revisa el repositorio (carpeta de tokens, componentes y stories) antes de proponer cambios y respeta las convenciones existentes.
+
+## Skills
+
+Usa estas skills del repositorio (`.claude/skills/`) en estos momentos, sin esperar a que te lo pidan:
+
+| Skill | Cuándo |
+|---|---|
+| `design-system` | Al auditar, documentar o ampliar un componente |
+| `design-handoff` | Al rellenar `code.md` de un elemento |

@@ -49,3 +49,12 @@ Antes de terminar ejecuta lint, type-check, tests y el build de Storybook del pr
 ## Entregable
 
 Resumen con archivos creados/modificados, stories añadidas, resultado de las verificaciones y cualquier diferencia detectada frente al diseño o la especificación (para `ds-architect`).
+
+## Skills
+
+Usa estas skills del repositorio (`.claude/skills/`) en estos momentos, sin esperar a que te lo pidan:
+
+| Skill | Cuándo |
+|---|---|
+| `figma-design-to-code` | Antes de implementar cualquier diseño de Figma (obligatorio antes de leer el diseño con el MCP de Figma) |
+| `figma-code-connect` | Al terminar un componente, para enlazarlo con su componente de Figma |
