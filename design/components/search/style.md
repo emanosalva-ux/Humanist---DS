@@ -30,8 +30,8 @@ Tres propiedades de variante en Figma: `state` = `default` (por defecto) · `foc
 |---|---|---|---|---|---|---|
 | `state=default, filled=false, open=false` | `color/background/surface-1` | `color/border/caption` | `color/text-icon/placeholder` | `color/text-icon/placeholder` | oculto | — |
 | `state=default, filled=true, open=false` | `color/background/surface-1` | `color/border/caption` | `color/text-icon/base` | `color/text-icon/secondary` | `color/text-icon/secondary` | — |
-| `state=focus, filled=false, open=false` | `color/background/surface-1` | `color/border/action/primary-event` | `color/text-icon/placeholder` | `color/text-icon/secondary` | `color/text-icon/secondary` | effect style `focus` |
-| `state=focus, filled=true, open=true` | igual que focus | igual que focus | `color/text-icon/base` | `color/text-icon/secondary` | `color/text-icon/secondary` | `focus` + menú debajo |
+| `state=focus, filled=false, open=false` | `color/background/surface-1` | `color/border/action/primary-event` | `color/text-icon/placeholder` | `color/text-icon/secondary` | `color/text-icon/secondary` | effect style `focus/ring` |
+| `state=focus, filled=true, open=true` | igual que focus | igual que focus | `color/text-icon/base` | `color/text-icon/secondary` | `color/text-icon/secondary` | `focus/ring` + menú debajo |
 | `state=disabled, filled=false, open=false` | `color/background/disabled` | `color/border/caption` | `color/text-icon/action/on-disabled` | `color/text-icon/action/on-disabled` | oculto | — |
 
 ## Tokens
@@ -49,7 +49,7 @@ Tres propiedades de variante en Figma: `state` = `default` (por defecto) · `foc
 | `menu ↴` | padding / separación | `space/100` / `space/50` |
 | | radio / borde | `border/radius/md` / `border/width/sm` |
 | | fondo / borde | `color/background/raised` / `color/border/base` |
-| | sombra | effect style `shadow/contextual menu` |
+| | sombra | effect style `elevation/2` |
 
 ## Motion y animaciones
 

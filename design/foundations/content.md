@@ -173,7 +173,7 @@ Se escriben siempre igual y, la primera vez que aparecen en una pantalla, tienen
 | CIE-10 | CIE-10 | Clasificación internacional de enfermedades |
 | ADRES | ADRES | Administradora de los recursos del sistema de salud |
 | Sisbén | Sisbén | Sistema de identificación de potenciales beneficiarios |
-| RDA | RDA | *(pendiente de definir)* |
+| RDA | RDA | Resumen digital de atención: documento electrónico estandarizado con los datos clínicos más importantes de una atención (consulta, urgencia u hospitalización), que se comparte en el sistema de interoperabilidad de la historia clínica electrónica |
 | RETHUS | RETHUS | Registro único nacional del talento humano en salud |
 
 ## Tokens relacionados

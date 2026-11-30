@@ -24,7 +24,7 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
   - Dibuja un borde `color/border/action/primary-event` de `border/width/sm`, separado 4 px del elemento por todos los lados, que se estira con el contenido.
   - Variante `radius` = `4` · `8` · `12` · `16` (radio del anillo), según el radio del elemento.
 - En código, el indicador de foco reproduce el mismo anillo (`:focus-visible`).
-- El effect style `focus` solo lo usan componentes concretos que lo tienen definido (por ejemplo, los campos de texto en estado `focus`); no es la regla general.
+- El effect style `focus/ring` solo lo usan componentes concretos que lo tienen definido (por ejemplo, los campos de texto en estado `focus`); no es la regla general.
 
 ### 3. Tamaño del área interactiva
 
@@ -70,7 +70,7 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
 ## Tokens relacionados
 
 - Foco: componente `Focus Ring`, `color/border/action/primary-event`, `border/width/sm`, `border/radius/*`.
-- Effect style `focus` (solo en componentes concretos).
+- Effect style `focus/ring` (solo en componentes concretos).
 - `opacity/disabled`, `color/text-icon/*`.
 
 ## Do / Don't

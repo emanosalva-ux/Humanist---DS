@@ -2,6 +2,8 @@
 name: ds-help
 description: Muestra un resumen de los comandos y agentes disponibles en ds-humanist, con para qué sirve cada uno y cómo se usa. Úsalo cuando el usuario ejecute /ds-help o pregunte qué comandos o agentes hay en el design system.
 argument-hint: "[comando o agente concreto]"
+model: haiku
+effort: low
 metadata:
   author: "practicanteux (GreenApps)"
   source: "ds-humanist"

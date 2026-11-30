@@ -2,7 +2,15 @@
 
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
+## 2026-12-01
+- **Figma: convención de nombres aplicada a toda la librería** — Sin prefijos `CMP/`, `UDL/`, `PAT/` en 31 páginas; piezas internas con `_` (las que van en slots o se exponen con ↴ siguen publicadas); propiedades en camelCase; `state` separado en `selected`, `filled`, `validation`, `open` o `progress` donde mezclaba conceptos; valores en kebab-case y `true`/`false`. Instancias verificadas en cada página. Sin publicar; quedan decisiones abiertas sobre nombres ambiguos.
+- **foundations/content** — Añadido el significado de RDA.
+- **foundations/color** — Sincronizada con Figma: `text-icon/action/disabled` y `on-disabled` en el grupo `action`; tokens reales de `background/action`; fondos de feedback suaves y sólidos (incluido `info`); `on-<estado>` va sobre el fondo sólido; `background/page-2` (fondo del frame del UI Shell; renombrada desde `page 2`); pasos `neutral/750`, `850`, `1000`; nota de superficies en Dark; `on-primary`.
+- **Figma: `chart/primary-active`** — Vuelve a apuntar a `color/primary/500` en Light y Dark (antes apuntaba a `background/accent/primary-solid`). Sin publicar.
+- **Figma: primitivos `o-500` / `o-600` eliminados** — Por decisión del usuario se eliminan las variables `color/<tono>/o-500` y `o-600` (ninguna otra variable las referenciaba). Sin publicar.
+
 ## 2026-11-30
+- **Figma: elevación renombrada** — Effect styles por nivel en lugar de por componente: `shadow/segmented button` → `elevation/1`, `shadow/contextual menu` → `elevation/2`, `shadow/toast` → `elevation/3`, `shadow/drawer` → `elevation/3-left`, `shadow/modal` → `elevation/4`, `focus` → `focus/ring`, con descripción de uso. 20 variables `effects/drop-shadow/*` pasan a `effects/shadow/<blur|spread|offset>/<valor en px>` y `effects/shadow/color/<subtle|default|strong|focus>`. Valores y vínculos sin cambios. `foundations/elevation` documenta la convención; actualizadas las referencias en `search`, `segmented-button` y `foundations/accessibility`. Sin publicar.
 - **components/scrollbar, search, segmented-button, pagination, radio-button** — Documentación nueva (4 archivos cada uno, `status: draft`, `sync: pending-code`).
 - **Figma: convención aplicada en ScrollBar, Search, Segmented Button, Pagination y Radio Button** — Sin prefijos `CMP/`/`UDL/`; items de slot publicados sin `_` (`Pagination Item`, `Radio Button Item`, `Segmented Button Item`); `_Radio Button Control` como pieza interna; `state` separado en `selected`, `filled`, `open` o `validation` según el caso; propiedades en camelCase (`showIcon`, `showSummary`, `showMandatory`, `showInfo`); capas renombradas; descripciones de uso añadidas. ScrollBar: `minHeight` del thumb vertical vinculado a `dimension/size 8`. Instancias verificadas. Sin publicar.
 - **design/element-types.md** — Reglas para clasificar un elemento como componente, pattern, shell o template.

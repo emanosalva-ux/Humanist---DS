@@ -17,7 +17,7 @@ Los colores se organizan en dos niveles: **primitivos** (paleta cruda) y **semá
 
 ### Primitivos: `color/<tono>/<50–950>`
 
-Paleta: `primary` (marca), `neutral` (grises de la UI, incluye el paso `75`), `red`, `orange`, `amber`, `yellow`, `lime`, `green`, `emerald`, `teal`, `cyan`, `sky`, `blue`, `indigo`, `violet`, `purple`, `fuchsia`, `pink`, `rose`. Número más bajo = más claro.
+Paleta: `primary` (marca), `neutral` (grises de la UI; además de la escala estándar incluye los pasos `75`, `750`, `850` y `1000`, que se usan sobre todo para superficies en modo Dark), `red`, `orange`, `amber`, `yellow`, `lime`, `green`, `emerald`, `teal`, `cyan`, `sky`, `blue`, `indigo`, `violet`, `purple`, `fuchsia`, `pink`, `rose`. Número más bajo = más claro.
 
 ### Vocabulario de grupos semánticos
 
@@ -49,19 +49,23 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 
 | Subgrupo | Uso |
 |---|---|
-| `page`, `surface-1`, `surface-2`, `raised`, `disabled`, `overlay` | `page` = lienzo; `surface-1/2` = capas de contenido; `raised` = elementos elevados (modales, menús); `overlay` = velo detrás de modales y drawers; `disabled` = controles deshabilitados |
+| `page`, `page-2`, `surface-1`, `surface-2`, `raised`, `disabled`, `overlay` | `page` = lienzo; `page-2` = solo para el fondo del frame del UI Shell; `surface-1/2` = capas de contenido; `raised` = elementos elevados (modales, menús); `overlay` = velo detrás de modales y drawers; `disabled` = controles deshabilitados |
 | `accent/<color>` · `-solid` · `-alpha` | Fondos de categoría: suave, fuerte o translúcido |
-| `feedback/<estado>` · `-solid` | Alertas, toasts y banners |
-| `action/*` | Botones y controles: `base-solid` (CTA principal), `primary`, `secondary`, `destructive`, cada uno con `-event` y variantes `-small` |
+| `feedback/<estado>` | Fondo suave de alertas, toasts y banners: `success`, `warning`, `error`, `info` |
+| `feedback/<estado>-solid` | Fondo fuerte del estado: `success-solid`, `warning-solid`, `error-solid`, `info-solid` |
+| `action/*` | Botones y controles. `base-solid` (CTA principal) y `base-solid-event`; `primary-event` y `primary-small-event`; `secondary-event`, `secondary-small` y `secondary-small-event`; `destructive` y `destructive-event`. Los botones `primary` y `secondary` no tienen fondo en reposo: solo existe su token `-event` |
+
+**Modo Dark:** las superficies se invierten. En Dark, `page` usa `neutral/850`, `surface-1` usa `neutral/800` y `surface-2` usa `neutral/750`.
 
 ### `color/text-icon/*` (textos e iconos comparten token)
 
 | Subgrupo | Uso |
 |---|---|
-| raíz | Jerarquía de lectura: `heading` > `base` > `secondary` > `caption-1` > `caption-2`; además `placeholder`, `disabled`, `on-disabled` |
-| `feedback/<estado>` · `feedback/on-<estado>` | Mensajes de estado sobre fondo neutro · texto sobre `background/feedback/<estado>` |
-| `accent/<color>` · `accent/on-<color>` | Texto de categoría · texto sobre fondo de acento sólido |
-| `action/*` | `on-base`, `base`, `primary`, `primary-event`, `link`, `destructive` |
+| raíz | Jerarquía de lectura: `heading` > `base` > `secondary` > `caption-1` > `caption-2`; además `placeholder` |
+| `feedback/<estado>` | Mensajes de estado sobre fondo neutro: `success`, `warning`, `error`, `info` |
+| `feedback/on-<estado>` | Texto sobre el fondo **sólido** del estado (`background/feedback/<estado>-solid`) |
+| `accent/<color>` · `accent/on-<color>` | Texto de categoría · texto sobre fondo de acento sólido (`on-primary`, `on-green`…) |
+| `action/*` | `on-base`, `base`, `primary`, `primary-event`, `link`, `destructive`, `disabled` (texto de controles deshabilitados) y `on-disabled` (texto sobre `background/disabled`) |
 | `on-color/*` | `base`, `secondary`, `caption` sobre fondos oscuros o de marca |
 
 ### `color/border/*`
