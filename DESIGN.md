@@ -63,6 +63,10 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 | `ds-architect` | todas | todos | `tokens/`, `decisions/`, `CHANGELOG.md` — es el responsable de mantenerlos |
 | `storybook-dev` | motion, accessibility | `style.md`, `accessibility.md`, `code.md` | `tokens/` |
 
+## Comandos disponibles
+
+Ejecuta `/ds-help` para ver un resumen actualizado de los comandos y agentes del repositorio, o `/ds-help <comando o agente>` para ver el detalle de uno.
+
 ## Diseñar una funcionalidad
 
 `/design-feature <funcionalidad o historia de Eywa> [url de Figma]` encadena los agentes con una pausa de aprobación entre cada paso:

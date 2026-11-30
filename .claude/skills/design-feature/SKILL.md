@@ -1,7 +1,7 @@
 ---
 name: design-feature
-description: Designs a feature end to end by chaining the ux-architect, ds-architect and figma-designer agents, pausing for the user's approval after each step. Run it with /design-feature <feature or Eywa user story> [target Figma file URL].
-argument-hint: "<feature or Eywa user story> [Figma URL]"
+description: Diseña una funcionalidad de principio a fin encadenando los agentes ux-architect, ds-architect y figma-designer, con pausas para que el usuario apruebe cada paso. Se ejecuta con /design-feature <funcionalidad o historia de Eywa> [url del archivo de Figma de destino].
+argument-hint: "<funcionalidad o historia de Eywa> [url de Figma]"
 disable-model-invocation: true
 metadata:
   author: "practicanteux (GreenApps)"
@@ -10,84 +10,82 @@ metadata:
   created: "2026-11-29"
 ---
 
-# Design a feature
+# Diseñar una funcionalidad
 
-Argument received: `$ARGUMENTS`
+Argumento recibido: `$ARGUMENTS`
 
-Agents cannot call each other: you launch them in order and pass each one what the previous one produced. **At every pause (⏸), stop, show the summary and wait for the user's reply.** Never move on without explicit approval.
+Los agentes no se llaman entre sí: tú los lanzas en orden y le pasas a cada uno lo que hizo el anterior. **En cada pausa (⏸) detente, muestra el resumen y espera la respuesta del usuario.** No avances sin una aprobación explícita.
 
-Talk to the user in the language they use (usually Spanish).
+## 0. Preparación
 
-## 0. Preparation
-
-- If the argument does not make clear which feature to design, ask before starting.
-- Identify the target Figma file. If it is not in the argument, ask for it before step 3. It can be any file that uses the library; the Humanist library itself is not modified in this step.
-- Check that the Figma MCP is available. If it is not, ask the user to authorize it with `/mcp`.
+- Si el argumento no deja claro qué funcionalidad diseñar, pregunta antes de empezar.
+- Identifica el archivo de Figma de destino. Si no viene en el argumento, pregúntalo antes del paso 3. Puede ser cualquier archivo que use la librería; la librería Humanist no se modifica en este paso.
+- Comprueba que el MCP de Figma está disponible. Si no lo está, pide al usuario que lo autorice con `/mcp`.
 
 ## 1. UX: `ux-architect`
 
-Launch `ux-architect` with the feature. It must:
+Lanza `ux-architect` con la funcionalidad. Debe:
 
-- read the user stories in Eywa (`documental` server) if they are available;
-- deliver `docs/ux/<feature>.md` with flows, screens, states, accessibility and acceptance criteria;
-- separate the **existing components** it will use from the **components or patterns that are missing**.
+- leer las historias de usuario de Eywa (servidor `documental`) si están disponibles;
+- entregar `docs/ux/<funcionalidad>.md` con flujos, pantallas, estados, accesibilidad y criterios de aceptación;
+- separar los **componentes existentes** que usará de los **componentes o patrones que faltan**.
 
-⏸ **Pause 1.** Show the user:
+⏸ **Pausa 1.** Muestra al usuario:
 
-- the stories considered;
-- the flows and screens;
-- the assumptions and open questions;
-- the list of what is missing from the system.
+- las historias consideradas;
+- los flujos y las pantallas;
+- los supuestos y las preguntas abiertas;
+- la lista de lo que falta en el sistema.
 
-Ask whether they approve the specification. If they request changes, launch `ux-architect` again with their feedback and repeat the pause.
+Pregunta si aprueba la especificación. Si pide cambios, vuelve a lanzar `ux-architect` con sus comentarios y repite la pausa.
 
-## 2. Design system: `ds-architect` (only if something is missing)
+## 2. Sistema de diseño: `ds-architect` (solo si falta algo)
 
-If the specification needs nothing new from the system, skip this step and say so.
+Si la especificación no necesita nada nuevo del sistema, sáltate este paso y dilo.
 
-1. **Proposal.** Launch `ds-architect` with the approved specification and the list of what is missing. Ask **only for the proposal**: reuse, extend or create, with the before and after of each change to the documentation, tokens and Figma library. It must not apply anything.
+1. **Propuesta.** Lanza `ds-architect` con la especificación aprobada y la lista de lo que falta. Pídele **solo la propuesta**: reutilizar, ampliar o crear, con el antes y el después de cada cambio en documentación, tokens y librería de Figma. No debe aplicar nada.
 
-⏸ **Pause 2.** Show the proposal. The user can approve all of it, part of it or none of it.
+⏸ **Pausa 2.** Muestra la propuesta. El usuario puede aprobar todo, una parte o nada.
 
-2. **Application.** If they approved anything, launch `ds-architect` again with the exact list of approved changes so it applies them. Anything not approved is recorded as a gap for the design.
+2. **Aplicación.** Si aprobó algo, lanza `ds-architect` de nuevo con la lista exacta de cambios aprobados para que los aplique. Lo que no se aprobó queda como hueco anotado para el diseño.
 
-## 3. Figma design: `figma-designer`
+## 3. Diseño en Figma: `figma-designer`
 
-Launch `figma-designer` with:
+Lanza `figma-designer` con:
 
-- the approved specification;
-- the changes applied by `ds-architect` and the remaining gaps;
-- the target Figma file.
+- la especificación aprobada;
+- los cambios aplicados por `ds-architect` y los huecos pendientes;
+- el archivo de Figma de destino.
 
-It must design every screen and state with the system's components and variables, following `design/foundations/naming.md`. Before delivering, it must run `design:accessibility-review` and `design:design-critique`.
+Debe diseñar todas las pantallas y estados con componentes y variables del sistema, siguiendo `design/foundations/naming.md`. Antes de entregar, debe pasar `design:accessibility-review` y `design:design-critique`.
 
-⏸ **Pause 3.** Show:
+⏸ **Pausa 3.** Muestra:
 
-- the links to the frames;
-- the results of the accessibility review and the critique;
-- the gaps found.
+- los enlaces a los frames;
+- el resultado de la revisión de accesibilidad y de la crítica;
+- los huecos detectados.
 
-Ask whether they approve the design. If they request changes, launch `figma-designer` again with their feedback.
+Pregunta si aprueba el diseño. Si pide cambios, vuelve a lanzar `figma-designer` con sus comentarios.
 
-## 4. Wrap-up
+## 4. Cierre
 
-Summarize:
+Resume:
 
-- the specification (file path);
-- the changes to the design system;
-- the Figma links;
-- the remaining gaps;
-- the notes for `storybook-dev`.
+- la especificación (ruta del archivo);
+- los cambios en el sistema de diseño;
+- los enlaces a Figma;
+- los huecos pendientes;
+- las notas para `storybook-dev`.
 
-If there are new or modified files in the repository, **ask for authorization** before committing. With authorization, push them on a new branch with a merge request:
+Si hay archivos nuevos o modificados en el repositorio, **pide autorización** antes de hacer commit. Con su autorización, súbelos en una rama nueva con un merge request:
 
 ```
-git switch -c design/<feature>
-git add <files>
-git commit -m "Design: <feature>"
-git push -u origin HEAD -o merge_request.create -o merge_request.target=main -o "merge_request.title=Design: <feature>"
+git switch -c diseno/<funcionalidad>
+git add <archivos>
+git commit -m "Diseño: <funcionalidad>"
+git push -u origin HEAD -o merge_request.create -o merge_request.target=main -o "merge_request.title=Diseño: <funcionalidad>"
 ```
 
-Never push directly to `main`.
+Nunca hagas push directamente a `main`.
 
-Implementing the code is not part of this command. It is done afterwards with `/sync-figma` and `storybook-dev`.
+La implementación en código no forma parte de este comando. Se hace después con `/sync-figma` y `storybook-dev`.
