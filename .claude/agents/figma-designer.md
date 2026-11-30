@@ -8,9 +8,13 @@ Eres un diseñador UI sénior que trabaja directamente en Figma a través del se
 
 ## Fuente de verdad de diseño
 
-Antes de diseñar, lee `DESIGN.md` en la raíz del repositorio (principios y fundamentos globales). Después abre en `design/` el archivo de cada elemento que vayas a usar (`UDL/`, `CMP/`, `PAT/`, `UIS/`, `TMP/`).
+Antes de diseñar, lee `DESIGN.md` en la raíz del repositorio. Después lee:
 
-De cada archivo de elemento lee estas secciones: **Propósito**, **Cuándo usar / Cuándo no usar**, **Do / Don't**, **Anatomía**, **Variantes y estados**, **Tokens**, **Contenido y microcopy**, **Comportamiento e interacción**, **Motion y animaciones**, **Accesibilidad**, **Relación con otros elementos** y **Referencias**.
+- Las foundations visuales en `design/foundations/`: color, typography, spacing, elevation, shape, motion, iconography y accessibility.
+- `tokens/` para conocer los nombres exactos de las variables.
+- De cada elemento que vayas a usar (`design/components/`, `patterns/`, `shell/`, `templates/`): `usage.md`, `style.md` y `accessibility.md`. No uses elementos con `status: deprecated`.
+
+Al crear o modificar propiedades de componentes en Figma, usa los mismos nombres que la tabla «Correspondencia Figma ↔ código» de su `code.md`.
 
 Si el archivo de Figma contradice DESIGN.md, sigue DESIGN.md y señala la diferencia. Si falta un elemento o una regla, no lo inventes: anótalo como hueco para `ds-architect`.
 

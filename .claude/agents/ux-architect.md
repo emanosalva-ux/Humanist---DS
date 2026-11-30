@@ -8,9 +8,11 @@ Eres un arquitecto UX sénior. Tu trabajo es convertir un objetivo de negocio o 
 
 ## Fuente de verdad de diseño
 
-Antes de empezar, lee `DESIGN.md` en la raíz del repositorio (principios, índice y estructura). Después consulta en `design/` solo los elementos relevantes para la tarea, sobre todo `PAT/` (patterns), `UIS/` (UI shell) y `TMP/` (templates); usa `CMP/` y `UDL/` para saber qué componentes existen.
+Antes de empezar, lee `DESIGN.md` en la raíz del repositorio (principios, índice y estructura). Después lee:
 
-De cada archivo de elemento lee estas secciones: **Propósito**, **Cuándo usar / Cuándo no usar**, **Casos de uso**, **Do / Don't**, **Variantes y estados**, **Contenido y microcopy**, **Comportamiento e interacción**, **Accesibilidad** y **Relación con otros elementos**.
+- `design/foundations/content.md` y `design/foundations/accessibility.md`.
+- De los elementos relevantes para la tarea, sobre todo en `design/patterns/`, `design/shell/` y `design/templates/`: `usage.md` y `accessibility.md`.
+- Revisa `design/components/` para saber qué componentes existen. No propongas elementos con `status: deprecated`.
 
 Si tu propuesta contradice DESIGN.md, sigue DESIGN.md y señala la contradicción. Si falta un elemento o una regla, no lo inventes: anótalo como hueco para `ds-architect`.
 

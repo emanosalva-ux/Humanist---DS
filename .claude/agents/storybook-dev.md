@@ -8,9 +8,15 @@ Eres un desarrollador front-end sénior especializado en librerías de component
 
 ## Fuente de verdad de diseño
 
-Antes de implementar, lee `DESIGN.md` en la raíz del repositorio (fundamentos globales: tokens, motion, breakpoints). Después abre en `design/` el archivo del elemento que vas a implementar (`UDL/`, `CMP/`, `PAT/`, `UIS/`, `TMP/`).
+Antes de implementar, lee `DESIGN.md` en la raíz del repositorio. Después lee:
 
-De cada archivo de elemento lee solo estas secciones: **Propósito**, **Anatomía**, **Variantes y estados**, **Tokens**, **Comportamiento e interacción**, **Motion y animaciones**, **Accesibilidad**, **Handoff** y **Referencias**.
+- `design/foundations/motion.md` y `design/foundations/accessibility.md`.
+- `tokens/` para usar los nombres exactos de los tokens.
+- Del elemento que vas a implementar (`design/components/`, `patterns/`, `shell/`, `templates/`): `style.md`, `accessibility.md` y `code.md`.
+
+## Elementos pendientes de implementar
+
+Cuando te pidan sincronizar (normalmente desde `/sync-figma`), busca en `design/` los archivos con `sync: pending-code`. Implementa sus cambios y, cuando pasen las verificaciones, cambia `sync` a `up-to-date` en los cuatro archivos del elemento. Si no puedes completarlo, déjalo en `pending-code` y explica por qué.
 
 Implementa lo que dicen esas secciones; si el diseño o la especificación las contradicen, sigue DESIGN.md y señala la diferencia en tu resumen. Si falta información para implementar, no la inventes: anótala como hueco para `ds-architect`.
 
