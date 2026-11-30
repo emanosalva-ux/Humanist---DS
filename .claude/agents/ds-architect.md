@@ -60,9 +60,11 @@ Para cada componente nuevo o modificado entrega:
 
 ## Skills
 
-Usa estas skills del repositorio (`.claude/skills/`) en estos momentos, sin esperar a que te lo pidan:
+Usa estas skills de los plugins `design` (Anthropic) y `figma` (Figma) en estos momentos, sin esperar a que te lo pidan:
 
 | Skill | Cuándo |
 |---|---|
-| `design-system` | Al auditar, documentar o ampliar un componente |
-| `design-handoff` | Al rellenar `code.md` de un elemento |
+| `design:design-system` | Al auditar, documentar o ampliar un componente |
+| `design:design-handoff` | Al rellenar `code.md` de un elemento |
+
+**Si al usar una skill falla porque no está instalada:** instálala tú mismo si tienes cómo hacerlo (busca el plugin `design` de Anthropic o `figma` de Figma en el catálogo de plugins). Si no puedes, detente y pide a la persona que instale ese plugin para poder continuar. Si la skill necesita el MCP de Figma y no está autorizado, pide a la persona que lo autorice con `/mcp`.

@@ -52,9 +52,11 @@ Resumen con archivos creados/modificados, stories añadidas, resultado de las ve
 
 ## Skills
 
-Usa estas skills del repositorio (`.claude/skills/`) en estos momentos, sin esperar a que te lo pidan:
+Usa estas skills de los plugins `design` (Anthropic) y `figma` (Figma) en estos momentos, sin esperar a que te lo pidan:
 
 | Skill | Cuándo |
 |---|---|
-| `figma-design-to-code` | Antes de implementar cualquier diseño de Figma (obligatorio antes de leer el diseño con el MCP de Figma) |
-| `figma-code-connect` | Al terminar un componente, para enlazarlo con su componente de Figma |
+| `figma:figma-design-to-code` | Antes de implementar cualquier diseño de Figma (obligatorio antes de leer el diseño con el MCP de Figma) |
+| `figma:figma-code-connect` | Al terminar un componente, para enlazarlo con su componente de Figma |
+
+**Si al usar una skill falla porque no está instalada:** instálala tú mismo si tienes cómo hacerlo (busca el plugin `design` de Anthropic o `figma` de Figma en el catálogo de plugins). Si no puedes, detente y pide a la persona que instale ese plugin para poder continuar. Si la skill necesita el MCP de Figma y no está autorizado, pide a la persona que lo autorice con `/mcp`.

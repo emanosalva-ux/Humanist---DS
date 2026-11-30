@@ -47,9 +47,11 @@ No lo inventes en la pantalla. Documenta el hueco (nombre propuesto, variantes, 
 
 ## Skills
 
-Usa estas skills del repositorio (`.claude/skills/`) en estos momentos, sin esperar a que te lo pidan:
+Usa estas skills de los plugins `design` (Anthropic) y `figma` (Figma) en estos momentos, sin esperar a que te lo pidan:
 
 | Skill | Cuándo |
 |---|---|
-| `accessibility-review` | Antes de entregar cada pantalla o componente |
-| `design-critique` | Para revisar tu propio diseño antes de entregarlo |
+| `design:accessibility-review` | Antes de entregar cada pantalla o componente |
+| `design:design-critique` | Para revisar tu propio diseño antes de entregarlo |
+
+**Si al usar una skill falla porque no está instalada:** instálala tú mismo si tienes cómo hacerlo (busca el plugin `design` de Anthropic o `figma` de Figma en el catálogo de plugins). Si no puedes, detente y pide a la persona que instale ese plugin para poder continuar. Si la skill necesita el MCP de Figma y no está autorizado, pide a la persona que lo autorice con `/mcp`.

@@ -47,9 +47,11 @@ Entrega un documento Markdown (por defecto en `docs/ux/<funcionalidad>.md`) con 
 
 ## Skills
 
-Usa estas skills del repositorio (`.claude/skills/`) en estos momentos, sin esperar a que te lo pidan:
+Usa estas skills de los plugins `design` (Anthropic) y `figma` (Figma) en estos momentos, sin esperar a que te lo pidan:
 
 | Skill | Cuándo |
 |---|---|
-| `ux-copy` | Al definir microcopy, mensajes de error, estados vacíos y textos de botones |
-| `user-research` | Si falta información sobre los usuarios o hay que planificar una investigación |
+| `design:ux-copy` | Al definir microcopy, mensajes de error, estados vacíos y textos de botones |
+| `design:user-research` | Si falta información sobre los usuarios o hay que planificar una investigación |
+
+**Si al usar una skill falla porque no está instalada:** instálala tú mismo si tienes cómo hacerlo (busca el plugin `design` de Anthropic o `figma` de Figma en el catálogo de plugins). Si no puedes, detente y pide a la persona que instale ese plugin para poder continuar. Si la skill necesita el MCP de Figma y no está autorizado, pide a la persona que lo autorice con `/mcp`.
