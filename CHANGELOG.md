@@ -3,6 +3,13 @@
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
 ## 2026-11-30
+- **components/scrollbar, search, segmented-button, pagination, radio-button** — Documentación nueva (4 archivos cada uno, `status: draft`, `sync: pending-code`).
+- **Figma: convención aplicada en ScrollBar, Search, Segmented Button, Pagination y Radio Button** — Sin prefijos `CMP/`/`UDL/`; items de slot publicados sin `_` (`Pagination Item`, `Radio Button Item`, `Segmented Button Item`); `_Radio Button Control` como pieza interna; `state` separado en `selected`, `filled`, `open` o `validation` según el caso; propiedades en camelCase (`showIcon`, `showSummary`, `showMandatory`, `showInfo`); capas renombradas; descripciones de uso añadidas. ScrollBar: `minHeight` del thumb vertical vinculado a `dimension/size 8`. Instancias verificadas. Sin publicar.
+- **design/element-types.md** — Reglas para clasificar un elemento como componente, pattern, shell o template.
+- **Nomenclatura** — Excepción: las piezas que se insertan en slots no llevan `_`.
+- **foundations/content** — Documentada: tono, trato (tú), mayúsculas en estilo oración, botones, etiquetas y helpers, errores, estados vacíos y toasts, formatos (DD/MM/AAAA, 24 h, 1.234,56) y puntuación. Glosario de terminología, estados y siglas construido con la auditoría de textos de EP-02, EP-03, EP-05 y EP-06. Reglas de botones (Nuevo, Agregar, Guardar, Guardar cambios, excepción del split button) y de navegación (Volver, Atrás/Siguiente, Anterior/Siguiente). Formatos de hora (H:MM), porcentaje, moneda, cifras abreviadas, rangos y documento.
+- **foundations/accessibility** — Documentada: WCAG 2.2 AA, contraste, foco visible con Focus Ring, área mínima de 24 × 24 px, teclado, color, zoom, lectores de pantalla, movimiento reducido y verificación.
+- **Figma: nuevo componente Focus Ring** (página `🔗 Focus Ring`) — Anillo de foco que envuelve un elemento interactivo (`content`, intercambio de instancia con 23 componentes preferidos) a 4 px, con `color/border/action/primary-event` y `border/width/sm`. Variante `radius` = 4 · 8 · 12 · 16, vinculada a `border/radius/xsm…lg`. Sin publicar.
 - **Foundations** — Documentadas `color`, `spacing` (incluye anchos de pantalla y de contenido), `shape`, `typography`, `elevation` e `iconography`. `motion` queda con la animación del sidebar pendiente de definir.
 - **Nomenclatura** — `naming.md` añade la flecha `↴` para instancias anidadas, slots en plural, orden de propiedades en el panel y convención de escalas con sus excepciones.
 - **design/figma-projects.md** — Nueva guía de la estructura de proyectos, archivos, páginas y lienzo en Figma.
