@@ -23,6 +23,7 @@ Esta skill **se salta la revisión por merge request**. Úsala solo para cambios
 3. **Commit:** `git add -A` y un mensaje en español, en imperativo, primera línea de menos de 72 caracteres y viñetas si hay varios cambios. Termina con la línea de coautoría que indique la sesión.
 4. **Sube la rama** (`git push -u origin <rama>`) para que quede registro.
 5. **Fusiona en main:** cambia a `main`, `git merge --no-ff <rama> -m "Merge branch '<rama>' into 'main'"` y `git push origin main`. Si el push a `main` es rechazado (rama protegida o main avanzó), no fuerces nada: avisa y ofrece usar `/git-mr`.
-6. Devuelve en pocas líneas: hash del commit y del merge, rama usada y archivos incluidos.
+6. **Borra la rama usada**, ya fusionada: `git branch -d <rama>` y `git push origin --delete <rama>`. Hazlo solo si el push a `main` fue bien.
+7. Devuelve en pocas líneas: hash del commit y del merge, rama usada (ya borrada) y archivos incluidos.
 
 Nunca uses `--force`, `reset --hard` ni reescribas historia.
