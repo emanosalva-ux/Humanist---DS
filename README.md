@@ -17,6 +17,12 @@ Documentación, tokens y reglas del design system Humanist de GreenApps. Es la f
 | `tokens/` | Valores de los tokens (JSON, estándar DTCG) |
 | `.claude/` | Agentes y comandos de Claude Code |
 
+## Personas encargadas
+
+| Nombre | Rol | Contacto |
+|---|---|---|
+| Esteban Manosalva | Diseñador UX/UI | emanosalva@greenapplic.com |
+
 ## Cómo empezar
 
 1. Clona el repositorio:

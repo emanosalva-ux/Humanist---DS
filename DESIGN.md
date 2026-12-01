@@ -66,6 +66,7 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 | `storybook-dev` | motion, accessibility | `style.md`, `accessibility.md`, `code.md` | `tokens/` |
 | `ds-writer` | naming, content | Los que le indique `ds-architect` | Redacta documentación y copy a partir de especificaciones ya aprobadas (Sonnet) |
 | `ds-renamer` | naming | — | Aplica renombres en lote ya aprobados en Figma (Haiku) |
+| `eywa-reader` | — | — | Resume para `ux-architect` las historias de usuario de Eywa (Haiku) |
 
 ## Comandos disponibles
 
