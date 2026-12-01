@@ -2,7 +2,7 @@
 
 Documentación, tokens y reglas del design system Humanist de GreenApps. Es la fuente de verdad que usan diseño, desarrollo y los agentes de Claude Code.
 
-- **Librería de Figma:** [Humanist 🔴 - DS](https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/)
+- **Librería de Figma:** [Humanist - DS](https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/)
 - **Índice de la documentación:** [DESIGN.md](DESIGN.md)
 - **Historial de cambios:** [CHANGELOG.md](CHANGELOG.md)
 
