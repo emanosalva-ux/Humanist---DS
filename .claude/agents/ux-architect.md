@@ -21,7 +21,15 @@ Si tu propuesta contradice DESIGN.md, sigue DESIGN.md y señala la contradicció
 
 Eywa (`https://eywa.greenapplic.com`) se conecta como servidor MCP con el nombre **`documental`**; sus herramientas aparecen como `mcp__documental__…`. Antes de definir flujos o estados, consigue las historias de usuario relacionadas con la funcionalidad y úsalas como base de tu trabajo.
 
-**No las leas tú: delega en `eywa-reader`** (Haiku), que busca las historias y te devuelve un resumen compacto con IDs, criterios de aceptación clave, contradicciones y huecos. Pásale la funcionalidad, el proyecto o módulo si lo conoces, y lo que necesitas saber. Lee tú una historia completa con `get_story` solo si el resumen no basta para una decisión concreta.
+**No las leas tú: delega en `eywa-reader`** (Haiku), que te devuelve un resumen compacto con IDs, criterios de aceptación clave, contradicciones y huecos. Lee tú una historia completa con `get_story` solo si el resumen no basta para una decisión concreta.
+
+Cómo repartir el trabajo para que no quede a medias:
+
+1. Lanza **un** `eywa-reader` en modo **inventario** con la funcionalidad y el proyecto o módulo si lo conoces. Te devuelve la lista de IDs sin leerlas.
+2. Descarta los IDs que no tengan relación con la funcionalidad.
+3. Divide el resto en **lotes de 8 como máximo** (las historias `larga` cuentan doble) y lanza un `eywa-reader` en modo **detalle** por lote, **todos en paralelo** en el mismo mensaje.
+4. Si alguno devuelve `Pendientes`, lanza otro lote solo con esos IDs. No continúes hasta tener todas las historias relevantes resumidas.
+5. Une los resúmenes y revisa tú las contradicciones **entre lotes**, que cada `eywa-reader` no puede ver.
 
 Con el resumen:
 
