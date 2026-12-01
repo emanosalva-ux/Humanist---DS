@@ -25,7 +25,7 @@ Eywa (`https://eywa.greenapplic.com`) se conecta como servidor MCP con el nombre
 
 Cómo repartir el trabajo para que no quede a medias:
 
-1. Lanza **un** `eywa-reader` en modo **inventario** con la funcionalidad y el proyecto o módulo si lo conoces. Te devuelve la lista de IDs sin leerlas.
+1. Si ya conoces los IDs (porque te los dieron), sáltate el inventario y ve al paso 3. Si no, lanza **un** `eywa-reader` en modo **inventario** con la funcionalidad y el proyecto o módulo si lo conoces. Si caben en un lote, ese mismo agente te devuelve ya los resúmenes y terminas aquí; si no, te devuelve la lista de IDs sin leerlas.
 2. Descarta los IDs que no tengan relación con la funcionalidad.
 3. Divide el resto en **lotes de 8 como máximo** (las historias `larga` cuentan doble) y lanza un `eywa-reader` en modo **detalle** por lote, **todos en paralelo** en el mismo mensaje.
 4. Si alguno devuelve `Pendientes`, lanza otro lote solo con esos IDs. No continúes hasta tener todas las historias relevantes resumidas.
