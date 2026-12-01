@@ -12,7 +12,7 @@ sync: pending-code
 
 ## Anatomía
 
-Auto layout en el eje de la orientación. Grosor `dimension/size 5`, separación entre partes `space/50`.
+Auto layout en el eje de la orientación. Grosor `dimension/size 5`, separación entre partes `space/level-1`.
 
 | Capa (Figma) | Descripción | Medida |
 |---|---|---|
@@ -41,7 +41,7 @@ No hay estado `disabled`: si no hay desbordamiento, la barra no se muestra.
 | Parte | Propiedad | Token |
 |---|---|---|
 | Contenedor | Grosor | `dimension/size 5` |
-| Contenedor | Separación | `space/50` |
+| Contenedor | Separación | `space/level-1` |
 | `arrow-start` / `arrow-end` | Ancho y alto | `dimension/size 5` |
 | `triangle` | Relleno | `color/background/action/secondary-small-event` |
 | `thumb` | Grosor | `dimension/size 4` |

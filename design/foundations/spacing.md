@@ -4,11 +4,11 @@ Todas las medidas salen de la escala primitiva `scale/<paso>`. Sobre ella hay do
 
 ## Reglas de uso
 
-### `space/<paso>`: espaciado
+### `space/level-N`: espaciado
 
 - Espacio **entre** y **dentro** de elementos: gap y padding de auto-layout.
-- El paso es el mismo número que la primitiva a la que apunta: `space/50` = 4px, `space/100` = 8px, `space/300` = 24px, `space/400` = 32px. Antes se llamaban `gap/size N`.
-- Usa siempre un `space/<paso>`, nunca un número.
+- `N` es el nivel ordinal de la escala (de menor a mayor), no el valor en px: `space/level-1` = 4px, `space/level-2` = 8px, `space/level-6` = 24px, `space/level-7` = 32px. Antes se llamaron `gap/size N`, `space/<paso>` y `space/size-N`.
+- Usa siempre un `space/level-N`, nunca un número.
 
 ### `dimension/size N`: medidas
 
@@ -45,6 +45,6 @@ Variables de Figma: `.primitives` (`scale/*`), `semantic` (`space/*`, `dimension
 
 ## Do / Don't
 
-- ✅ Padding de un campo con `space/300` y `space/200`.
+- ✅ Padding de un campo con `space/level-6` y `space/level-4`.
 - ❌ Usar `dimension/size N` como gap o padding.
 - ❌ Fijar el ancho del contenido en px sin token.

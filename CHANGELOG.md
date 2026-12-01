@@ -3,6 +3,7 @@
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
 ## 2026-12-01
+- **Figma: variables de espaciado renombradas** — 85 variables `space/size-N` pasan a `space/level-N` (`N` = nivel ordinal de la escala; `space/level-1` = 4 px, `space/level-7` = 32 px). Solo renombradas, valores y vínculos sin cambios. `foundations/spacing`, `foundations/naming` y los componentes documentados actualizados. Sin publicar.
 - **Figma: convención de nombres aplicada a toda la librería** — Sin prefijos `CMP/`, `UDL/`, `PAT/` en 31 páginas; piezas internas con `_` (las que van en slots o se exponen con ↴ siguen publicadas); propiedades en camelCase; `state` separado en `selected`, `filled`, `validation`, `open` o `progress` donde mezclaba conceptos; valores en kebab-case y `true`/`false`. Instancias verificadas en cada página. Sin publicar; quedan decisiones abiertas sobre nombres ambiguos.
 - **foundations/content** — Añadido el significado de RDA.
 - **foundations/color** — Sincronizada con Figma: `text-icon/action/disabled` y `on-disabled` en el grupo `action`; tokens reales de `background/action`; fondos de feedback suaves y sólidos (incluido `info`); `on-<estado>` va sobre el fondo sólido; `background/page-2` (fondo del frame del UI Shell; renombrada desde `page 2`); pasos `neutral/750`, `850`, `1000`; nota de superficies en Dark; `on-primary`.

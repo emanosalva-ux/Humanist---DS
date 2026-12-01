@@ -44,7 +44,7 @@ Partes internas: flechas (`arrow-start`, `arrow-end`), `track`, `thumb`. No acep
 | Parte | Token |
 |---|---|
 | Grosor total / flechas | `dimension/size 5` |
-| Separación | `space/50` |
+| Separación | `space/level-1` |
 | `thumb` grosor | `dimension/size 4` |
 | `thumb` radio | `border/radius/full` |
 | `thumb` largo mínimo | `dimension/size 8` |
