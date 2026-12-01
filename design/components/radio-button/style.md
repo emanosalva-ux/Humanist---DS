@@ -12,18 +12,18 @@ sync: pending-code
 
 ## Anatomía
 
-**Grupo** (`Radio Button Group`): auto layout vertical, separación `space/100` entre etiqueta, opciones y texto de ayuda.
+**Grupo** (`Radio Button Group`): auto layout vertical, separación `space/level-2` entre etiqueta, opciones y texto de ayuda.
 
 | Capa | Qué es | Visible |
 |---|---|---|
-| `label` (frame) | Fila horizontal con `label`, `mandatory` e `info`, separación `space/50` | Siempre |
+| `label` (frame) | Fila horizontal con `label`, `mandatory` e `info`, separación `space/level-1` | Siempre |
 | `label` (texto) | Etiqueta del grupo | Siempre |
 | `mandatory` | Asterisco "*" | Propiedad `showMandatory` |
 | `info` | Instancia del icono `info` | Propiedad `showInfo` |
-| `items` (slot) | Opciones, en vertical con separación `space/100`, ancho fill | Siempre |
+| `items` (slot) | Opciones, en vertical con separación `space/level-2`, ancho fill | Siempre |
 | `helper` | Texto de ayuda | Solo en `validation=error` |
 
-**Opción** (`Radio Button Item`): auto layout horizontal, separación `space/100` entre `radio` y `label`.
+**Opción** (`Radio Button Item`): auto layout horizontal, separación `space/level-2` entre `radio` y `label`.
 
 | Capa | Qué es |
 |---|---|
@@ -73,14 +73,14 @@ No hay estados de hover, foco ni pressed.
 
 | Pieza / parte | Propiedad | Token |
 |---|---|---|
-| Grupo | Separación vertical | `space/100` |
-| Grupo · fila de etiqueta | Separación | `space/50` |
+| Grupo | Separación vertical | `space/level-2` |
+| Grupo · fila de etiqueta | Separación | `space/level-1` |
 | Grupo · `label` | Estilo / color | `body/sm/bold` · `color/text-icon/base` |
 | Grupo · `mandatory` | Estilo / color | `body/sm/bold` · `color/text-icon/accent/red` |
 | Grupo · `info` | Alto | `dimension/size 6` (color sin vincular, ver puntos abiertos) |
-| Grupo · `items` | Separación | `space/100` |
+| Grupo · `items` | Separación | `space/level-2` |
 | Grupo · `helper` | Estilo / color | `body/xsm/medium` · `color/text-icon/feedback/error` |
-| Opción | Separación | `space/100` |
+| Opción | Separación | `space/level-2` |
 | Opción · `label` | Estilo | `body/sm/regular` |
 | Opción · `label` | Color | `color/text-icon/base` · disabled: `color/text-icon/action/disabled` |
 | Control | Tamaño | `dimension/size 6` |

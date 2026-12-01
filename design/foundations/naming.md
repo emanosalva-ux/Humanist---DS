@@ -86,9 +86,9 @@ Nombres que describen la pieza, en minúscula con guiones: `container`, `label`,
 Formato general: `categoría/propiedad/rol/variante`.
 
 - **Sufijo `-event`** en variables semánticas: se refiere a cualquier evento de interacción (hover, focus, mouse enter, pressed…), hasta que se defina otra cosa. Ejemplo: `color/background/action/base-solid-event`.
-- **Espaciado:** `space/<paso>`, donde el paso es el mismo número que la primitiva a la que apunta (`scale/<paso>`). Ejemplos: `space/50` = 4 px, `space/100` = 8 px, `space/400` = 32 px. Antes se llamaban `gap/size N`.
+- **Espaciado:** `space/level-N`, donde `N` es el nivel ordinal de la escala (no el valor en px). Ejemplos: `space/level-1` = 4 px, `space/level-2` = 8 px, `space/level-7` = 32 px. Antes se llamaron `gap/size N`, `space/<paso>` y `space/size-N`.
 
-- **Escalas:** la tipografía usa tallas de camisa (`xsm · sm · md · lg · xlg · 2xlg…`). El resto de valores numéricos usa escala ordinal (`space/<paso>`, `dimension/size N`). Excepciones: `border/radius` y `border/width` usan tallas de camisa porque tienen pocas variantes, y los efectos usan una escala por propiedad (`blur-size N`, `spread-size N`, `position-size N`).
+- **Escalas:** la tipografía usa tallas de camisa (`xsm · sm · md · lg · xlg · 2xlg…`). El resto de valores numéricos usa escala ordinal (`space/level-N`, `dimension/size-N`). Excepciones: `border/radius` y `border/width` usan tallas de camisa porque tienen pocas variantes, y los efectos usan una escala por propiedad (`blur-size N`, `spread-size N`, `position-size N`).
 - El resto de variables conserva sus nombres actuales por ahora.
 - Las variables solo se renombran. No se eliminan, y crear una nueva requiere aprobación.
 

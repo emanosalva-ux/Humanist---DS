@@ -55,11 +55,11 @@ No existen en Figma: `focus`, `pressed` y `disabled` del item. Los estados de `p
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| `summary` | gap | `space/100` |
+| `summary` | gap | `space/level-2` |
 | `showing`, `total` | texto | estilo `body/sm/regular` |
 | `showing`, `total` | color | `color/text-icon/secondary` |
-| `navigation` | gap | `space/100` |
-| `pages` | gap | `space/50` |
+| `navigation` | gap | `space/level-2` |
+| `pages` | gap | `space/level-1` |
 | Item | ancho y alto | `dimension/size 9` |
 | Item | radio | `border/radius/sm` |
 | Item `number` | texto | estilo `body/sm/semibold` |

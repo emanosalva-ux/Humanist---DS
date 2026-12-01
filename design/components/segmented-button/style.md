@@ -51,12 +51,12 @@ Foco: no está definido en Figma (ver accessibility.md).
 | Parte | Propiedad | Token |
 |---|---|---|
 | Contenedor | Fondo | `color/background/surface-2` |
-| Contenedor | Padding (4 lados) | `space/50` |
+| Contenedor | Padding (4 lados) | `space/level-1` |
 | Contenedor | Radio | `border/radius/md` |
-| Slot `items` | Separación entre items | `space/50` |
-| Item | Padding horizontal | `space/200` |
-| Item | Padding vertical | `space/50` |
-| Item | Separación icono–texto | `space/50` |
+| Slot `items` | Separación entre items | `space/level-1` |
+| Item | Padding horizontal | `space/level-4` |
+| Item | Padding vertical | `space/level-1` |
+| Item | Separación icono–texto | `space/level-1` |
 | Item | Radio | `border/radius/sm` |
 | Item seleccionado | Fondo | `color/background/page` |
 | Item seleccionado | Sombra | `elevation/1` (variables `effects/shadow/color/subtle`, `effects/shadow/blur/2`, `effects/shadow/offset/2`) |

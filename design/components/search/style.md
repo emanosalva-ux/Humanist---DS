@@ -38,15 +38,15 @@ Tres propiedades de variante en Figma: `state` = `default` (por defecto) · `foc
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| Contenedor / `field` | padding horizontal | `space/150` |
-| | padding vertical | `space/100` |
-| | separación entre hijos | `space/100` |
+| Contenedor / `field` | padding horizontal | `space/level-3` |
+| | padding vertical | `space/level-2` |
+| | separación entre hijos | `space/level-2` |
 | | radio | `border/radius/sm` |
 | | grosor de borde | `border/width/sm` |
 | Iconos | tamaño | `dimension/size 6` |
 | `value` | text style | `body/sm/regular` |
-| Raíz en `open` | separación campo–menú | `space/50` |
-| `menu ↴` | padding / separación | `space/100` / `space/50` |
+| Raíz en `open` | separación campo–menú | `space/level-1` |
+| `menu ↴` | padding / separación | `space/level-2` / `space/level-1` |
 | | radio / borde | `border/radius/md` / `border/width/sm` |
 | | fondo / borde | `color/background/raised` / `color/border/base` |
 | | sombra | effect style `elevation/2` |
