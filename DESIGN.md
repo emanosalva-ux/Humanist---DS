@@ -72,6 +72,14 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 
 Ejecuta `/ds-help` para ver un resumen actualizado de los comandos y agentes del repositorio, o `/ds-help <comando o agente>` para ver el detalle de uno.
 
+Para trabajar con el repositorio:
+
+| Comando | Qué hace |
+|---|---|
+| `/git-sync` | Trae los cambios de GitLab (main y la rama actual) sin subir nada |
+| `/git-mr [rama]` | Commit en una rama nueva, push y enlace para abrir el merge request |
+| `/git-main [descripción]` | Commit, merge directo a `main` y push, sin merge request. Solo para cambios pequeños o ya revisados |
+
 ## Diseñar una funcionalidad
 
 `/design-feature <funcionalidad o historia de Eywa> [url de Figma]` encadena los agentes con una pausa de aprobación entre cada paso:
