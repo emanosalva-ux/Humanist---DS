@@ -20,6 +20,7 @@ Solo trae cambios: **nunca hagas commit, push ni merge** en esta skill. Git no e
 3. Si hay cambios sin commit, guárdalos con `git stash -u` antes de actualizar y recupéralos al final con `git stash pop`. Si `stash pop` da conflictos, detente y explícalos; no los resuelvas por tu cuenta.
 4. Actualiza `main` con `git pull --ff-only origin main` (cambiando a `main` si hace falta y volviendo luego a la rama original).
 5. Si la rama original existe en `origin`, actualízala con `git pull --ff-only`. Si no puede avanzar en fast-forward (historias divergentes), no hagas merge ni rebase: avisa y pregunta.
-6. Si la rama original ya está fusionada en `origin/main`, díselo al usuario y sugiere pasar a `main`; no borres ramas.
+6. Si la rama original ya está fusionada en `origin/main` (o su remota aparece como `[gone]`) y no hay cambios sin commit, pasa a `main` y déjalo ahí.
+7. **Limpieza (siempre preguntando).** Lista las ramas locales fusionadas en `origin/main` o marcadas `[gone]` (`git branch --merged origin/main` y `git branch -vv`), sin contar `main`. Si hay alguna, enuméralas y pregunta al usuario si las borra. Solo con su sí, bórralas con `git branch -d` (nunca `-D`). No borres ramas remotas en esta skill.
 
 Responde en 3–5 líneas: rama actual, commits nuevos traídos (`git log --oneline` del rango), si quedan cambios sin commit y cualquier aviso.
