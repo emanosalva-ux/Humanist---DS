@@ -30,7 +30,7 @@ sync: pending-code
 | `radio` | Instancia del control |
 | `label` | Texto de la opción |
 
-**Control** (`_Radio Button Control`): círculo de `dimension/size 6`, radio `border/radius/full`, borde `border/width/sm`. Cuando está seleccionado contiene `dot`: círculo de `dimension/size 4`.
+**Control** (`_Radio Button Control`): círculo de `dimension/size-6`, radio `border/radius/full`, borde `border/width/sm`. Cuando está seleccionado contiene `dot`: círculo de `dimension/size-4`.
 
 ## Variantes
 
@@ -45,7 +45,7 @@ Solo existe versión vertical. No hay tamaños.
 
 ## Estados
 
-No hay estados de hover, foco ni pressed.
+No hay estados de hover ni pressed. El foco no es un estado del componente: se dibuja con el componente **Focus Ring** (ver `design/foundations/accessibility.md`).
 
 **Control**
 
@@ -77,16 +77,16 @@ No hay estados de hover, foco ni pressed.
 | Grupo · fila de etiqueta | Separación | `space/level-1` |
 | Grupo · `label` | Estilo / color | `body/sm/bold` · `color/text-icon/base` |
 | Grupo · `mandatory` | Estilo / color | `body/sm/bold` · `color/text-icon/accent/red` |
-| Grupo · `info` | Alto | `dimension/size 6` (color sin vincular, ver puntos abiertos) |
+| Grupo · `info` | Alto | `dimension/size-6` · color `color/text-icon/caption-1` |
 | Grupo · `items` | Separación | `space/level-2` |
 | Grupo · `helper` | Estilo / color | `body/xsm/medium` · `color/text-icon/feedback/error` |
 | Opción | Separación | `space/level-2` |
 | Opción · `label` | Estilo | `body/sm/regular` |
 | Opción · `label` | Color | `color/text-icon/base` · disabled: `color/text-icon/action/disabled` |
-| Control | Tamaño | `dimension/size 6` |
+| Control | Tamaño | `dimension/size-6` |
 | Control | Radio / borde | `border/radius/full` · `border/width/sm` |
 | Control | Fondo / color del borde | `color/background/page` · `color/border/accent/primary` |
-| Control · `dot` | Tamaño / color | `dimension/size 4` · `color/background/action/base-solid` |
+| Control · `dot` | Tamaño / color | `dimension/size-4` · `color/background/action/base-solid` |
 | Control disabled | Opacidad | `opacity/disabled` |
 
 ## Motion y animaciones

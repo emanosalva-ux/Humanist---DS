@@ -29,7 +29,7 @@ Las opciones deshabilitadas se saltan.
 ## Gestión del foco
 
 - Un solo punto de tabulación por grupo (roving tabindex).
-- Figma no define estado de foco. En código debe existir un indicador de foco visible (pendiente de definir con tokens; ver puntos abiertos).
+- Foco visible: el componente **Focus Ring** (ver `design/foundations/accessibility.md`) envuelve la opción con foco (control y texto). En código, el mismo anillo con `:focus-visible`.
 
 ## Lectores de pantalla (ARIA)
 
@@ -42,7 +42,7 @@ Las opciones deshabilitadas se saltan.
 
 - El error no depende solo del color: se comunica con el texto de ayuda.
 - El área táctil incluye el texto de la opción, no solo el círculo.
-- El control mide `dimension/size 6`; con el texto el área de pulsación debe alcanzar el mínimo de `design/foundations/accessibility.md`.
+- El control mide `dimension/size-6`; con el texto el área de pulsación debe alcanzar el mínimo de `design/foundations/accessibility.md`.
 - Pendiente verificar: contraste de `color/border/accent/primary` sobre `color/background/page` (mínimo 3:1 para elementos de interfaz). El estado disabled con `opacity/disabled` está exento.
 
 ## Movimiento reducido

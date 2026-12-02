@@ -27,7 +27,7 @@ sync: pending-code
 ## Gestión del foco
 
 - Roving tabindex: solo el segmento seleccionado tiene `tabindex="0"`; el resto, `-1`.
-- El foco debe ser visible. Figma aún no define un estado de foco (pendiente).
+- Foco visible: el segmento con foco se envuelve con el componente **Focus Ring** (ver `design/foundations/accessibility.md`), con la variante `radius` según el radio del segmento.
 
 ## Lectores de pantalla (ARIA)
 

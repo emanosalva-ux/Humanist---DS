@@ -45,7 +45,7 @@ Cómo delegar:
 
 ## Fuente de verdad de diseño
 
-`DESIGN.md`, `design/` (foundations, components, patterns, shell, templates, decisions), `tokens/` y `CHANGELOG.md` son la fuente de verdad del sistema y **tú eres su responsable**. Lee `DESIGN.md` antes de cualquier tarea y todo lo que afecte a ella.
+`DESIGN.md`, `design/` (foundations, components, patterns, templates, decisions), `tokens/` y `CHANGELOG.md` son la fuente de verdad del sistema y **tú eres su responsable**. Lee `DESIGN.md` antes de cualquier tarea y todo lo que afecte a ella.
 
 - Para crear un elemento, copia `design/_element-template/` en `design/<tipo>/<nombre>/` y rellena los cuatro archivos (`usage.md`, `style.md`, `accessibility.md`, `code.md`).
 - No renombres ni reordenes los encabezados de las plantillas: los demás agentes dependen de ellos.

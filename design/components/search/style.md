@@ -43,7 +43,7 @@ Tres propiedades de variante en Figma: `state` = `default` (por defecto) · `foc
 | | separación entre hijos | `space/level-2` |
 | | radio | `border/radius/sm` |
 | | grosor de borde | `border/width/sm` |
-| Iconos | tamaño | `dimension/size 6` |
+| Iconos | tamaño | `dimension/size-6` |
 | `value` | text style | `body/sm/regular` |
 | Raíz en `open` | separación campo–menú | `space/level-1` |
 | `menu ↴` | padding / separación | `space/level-2` / `space/level-1` |

@@ -5,7 +5,7 @@ Convención de nombres del design system Humanist en Figma y en código. Regla p
 ## 1. Páginas de Figma
 
 - En inglés, con mayúscula inicial en cada palabra: `🔗 Notification Menu`, `👋 Welcome`, `🎨 Foundations`.
-- Orden por secciones, separadas con `---`: Foundations → Components → Patterns → Shell → Templates.
+- Secciones separadas con `---`. El orden de las páginas lo decide el equipo de diseño según cómo trabaja en Figma y no tiene que coincidir con la estructura de `design/`. Por ejemplo, `🧩 Patterns` y `🖥️ UI Shell` van antes que los componentes.
 - Páginas de trabajo o documentación interna empiezan por punto: `.DS`, `.Sandbox`.
 
 ## 2. Componentes
@@ -17,7 +17,7 @@ Convención de nombres del design system Humanist en Figma y en código. Regla p
 | Pieza interna (sub-componente) | `_Padre Parte` | `_Table Cell`, `_Filter Field` | interno, no se exporta |
 | Documentación | `.DS/Nombre` | `.DS/Header` | no existe |
 
-- El tipo (componente, pattern, shell, template) lo indica la página y la documentación, **no** un prefijo en el nombre. No se usan `CMP/`, `UDL/`, etc.
+- El tipo (componente, pattern, template) lo indica la página y la documentación, **no** un prefijo en el nombre. No se usan `CMP/`, `UDL/`, etc.
 - **Excepción:** las piezas que se insertan en un slot desde otros archivos (por ejemplo `Pagination Item`, `Radio Button Item`, `Segmented Button Item`) no llevan `_`, porque tienen que seguir publicadas para poder usarse.
 - Las piezas internas empiezan por `_` para que Figma no las publique en la librería. Se documentan en la anatomía (`style.md`) del componente al que pertenecen.
 - Cada nombre es único en toda la librería. Nada de nombres genéricos (`Row`, `Field`) sin contexto.
@@ -88,7 +88,7 @@ Formato general: `categoría/propiedad/rol/variante`.
 - **Sufijo `-event`** en variables semánticas: se refiere a cualquier evento de interacción (hover, focus, mouse enter, pressed…), hasta que se defina otra cosa. Ejemplo: `color/background/action/base-solid-event`.
 - **Espaciado:** `space/level-N`, donde `N` es el nivel ordinal de la escala (no el valor en px). Ejemplos: `space/level-1` = 4 px, `space/level-2` = 8 px, `space/level-7` = 32 px. Antes se llamaron `gap/size N`, `space/<paso>` y `space/size-N`.
 
-- **Escalas:** la tipografía usa tallas de camisa (`xsm · sm · md · lg · xlg · 2xlg…`). El resto de valores numéricos usa escala ordinal (`space/level-N`, `dimension/size-N`). Excepciones: `border/radius` y `border/width` usan tallas de camisa porque tienen pocas variantes, y los efectos usan una escala por propiedad (`blur-size N`, `spread-size N`, `position-size N`).
+- **Escalas:** la tipografía usa tallas de camisa (`xsm · sm · md · lg · xlg · 2xlg…`). El resto de valores numéricos usa escala ordinal (`space/level-N`, `dimension/size-N`). Excepciones: `border/radius` y `border/width` usan tallas de camisa porque tienen pocas variantes, y los efectos usan el valor en px dentro de cada propiedad (`effects/shadow/blur/16`, `effects/shadow/offset/-4`; ver [elevation.md](elevation.md)).
 - El resto de variables conserva sus nombres actuales por ahora.
 - Las variables solo se renombran. No se eliminan, y crear una nueva requiere aprobación.
 

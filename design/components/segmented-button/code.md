@@ -66,7 +66,7 @@ No hay estados de interacción en Figma: el item solo tiene la variante `selecte
 | Slot `items` | gap `space/level-1` |
 | Item | padding `space/level-4` horizontal / `space/level-1` vertical, gap `space/level-1`, radio `border/radius/sm` |
 | Item seleccionado | fondo `color/background/page`, sombra `elevation/1` |
-| `icon` | tamaño `dimension/size 7`, color igual que `label` |
+| `icon` | tamaño `dimension/size-7`, color igual que `label` |
 | `label` | `body/sm/semibold`; color `color/text-icon/secondary` (no seleccionado) / `color/text-icon/base` (seleccionado) |
 
 ## Comportamiento técnico
@@ -76,7 +76,7 @@ No hay estados de interacción en Figma: el item solo tiene la variante `selecte
 - Ancho: el contenedor abraza su contenido (hug) y cada segmento se ajusta a su texto e icono. No existe opción de ancho igual para todos.
 - Texto largo: no se trunca; el item crece con su etiqueta (en Figma el truncado está desactivado).
 - Roving tabindex y navegación con flechas (ver accessibility.md).
-- Foco visible: pendiente de definir en Figma.
+- Foco visible: anillo del componente Focus Ring con `:focus-visible` (ver `design/foundations/accessibility.md`).
 
 ## Casos límite
 

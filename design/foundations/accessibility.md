@@ -1,6 +1,6 @@
 # Accesibilidad global
 
-El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los componentes, patterns, shells y templates; cada elemento detalla las suyas en su `accessibility.md`.
+El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los componentes, patterns y templates; cada elemento detalla las suyas en su `accessibility.md`.
 
 ## Reglas de uso
 

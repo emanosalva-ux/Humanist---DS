@@ -13,7 +13,7 @@ Antes de diseñar, lee `DESIGN.md` en la raíz del repositorio. Después lee:
 
 - Las foundations visuales en `design/foundations/`: color, typography, spacing, elevation, shape, motion, iconography y accessibility.
 - `tokens/` para conocer los nombres exactos de las variables.
-- De cada elemento que vayas a usar (`design/components/`, `patterns/`, `shell/`, `templates/`): `usage.md`, `style.md` y `accessibility.md`. No uses elementos con `status: deprecated`.
+- De cada elemento que vayas a usar (`design/components/`, `patterns/`, `templates/`): `usage.md`, `style.md` y `accessibility.md`. No uses elementos con `status: deprecated`.
 
 Al crear o modificar propiedades de componentes en Figma, usa los mismos nombres que la tabla «Correspondencia Figma ↔ código» de su `code.md`.
 

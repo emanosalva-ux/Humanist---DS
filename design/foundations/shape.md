@@ -10,7 +10,7 @@ Radios de borde y grosores de línea.
 | `border/width/*` | `sm` · `md` · `lg` · `xlg` | Grosor de bordes, de más fino a más grueso |
 
 - Estos grupos usan **tallas de camisa** y no escala ordinal, porque tienen muy pocas variantes. Es una excepción a la regla de escalas de [naming.md](naming.md).
-- Referencias habituales: campos y botones con `border/radius/sm`; contenedores como menús y la tarjeta principal del shell con `border/radius/md`.
+- Referencias habituales: campos y botones con `border/radius/sm`; contenedores como menús y la tarjeta principal del UI Shell con `border/radius/md`.
 
 ## Tokens relacionados
 

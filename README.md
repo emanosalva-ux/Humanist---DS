@@ -12,7 +12,7 @@ Documentación, tokens y reglas del design system Humanist de GreenApps. Es la f
 |---|---|
 | `DESIGN.md` | Índice, estructura y reglas de la documentación |
 | `design/foundations/` | Color, tipografía, espaciado, forma, elevación, motion, iconografía, accesibilidad, contenido y nomenclatura |
-| `design/components/`, `patterns/`, `shell/`, `templates/` | Un elemento por carpeta, con `usage.md`, `style.md`, `accessibility.md` y `code.md` |
+| `design/components/`, `patterns/`, `templates/` | Un elemento por carpeta, con `usage.md`, `style.md`, `accessibility.md` y `code.md` |
 | `design/decisions/` | Registro de decisiones (ADR) |
 | `tokens/` | Valores de los tokens (JSON, estándar DTCG) |
 | `.claude/` | Agentes y comandos de Claude Code |
