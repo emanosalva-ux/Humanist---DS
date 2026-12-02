@@ -13,7 +13,7 @@ Antes de implementar, lee `DESIGN.md` en la raíz del repositorio. Después lee:
 
 - `design/foundations/motion.md`, `design/foundations/accessibility.md` y `design/foundations/naming.md` (nombres de componentes, props y valores en código).
 - `tokens/` para usar los nombres exactos de los tokens.
-- Del elemento que vas a implementar (`design/components/`, `patterns/`, `shell/`, `templates/`): `style.md`, `accessibility.md` y `code.md`.
+- Del elemento que vas a implementar (`design/components/`, `patterns/`, `templates/`): `style.md`, `accessibility.md` y `code.md`.
 
 ## Elementos pendientes de implementar
 

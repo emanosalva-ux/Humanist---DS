@@ -58,7 +58,7 @@ El componente se compone de tres piezas:
 - Al pulsar una opción (en el círculo o en su texto) se selecciona y la anterior del grupo se deselecciona.
 - Una opción deshabilitada no responde al click.
 - Si la validación falla, el grupo pasa a error y aparece el texto de ayuda debajo de las opciones. Los radios no cambian de color, de forma intencionada.
-- No tiene estados visuales de hover ni de foco en Figma (ver puntos abiertos en `accessibility.md`).
+- No tiene estado de hover. El foco se muestra con el componente Focus Ring (ver `accessibility.md`).
 
 ## Relación con otros elementos
 

@@ -1,6 +1,6 @@
 ---
 name: Pagination
-type: component        # component | pattern | shell | template
+type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
 figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=142-31
 storybook:
@@ -31,7 +31,7 @@ Los botones deshabilitados no reciben foco.
 
 - Tras cambiar de página, el foco se queda en el control pulsado. Si ese control pasa a deshabilitado (por ejemplo `next` al llegar a la última), mover el foco a la página actual.
 - Al cerrar el menú de `page-size`, el foco vuelve al botón.
-- Falta el estado `focus` visible del item en Figma (pendiente).
+- Foco visible: el item, `previous`, `next` y `page-size` usan el componente **Focus Ring** (ver `design/foundations/accessibility.md`), con la variante `radius` según el radio del elemento.
 
 ## Lectores de pantalla (ARIA)
 
@@ -45,7 +45,7 @@ Los botones deshabilitados no reciben foco.
 
 - Texto del item: `color/text-icon/action/primary` sobre fondo de página, y `color/text-icon/action/primary-event` sobre `color/background/action/primary-small-event`. Debe cumplir 4.5:1 (pendiente de verificar).
 - Summary: `color/text-icon/secondary`, mínimo 4.5:1.
-- El área táctil del item (`dimension/size 9`) es menor que 44 px; revisar en móvil cuando se defina el responsive.
+- El área táctil del item (`dimension/size-9`) es menor que 44 px; revisar en móvil cuando se defina el responsive.
 
 ## Movimiento reducido
 

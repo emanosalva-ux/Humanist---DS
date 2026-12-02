@@ -46,7 +46,7 @@ No tiene texto.
 
 - **Visibilidad:** la barra aparece al pasar el cursor sobre el contenedor con scroll y solo es visible mientras el cursor está encima.
 - **`thumb`:** al pasar el cursor o arrastrarlo pasa a `hover`; arrastrarlo desplaza el contenido.
-- **Flechas:** un click desplaza el contenido 32 px (`dimension/size 9`) en esa dirección. No tienen hover ni se deshabilitan al llegar al inicio o al final.
+- **Flechas:** un click desplaza el contenido 32 px (`dimension/size-9`) en esa dirección. No tienen hover ni se deshabilitan al llegar al inicio o al final.
 - **`track`:** un click mueve el `thumb` hacia el punto del click y el contenido se desplaza en proporción al tamaño del track y del contenido.
 
 ## Relación con otros elementos

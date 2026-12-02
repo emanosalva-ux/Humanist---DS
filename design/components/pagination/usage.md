@@ -1,6 +1,6 @@
 ---
 name: Pagination
-type: component        # component | pattern | shell | template
+type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
 figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=142-31
 storybook:
@@ -40,7 +40,7 @@ Permite moverse entre las páginas de un conjunto de resultados (tablas, listado
 
 ## Contenido y microcopy
 
-- Summary: "Mostrando [X] de [total]". X es el tamaño de página; si hay menos registros que el tamaño de página, X muestra los registros reales. Ejemplo: con páginas de 10 y 5 registros, "Mostrando 5 de 5".
+- Summary: "Mostrando [X] de [total]". X es el tamaño de página; si hay menos registros que el tamaño de página, X muestra los registros reales. Ejemplo: con páginas de 10 y 5 registros, "Mostrando 5 de 5". En la última página X no cambia: con 95 registros, "Mostrando 10 de 95".
 - Botones de navegación: "Anterior" y "Siguiente".
 - Tamaño de página: el número de registros por página (por defecto "10").
 
@@ -55,13 +55,15 @@ Permite moverse entre las páginas de un conjunto de resultados (tablas, listado
 | Ellipsis | — | Sin interacción; solo indica que hay páginas ocultas. |
 | `page-size` | Click | Abre un menú con los registros por página: de 10 en 10, de 10 a 150. Al elegir uno se actualiza el listado y el summary. |
 
-- **Colapso:** como máximo 4 números; a partir de ahí aparece el ellipsis.
+- **Colapso:** como máximo 4 números; a partir de ahí aparece el ellipsis. La primera y la última página siempre se ven: `1 2 3 … 10`, `1 … 6 … 10`, `1 … 8 9 10`.
+- **Sin registros:** no se muestra la paginación; se ve el estado vacío de la tabla o del listado.
+- **Pantallas estrechas** (por debajo de `screen-md`): solo `Anterior`, la página actual y `Siguiente`.
 - **Una sola página:** `previous` y `next` deshabilitados y solo aparece el número 1.
 
 ## Relación con otros elementos
 
 - Usa `Button` para `page-size` (secondary, sm), `previous` y `next` (tertiary, md).
-- `page-size` abre un menú de opciones (componente de menú pendiente de concretar).
+- `page-size` abre un `Dropdown Menu` (sin buscador, `showSearch=false`) con las opciones de tamaño de página.
 - Suele acompañar a la tabla (`Table`) y a los listados.
 
 ## Referencias

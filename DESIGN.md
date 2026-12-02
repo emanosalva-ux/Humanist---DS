@@ -4,7 +4,19 @@
 
 ## Principios
 
-<!-- Pendiente -->
+Principios que dirigen la dirección creativa de Humanist y de cada pantalla de HIS+ Manager (página `👋 Welcome` en Figma, frame `Design Principles`).
+
+### Acompañar
+
+Estar al lado de cada profesional con acciones ágiles que no interrumpen la atención del paciente.
+
+Flujos que siguen el recorrido real de la atención, de la admisión a la facturación, con las acciones frecuentes siempre a mano, atajos claros, validaciones en el momento y mensajes que explican qué pasó y cómo seguir.
+
+### Avistar
+
+Hacer que la información clínica y administrativa se escanee rápido, se lea con facilidad y se entienda de un vistazo.
+
+Jerarquías claras, datos críticos destacados, estados siempre visibles, textos legibles y lenguaje sencillo, para encontrar lo importante en segundos y decidir con seguridad en entornos de alta carga.
 
 ## Estructura
 
@@ -15,18 +27,17 @@ tokens/                  ← valores (JSON, estándar DTCG): fuente de verdad
 design/
 ├── foundations/         ← color, typography, spacing, elevation, shape, motion, iconography, accessibility, content
 ├── components/          ← componentes individuales reutilizables
-├── patterns/            ← combinaciones de componentes que resuelven un problema concreto
-├── shell/               ← estructura global de la aplicación (navegación, cabeceras, layout)
-├── templates/           ← plantillas de página completas
+├── patterns/            ← combinaciones de componentes que resuelven un problema concreto (incluido el contenido de página que va dentro del UI Shell)
+├── templates/           ← estructura global de la aplicación: UI Shell (App, Focus, Settings)
 ├── decisions/           ← registro de decisiones (ADR)
-├── element-types.md     ← reglas para decidir si algo es componente, pattern, shell o template
+├── element-types.md     ← reglas para decidir si algo es componente, pattern o template
 ├── figma-projects.md    ← cómo se organizan los proyectos y archivos en Figma
 └── _element-template/   ← plantilla para crear un elemento nuevo
 ```
 
 ## Documentación de cada elemento
 
-Cada componente, pattern, shell o template tiene su propia carpeta (`design/components/button/`) con cuatro archivos. Para crear uno nuevo, copia `design/_element-template/`.
+Cada componente, pattern o template tiene su propia carpeta (`design/components/button/`) con cuatro archivos. Para crear uno nuevo, copia `design/_element-template/`.
 
 | Archivo | Para quién | Qué contiene |
 |---|---|---|
@@ -44,7 +55,7 @@ Los cuatro archivos de un elemento empiezan con los mismos metadatos:
 ```yaml
 ---
 name: Button
-type: component        # component | pattern | shell | template
+type: component        # component | pattern | template
 status: stable         # draft | beta | stable | deprecated
 figma: <link>
 storybook: <link>
@@ -60,7 +71,7 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 
 | Agente | Foundations | Archivos de cada elemento | Otros |
 |---|---|---|---|
-| `ux-architect` | content, accessibility | `usage.md`, `accessibility.md` (sobre todo patterns, shell, templates) | — |
+| `ux-architect` | content, accessibility | `usage.md`, `accessibility.md` (sobre todo patterns y templates) | — |
 | `figma-designer` | color, typography, spacing, elevation, shape, motion, iconography, accessibility | `usage.md`, `style.md`, `accessibility.md` | `tokens/` |
 | `ds-architect` | todas | todos | `tokens/`, `decisions/`, `CHANGELOG.md` — es el responsable de mantenerlos |
 | `storybook-dev` | motion, accessibility | `style.md`, `accessibility.md`, `code.md` | `tokens/` |

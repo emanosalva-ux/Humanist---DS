@@ -1,6 +1,6 @@
 ---
 name: <Nombre del elemento>
-type: component        # component | pattern | shell | template
+type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
 figma:                 # link al componente en Figma
 storybook:             # link a la story

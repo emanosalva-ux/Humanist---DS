@@ -1,6 +1,6 @@
 ---
 name: Pagination
-type: component        # component | pattern | shell | template
+type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
 figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=142-31
 storybook:
@@ -49,7 +49,7 @@ Combinaciones existentes: `page`·`default`·`false`, `page`·`hover`·`false`, 
 | `page` · `default` · `selected=true` | `color/background/action/primary-small-event` | `color/text-icon/action/primary-event` |
 | `ellipsis` · `default` | sin fondo | icono `ellipsis` |
 
-No existen en Figma: `focus`, `pressed` y `disabled` del item. Los estados de `previous`, `next` y `page-size` (incluido `disabled`) son los del `Button`.
+No existen en Figma: `pressed` y `disabled` del item. El foco no es un estado del item: se dibuja con el componente **Focus Ring** (ver `design/foundations/accessibility.md`). Los estados de `previous`, `next` y `page-size` (incluido `disabled`) son los del `Button`.
 
 ## Tokens
 
@@ -60,10 +60,10 @@ No existen en Figma: `focus`, `pressed` y `disabled` del item. Los estados de `p
 | `showing`, `total` | color | `color/text-icon/secondary` |
 | `navigation` | gap | `space/level-2` |
 | `pages` | gap | `space/level-1` |
-| Item | ancho y alto | `dimension/size 9` |
+| Item | ancho y alto | `dimension/size-9` |
 | Item | radio | `border/radius/sm` |
 | Item `number` | texto | estilo `body/sm/semibold` |
-| Item `icon` (ellipsis) | alto | `dimension/size 6` |
+| Item `icon` (ellipsis) | alto | `dimension/size-6` |
 | `page-size`, `previous`, `next` | todo | tokens del `Button` |
 
 ## Motion y animaciones
@@ -72,7 +72,7 @@ Sin animación propia definida. El cambio de estado del item es inmediato.
 
 ## Responsive
 
-Pendiente de definir.
+Por debajo de `screen-md` se oculta el `summary` (y con él el selector `page-size`) y solo quedan `previous`, el número de la página actual y `next`. Por encima de `screen-md`, el componente completo.
 
 ## Referencias
 

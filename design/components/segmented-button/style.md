@@ -60,7 +60,7 @@ Foco: no está definido en Figma (ver accessibility.md).
 | Item | Radio | `border/radius/sm` |
 | Item seleccionado | Fondo | `color/background/page` |
 | Item seleccionado | Sombra | `elevation/1` (variables `effects/shadow/color/subtle`, `effects/shadow/blur/2`, `effects/shadow/offset/2`) |
-| `icon` | Tamaño | `dimension/size 7` |
+| `icon` | Tamaño | `dimension/size-7` |
 | `icon` | Color | Hereda el del texto: `color/text-icon/secondary` / `color/text-icon/base` |
 | `label` | Tipografía | Text style `body/sm/semibold` |
 | `label` | Color (no seleccionado) | `color/text-icon/secondary` |
