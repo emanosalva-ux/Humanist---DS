@@ -3,6 +3,11 @@
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
 ## 2026-12-02
+- **patterns/table-criteria** — Documentación nueva del pattern de orden y filtros de las tablas (`_Table Criteria`, chips `Badge Filter` y botones `filter`/`sort` de `Table Toolbar`; 4 archivos, `status: draft`, `sync: pending-docs`: queda pendiente hasta documentar `Table`, `Table Toolbar` y `Divider`). Label "Campo: valor" con el valor en estilo oración; chip de orden primero, luego divisor y filtros; cada filtro corresponde a una columna visible; orden por defecto "Fecha: más reciente" (la regla se mueve aquí desde `element-types`) con la excepción "Fecha: Desde hoy" en listados de citas futuras; direcciones como "Hora de cita: más próxima". Pendiente: qué hace la `x` del chip de orden.
+- **element-types** — Las tablas se muestran por defecto por fecha de creación del registro, del más reciente al más antiguo.
+- **foundations/content** — Excepción de mayúsculas: los títulos de sección del sidebar se escriben siempre en mayúsculas ("PYM").
+- **foundations/content** — Al guardar la edición de un registro, el botón pasa a "Guardado" y queda deshabilitado. "Configuración de espacio" es una excepción a "Ajustes" y conserva su nombre.
+- **foundations/content** — El botón para crear un registro dice solo "Nuevo", sin objeto (antes "Nuevo" + objeto). El objeto se nombra en el título del formulario.
 - **CLAUDE.md** — Nuevo, con las reglas de cuándo lanzar agentes (trabajo pequeño en la conversación principal, lotes en paralelo, retomar con `SendMessage`, encargo completo) y el aviso de `/clear` entre tareas.
 - **Agentes y `/design-feature`** — `ux-architect` y `ds-architect` dejan de lanzarse de forma proactiva. `/design-feature` comprueba primero si el cambio es pequeño y propone hacerlo directamente, y se salta `ux-architect` si ya hay especificación.
 - **Agente nuevo `figma-reader`** (Haiku) — Lee componentes de Figma y devuelve un resumen compacto, sin modificar nada. `/sync-figma` lo lanza en lotes de 4 componentes en paralelo y pasa los resúmenes a `ds-architect`, que ya no relee Figma; la aplicación retoma el mismo `ds-architect`.

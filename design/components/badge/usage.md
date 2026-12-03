@@ -68,7 +68,7 @@ Etiqueta corta que marca un estado, una categoría o un metadato de un registro,
 ## Relación con otros elementos
 
 - Se usa dentro de `Table`, `Card`, `List` y en cabeceras de registro.
-- `Badge Filter` va en `Table/Criteria`, junto a `Filter Button`.
+- `Badge Filter` va en `Table/Criteria`, junto a `Filter Button`. Las reglas de label, orden y posición de los chips están en el pattern [Table Criteria](../../patterns/table-criteria/usage.md).
 - Los iconos son de Lucide (ver `design/foundations/iconography.md`).
 
 ## Referencias
