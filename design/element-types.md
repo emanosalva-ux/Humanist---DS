@@ -64,6 +64,8 @@ Cada uno es un tipo de página (listado, detalle, dashboard, formulario…) que 
 | `Content/Settings` | Índice de ajustes (las pantallas internas usan `Content/List`) | Settings | 720 |
 | `Content/Calendar Month` | Ver y gestionar la agenda por mes. `state=collapsed` oculta el panel lateral con el mini calendario | Focus | fluid |
 
+**Orden por defecto de las tablas:** por fecha de creación, del más reciente al más antiguo ("Fecha: más reciente"), con una excepción para los listados de citas futuras. Ver [Table Criteria](patterns/table-criteria/usage.md#orden-por-defecto).
+
 ### Template
 
 Entra en `design/templates/` si:

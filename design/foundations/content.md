@@ -20,6 +20,7 @@ Cómo escribe el producto: tono, trato, mayúsculas, formatos y tipos de mensaje
 - Solo la primera palabra y los nombres propios llevan mayúscula, en títulos, botones, etiquetas, pestañas, menús y valores de filtro.
 - ✅ "Ir al registro de seguridad", "Historia clínica", "Persona mayor". ❌ "Ir Al Registro De Seguridad", "Historia Clínica".
 - No se escriben palabras completas en mayúsculas ("CITA MÉDICA" → "Cita médica"), salvo siglas.
+- **Excepción:** los títulos de sección del sidebar se escriben siempre en mayúsculas ("PYM").
 - Los nombres propios siempre con mayúscula inicial: "Claudia Rodríguez", "El Rosario".
 
 ### 4. Botones y acciones
@@ -29,10 +30,10 @@ Cómo escribe el producto: tono, trato, mayúsculas, formatos y tipos de mensaje
 
 | Acción | Palabra | Ejemplo |
 |---|---|---|
-| Crear un registro nuevo | **Nuevo** + objeto | "Nuevo paciente", "Nueva agenda" |
+| Crear un registro nuevo | **Nuevo**, sin objeto | "Nuevo". El título del formulario sí nombra el objeto: "Nuevo paciente", "Nueva agenda" |
 | Sumar una card dentro de un formulario o vista | **Agregar** + objeto | "Agregar antecedente" |
 | Guardar un registro nuevo | **Guardar** | "Guardar" |
-| Guardar la edición de un registro existente | **Guardar cambios** | "Guardar cambios" |
+| Guardar la edición de un registro existente | **Guardar cambios** | "Guardar cambios". Al guardar, el botón pasa a **Guardado** y queda deshabilitado hasta el siguiente cambio |
 | Descartar sin guardar | **Cancelar** | "Cancelar" |
 | Eliminar algo de forma irreversible | **Eliminar** + objeto | "Eliminar agenda" (no "Cancelar agenda") |
 | Exportar datos a un archivo | **Exportar** | "Exportar", "Exportar seleccionados" |
@@ -102,7 +103,7 @@ Términos que se escriben siempre igual en toda la interfaz. Construido con los 
 | Paciente | Usuario, cliente | La persona atendida. "Usuario" es quien usa el sistema. Excepción: "Tipo de usuario" como término normativo de afiliación |
 | Médico | Personal médico | Persona. "Médico general" es un rol; "Medicina general" es una especialidad |
 | Módulo | Sección, app | Cada área principal del rail de navegación |
-| Ajustes | Configuración | Ajustes de un módulo ("Ajustes de PyM"). Se prefiere por ser más corto |
+| Ajustes | Configuración | Ajustes de un módulo ("Ajustes de PyM"). Se prefiere por ser más corto. Excepción: "Configuración de espacio" conserva su nombre |
 | Registro de seguridad | Registro de acciones, auditoría, log | Historial de quién cambió qué |
 
 #### Historia clínica y atención
@@ -165,7 +166,7 @@ Se escriben siempre igual y, la primera vez que aparecen en una pantalla, tienen
 
 | Sigla | Forma correcta | Significado |
 |---|---|---|
-| PyM | PyM (nunca PYM) | Promoción y mantenimiento |
+| PyM | PyM (nunca PYM, salvo en los títulos de sección del sidebar) | Promoción y mantenimiento |
 | EPS | EPS | Entidad promotora de salud |
 | IPS | IPS | Institución prestadora de servicios de salud |
 | RIAS | RIAS | Rutas integrales de atención en salud |
@@ -182,7 +183,7 @@ No aplica: el contenido no usa tokens. La tipografía de cada texto está en [ty
 
 ## Do / Don't
 
-- ✅ "Nuevo paciente" · "Guardar" · "Guardar cambios" (al editar). ❌ "Aceptar", "Nuevo" sin objeto.
+- ✅ "Nuevo" · "Guardar" · "Guardar cambios" (al editar). ❌ "Aceptar", "Nuevo paciente" o "Nueva cita" en el botón de crear.
 - ✅ "¿Eliminar la agenda?". ❌ "¿Estás seguro de cancelar la agenda?" cuando la acción elimina.
 - ✅ "Este campo es obligatorio". ❌ "¡Error! Dato inválido".
 - ✅ "06/11/2026, 8:30". ❌ "6 de noviembre de 2026 - 8:30", "11/06/2026 8:30 AM".
