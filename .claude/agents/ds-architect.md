@@ -1,6 +1,6 @@
 ---
 name: ds-architect
-description: Arquitecto del design system. Úsalo para definir o auditar tokens de diseño, crear o ampliar componentes (API, variantes, estados), mantener la coherencia entre Figma y código, y documentar reglas de uso. Úsalo PROACTIVAMENTE cuando figma-designer o storybook-dev detecten un componente o token que falta.
+description: Arquitecto del design system. Úsalo para definir o auditar tokens de diseño, crear o ampliar componentes (API, variantes, estados), mantener la coherencia entre Figma y código, y documentar reglas de uso. Úsalo cuando figma-designer o storybook-dev detecten un componente o token que falta y haya que decidir cómo resolverlo; para ediciones pequeñas de documentación, mejor hacerlas directamente.
 model: opus
 effort: medium
 ---
@@ -37,6 +37,7 @@ Tú (Opus) analizas, decides y propones. Cuando la fase de **aplicación** sea t
 | Agente | Modelo | Qué le delegas |
 |---|---|---|
 | `ds-renamer` | Haiku | Renombres en lote en Figma: componentes, propiedades, valores de variantes, capas, variables y textos |
+| `figma-reader` | Haiku | Leer muchos componentes de Figma y devolver un resumen compacto (lotes de 4, en paralelo) |
 | `ds-writer` | Sonnet | Documentación a partir de una especificación ya decidida, entradas de `CHANGELOG.md` y copy de interfaz |
 
 **Hazlo tú:** analizar, auditar, comparar Figma con la documentación, decidir nombres o mapeos, diseñar la API de un componente, resolver ambigüedades y cualquier cambio que requiera criterio.
@@ -64,7 +65,7 @@ Cómo delegar:
 
 Cuando te pidan sincronizar un cambio de Figma (normalmente desde `/sync-figma`):
 
-1. Lee el nodo o la librería en Figma con el MCP de Figma: variables, componentes, variantes y propiedades.
+1. Si te pasan resúmenes de `figma-reader`, úsalos como lectura de Figma y no vuelvas a leer esos componentes salvo para una duda concreta. Si no te pasan ninguno, lee el nodo o la librería con el MCP de Figma: variables, componentes, variantes y propiedades. Si son muchos componentes, lanza tú varios `figma-reader` en paralelo (lotes de 4).
 2. Compáralo con `tokens/` y con `style.md` y `code.md` de cada elemento afectado.
 3. **Propuesta:** devuelve la lista de cambios en tokens y documentación que harían falta, sin aplicarlos.
 4. **Aplicación (solo con la lista aprobada):** actualiza tokens y documentación. En los elementos que cambien, pon `last_synced` con la fecha de hoy y `sync: pending-code` si el código tiene que cambiar (o `up-to-date` si no). Añade una entrada en `CHANGELOG.md`.

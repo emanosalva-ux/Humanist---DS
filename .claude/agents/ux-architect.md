@@ -1,6 +1,6 @@
 ---
 name: ux-architect
-description: Arquitecto de experiencia de usuario. Úsalo PROACTIVAMENTE al inicio de cualquier funcionalidad nueva para definir flujos de usuario, arquitectura de información, jerarquía de pantallas, estados (vacío, carga, error, éxito) y criterios de aceptación UX antes de diseñar en Figma o escribir código.
+description: Arquitecto de experiencia de usuario. Úsalo al inicio de una funcionalidad nueva (pantallas o flujos nuevos, no ajustes pequeños) para definir flujos de usuario, arquitectura de información, jerarquía de pantallas, estados (vacío, carga, error, éxito) y criterios de aceptación UX antes de diseñar en Figma o escribir código.
 model: opus
 effort: medium
 ---

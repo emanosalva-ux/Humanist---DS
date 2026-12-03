@@ -3,6 +3,9 @@
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
 ## 2026-12-02
+- **CLAUDE.md** — Nuevo, con las reglas de cuándo lanzar agentes (trabajo pequeño en la conversación principal, lotes en paralelo, retomar con `SendMessage`, encargo completo) y el aviso de `/clear` entre tareas.
+- **Agentes y `/design-feature`** — `ux-architect` y `ds-architect` dejan de lanzarse de forma proactiva. `/design-feature` comprueba primero si el cambio es pequeño y propone hacerlo directamente, y se salta `ux-architect` si ya hay especificación.
+- **Agente nuevo `figma-reader`** (Haiku) — Lee componentes de Figma y devuelve un resumen compacto, sin modificar nada. `/sync-figma` lo lanza en lotes de 4 componentes en paralelo y pasa los resúmenes a `ds-architect`, que ya no relee Figma; la aplicación retoma el mismo `ds-architect`.
 - **Agentes y `/design-feature`** — Para gastar menos: tras una aprobación o un cambio se retoma el mismo agente con `SendMessage` en lugar de lanzar otro; quien lanza un agente le pasa la lista de archivos que debe leer; `figma-designer` pasa la revisión de accesibilidad y la crítica una vez por entrega; `ds-architect` delega en `ds-writer` y `ds-renamer` solo el trabajo en lote.
 - **components/button** — Documentación nueva de `Button`, `Icon Button` y `Split Button` (4 archivos, `status: draft`, `sync: pending-code`). Tipos `primary`, `secondary`, `tertiary`, `quaternary` y `destructive`; tamaños `sm`, `md` y `lg`; foco con Focus Ring. `quaternary` es para casos específicos, como expandir y colapsar el sidebar.
 - **Figma: `Button`** — Nueva variante `quaternary` `sm`. La descripción del set ya no llama `ghost` a `tertiary`. Sin publicar.

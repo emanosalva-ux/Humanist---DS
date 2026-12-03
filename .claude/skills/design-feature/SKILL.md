@@ -19,11 +19,15 @@ Tú lanzas los agentes en orden y le pasas a cada uno lo que hizo el anterior.
 **Para ahorrar:**
 
 - **Continúa, no relances.** Cuando el usuario pida cambios o apruebe una propuesta, retoma el mismo agente con `SendMessage` (usa el ID que devolvió al lanzarlo): conserva lo que ya leyó. Lanza uno nuevo solo si el anterior ya no está disponible.
-- **Pasa una lista de archivos.** Al lanzar cada agente, dale la lista concreta de archivos de `design/` y `tokens/` que necesita para esta funcionalidad (las foundations que afectan y la doc de los elementos que usará). Así no lee la documentación entera. **En cada pausa (⏸) detente, muestra el resumen y espera la respuesta del usuario.** No avances sin una aprobación explícita.
+- **Pasa una lista de archivos.** Al lanzar cada agente, dale la lista concreta de archivos de `design/` y `tokens/` que necesita para esta funcionalidad (las foundations que afectan y la doc de los elementos que usará). Así no lee la documentación entera.
+
+**En cada pausa (⏸) detente, muestra el resumen y espera la respuesta del usuario.** No avances sin una aprobación explícita.
 
 ## 0. Preparación
 
 - Si el argumento no deja claro qué funcionalidad diseñar, pregunta antes de empezar.
+- **Comprueba el tamaño.** Si es un cambio pequeño (un ajuste en una pantalla existente, un texto, un estado más, un componente que ya existe en otro sitio), no encadenes los agentes: propón al usuario hacerlo directamente en la conversación y espera su respuesta. Sigue con este flujo solo si lo pide o si son pantallas o flujos nuevos.
+- **Salta lo que ya existe.** Si ya hay especificación UX en `docs/ux/`, no lances `ux-architect`: muéstrala en la pausa 1. Si no falta nada del sistema, sáltate el paso 2.
 - Identifica el archivo de Figma de destino. Si no viene en el argumento, pregúntalo antes del paso 3. Puede ser cualquier archivo que use la librería; la librería Humanist no se modifica en este paso.
 - Comprueba que el MCP de Figma está disponible. Si no lo está, pide al usuario que lo autorice con `/mcp`.
 
