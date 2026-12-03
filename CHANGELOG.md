@@ -2,6 +2,11 @@
 
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
+## 2026-12-02
+- **Agentes y `/design-feature`** — Para gastar menos: tras una aprobación o un cambio se retoma el mismo agente con `SendMessage` en lugar de lanzar otro; quien lanza un agente le pasa la lista de archivos que debe leer; `figma-designer` pasa la revisión de accesibilidad y la crítica una vez por entrega; `ds-architect` delega en `ds-writer` y `ds-renamer` solo el trabajo en lote.
+- **components/button** — Documentación nueva de `Button`, `Icon Button` y `Split Button` (4 archivos, `status: draft`, `sync: pending-code`). Tipos `primary`, `secondary`, `tertiary`, `quaternary` y `destructive`; tamaños `sm`, `md` y `lg`; foco con Focus Ring. `quaternary` es para casos específicos, como expandir y colapsar el sidebar.
+- **Figma: `Button`** — Nueva variante `quaternary` `sm`. La descripción del set ya no llama `ghost` a `tertiary`. Sin publicar.
+
 ## 2026-12-01
 - **components/badge** — Documentación nueva de `Badge` y `Badge Filter` (4 archivos, `status: draft`, `sync: pending-code`). `outline` solo en gris (intencionado); los iconos de `Badge`, incluida la `x`, son decorativos.
 - **Figma: `Badge` sin `color=brand-blue`** — Eliminadas las variantes `sm` y `md`. Las 12 instancias de `md` (todas en `🕹️ Playground`, bloques `criteria` y `filters`) se desvincularon antes. Sin publicar.
@@ -49,5 +54,5 @@ Cambios del design system, del más reciente al más antiguo. Cada entrada indic
 
 <!--
 ## AAAA-MM-DD
-- **components/button** — Nueva variante `ghost`. Docs actualizados; código pendiente (`sync: pending-code`).
+- **components/button** — Nueva variante sin fondo, entonces llamada `ghost` (hoy es `tertiary`). Código pendiente (`sync: pending-code`).
 -->

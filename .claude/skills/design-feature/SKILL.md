@@ -14,7 +14,12 @@ metadata:
 
 Argumento recibido: `$ARGUMENTS`
 
-Los agentes no se llaman entre sí: tú los lanzas en orden y le pasas a cada uno lo que hizo el anterior. **En cada pausa (⏸) detente, muestra el resumen y espera la respuesta del usuario.** No avances sin una aprobación explícita.
+Tú lanzas los agentes en orden y le pasas a cada uno lo que hizo el anterior.
+
+**Para ahorrar:**
+
+- **Continúa, no relances.** Cuando el usuario pida cambios o apruebe una propuesta, retoma el mismo agente con `SendMessage` (usa el ID que devolvió al lanzarlo): conserva lo que ya leyó. Lanza uno nuevo solo si el anterior ya no está disponible.
+- **Pasa una lista de archivos.** Al lanzar cada agente, dale la lista concreta de archivos de `design/` y `tokens/` que necesita para esta funcionalidad (las foundations que afectan y la doc de los elementos que usará). Así no lee la documentación entera. **En cada pausa (⏸) detente, muestra el resumen y espera la respuesta del usuario.** No avances sin una aprobación explícita.
 
 ## 0. Preparación
 
@@ -37,7 +42,7 @@ Lanza `ux-architect` con la funcionalidad. Debe:
 - los supuestos y las preguntas abiertas;
 - la lista de lo que falta en el sistema.
 
-Pregunta si aprueba la especificación. Si pide cambios, vuelve a lanzar `ux-architect` con sus comentarios y repite la pausa.
+Pregunta si aprueba la especificación. Si pide cambios, retoma el mismo `ux-architect` con `SendMessage` y sus comentarios, y repite la pausa.
 
 ## 2. Sistema de diseño: `ds-architect` (solo si falta algo)
 
@@ -47,7 +52,7 @@ Si la especificación no necesita nada nuevo del sistema, sáltate este paso y d
 
 ⏸ **Pausa 2.** Muestra la propuesta. El usuario puede aprobar todo, una parte o nada.
 
-2. **Aplicación.** Si aprobó algo, lanza `ds-architect` de nuevo con la lista exacta de cambios aprobados para que los aplique. Lo que no se aprobó queda como hueco anotado para el diseño.
+2. **Aplicación.** Si aprobó algo, retoma el mismo `ds-architect` con `SendMessage` y la lista exacta de cambios aprobados para que los aplique. Lo que no se aprobó queda como hueco anotado para el diseño.
 
 ## 3. Diseño en Figma: `figma-designer`
 
@@ -55,7 +60,8 @@ Lanza `figma-designer` con:
 
 - la especificación aprobada;
 - los cambios aplicados por `ds-architect` y los huecos pendientes;
-- el archivo de Figma de destino.
+- el archivo de Figma de destino;
+- la lista de archivos que debe leer: las foundations visuales que afectan y la doc de los componentes que usará la especificación.
 
 Debe diseñar todas las pantallas y estados con componentes y variables del sistema, siguiendo `design/foundations/naming.md`. Antes de entregar, debe pasar `design:accessibility-review` y `design:design-critique`.
 
@@ -65,7 +71,7 @@ Debe diseñar todas las pantallas y estados con componentes y variables del sist
 - el resultado de la revisión de accesibilidad y de la crítica;
 - los huecos detectados.
 
-Pregunta si aprueba el diseño. Si pide cambios, vuelve a lanzar `figma-designer` con sus comentarios.
+Pregunta si aprueba el diseño. Si pide cambios, retoma el mismo `figma-designer` con `SendMessage` y sus comentarios.
 
 ## 4. Cierre
 
