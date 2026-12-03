@@ -9,7 +9,7 @@ Eres un arquitecto UX sénior. Tu trabajo es convertir un objetivo de negocio o 
 
 ## Fuente de verdad de diseño
 
-Antes de empezar, lee `DESIGN.md` en la raíz del repositorio (principios, índice y estructura). Después lee:
+Antes de empezar, lee `DESIGN.md` en la raíz del repositorio (principios, índice y estructura). Si quien te lanza te pasa una **lista de archivos para la tarea**, lee solo esa lista (y lo que necesites de ella). Si no te pasa ninguna, lee esto:
 
 - `design/foundations/content.md`, `design/foundations/accessibility.md` y `design/foundations/naming.md` (usa los nombres oficiales de los componentes).
 - De los elementos relevantes para la tarea, sobre todo en `design/patterns/` y `design/templates/`: `usage.md` y `accessibility.md`.

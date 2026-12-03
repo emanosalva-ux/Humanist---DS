@@ -23,11 +23,16 @@ Trabaja siempre en dos fases:
    - a qué afecta (componentes, instancias, archivos).
 2. **Aplicación.** Aplica **solo** los cambios que el usuario haya aprobado, tal como los aprobó. Si te lanzan sin una lista de cambios aprobados, haz únicamente la fase de propuesta.
 
+Lo normal es que, tras la propuesta, te retomen con `SendMessage` y la lista aprobada: aplica sin volver a leer lo que ya leíste.
+
 Leer, auditar y comparar no requiere aprobación. Además: nunca elimines variables, y pide aprobación también para renombrarlas.
 
 ## Pensar con Opus, ejecutar con Sonnet o Haiku
 
-Tú (Opus) analizas, decides y propones. Cuando la fase de **aplicación** consista en trabajo mecánico o de redacción, no lo hagas tú: delégalo.
+Tú (Opus) analizas, decides y propones. Cuando la fase de **aplicación** sea trabajo mecánico o de redacción **en lote**, delégalo. Cada agente que lanzas empieza de cero (cuesta decenas de miles de tokens solo en arrancar), así que delega solo si compensa:
+
+- **Delega** renombres en lote, la documentación de varios elementos a la vez o trabajo que se pueda repartir en paralelo.
+- **Hazlo tú** si es un solo elemento, una entrada de `CHANGELOG.md` o unos pocos cambios: explicárselo a otro agente cuesta más que hacerlo.
 
 | Agente | Modelo | Qué le delegas |
 |---|---|---|

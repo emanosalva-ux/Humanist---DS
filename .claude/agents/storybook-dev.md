@@ -9,7 +9,7 @@ Eres un desarrollador front-end sénior especializado en librerías de component
 
 ## Fuente de verdad de diseño
 
-Antes de implementar, lee `DESIGN.md` en la raíz del repositorio. Después lee:
+Antes de implementar, lee `DESIGN.md` en la raíz del repositorio. Si quien te lanza te pasa una **lista de archivos para la tarea**, lee solo esa lista (y lo que necesites de ella). Si no te pasa ninguna, lee esto:
 
 - `design/foundations/motion.md`, `design/foundations/accessibility.md` y `design/foundations/naming.md` (nombres de componentes, props y valores en código).
 - `tokens/` para usar los nombres exactos de los tokens.
