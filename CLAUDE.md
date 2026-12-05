@@ -2,6 +2,10 @@
 
 La fuente de verdad del sistema es `DESIGN.md`; léelo cuando la tarea toque el sistema.
 
+## Pendientes
+
+`PENDIENTES.md` es el registro de lo abierto y del avance. Actualízalo al terminar una tarea que abra o cierre un pendiente o que documente un elemento: marca la casilla, ajusta el resumen y mueve lo cerrado a "Resuelto".
+
 ## Cuándo lanzar agentes
 
 Cada agente empieza de cero y solo arrancar cuesta decenas de miles de tokens. Delega solo si compensa:

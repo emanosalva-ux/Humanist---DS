@@ -1,0 +1,11 @@
+{
+  "name": "ds-humanist",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tokens": "node tokens/build.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "5.8.0"
+  }
+}
