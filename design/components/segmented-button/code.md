@@ -80,7 +80,7 @@ No hay estados de interacción en Figma: el item solo tiene la variante `selecte
 
 ## Casos límite
 
-- Ningún item seleccionado: no debería darse; si `value` no coincide, seleccionar el primero (pendiente de confirmar).
+- Ningún item seleccionado: no debería darse; si `value` no coincide, se selecciona el primero.
 - Más de 3 items: se permite, pero no se recomienda.
 - Solo icono: fuera de alcance; será otro componente.
 

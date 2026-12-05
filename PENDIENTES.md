@@ -1,0 +1,124 @@
+# Pendientes y avance del design system
+
+Registro interno para la construcción del sistema: qué está abierto, qué falta documentar y en qué vamos. No es parte de la documentación del design system.
+
+Última actualización: 2026-12-04. La lista de componentes se leyó de la librería de Figma ese día.
+
+## Resumen
+
+| Qué | Documentado | Total |
+|---|---|---|
+| Componentes (una carpeta por página de Figma) | 8 | 38 |
+| Patterns `Content/…` | 0 | 8 |
+| Table Criteria (pattern) | Parcial | 1 |
+| Template UI Shell | 0 | 1 |
+
+"Documentado" significa que existen los 4 archivos en `design/`. Ningún elemento tiene todavía código ni Storybook.
+
+## Abierto
+
+### Diseño y accesibilidad
+
+- [ ] **Anillo de foco en Dark (todo el sistema):** `color/border/action/primary-event` sobre `color/background/page` da 1,89:1; el mínimo es 3:1. En Light cumple (8,23:1).
+
+### Contraste por verificar
+
+- [ ] Avatar: iniciales sobre fondos de acento, sobre todo `yellow` y `orange`.
+- [ ] Badge: texto sobre fondos de acento, sobre todo `yellow` y `orange`.
+- [ ] Button: borde de `secondary` (`color/border/base`), mínimo 3:1.
+- [ ] Pagination: texto de los items.
+- [ ] Radio Button: `color/border/accent/primary` sobre `color/background/page`, mínimo 3:1.
+- [ ] ScrollBar: `thumb` (`color/background/action/secondary-small`), mínimo 3:1.
+- [ ] Search: `placeholder` (4,5:1) y borde `color/border/caption` (3:1) sobre `color/background/surface-1`.
+
+### Decisiones por tomar
+
+- [ ] ScrollBar: cómo se ve la esquina cuando se cruzan las dos barras.
+- [ ] ScrollBar: si la barra y el color del `thumb` llevan transición.
+- [ ] Search: validar las propuestas de `placeholder`, `results`, `ariaLabel` y los eventos.
+- [ ] Table Criteria: qué hace la `x` del chip de orden (ocultarla o volver al orden por defecto).
+- [ ] Pagination: revisar el área táctil del item en móvil cuando se defina el responsive.
+
+### Tokens
+
+- [ ] Exportar el resto de categorías: espaciado, tipografía, radios, sombras (effect styles), iconografía, breakpoints y motion. Hoy solo están color y opacidad.
+- [ ] Crear un comando para repetir la importación desde Figma.
+- [ ] Definir cómo recibe la aplicación `theme.css` (copiarlo o publicar un paquete).
+- [ ] Revisar las 4 vulnerabilidades moderadas que reporta `npm audit` en dependencias de Style Dictionary.
+
+### Figma (según el CHANGELOG; confirmar si siguen abiertos)
+
+- [ ] Página `🎨 Foundations`: versión del pie, umbral de columnas en Grid y resto de la auditoría.
+- [ ] Decisiones sobre nombres ambiguos tras el renombrado de propiedades.
+- [ ] Publicar la librería: varios cambios quedaron anotados como "Sin publicar".
+
+## Componentes
+
+Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`_Nombre`) se documentan dentro de su componente.
+
+| ✓ | Página de Figma | Componentes que incluye | Notas |
+|---|---|---|---|
+| ✅ | Avatar | Avatar, Avatar Group | |
+| ✅ | Badge | Badge, Badge Filter | |
+| ✅ | Button | Button, Icon Button, Split Button | |
+| ⬜ | Breadcrumb | Breadcrumb, Breadcrumb Item, Heading Breadcrumb, Heading Breadcrumb Item | |
+| ⬜ | Calendar | Agenda Slot, Calendar Header, Calendar Panel, Timeline | |
+| ⬜ | Card | Card/Feedback, Card/KPI, Card/KPI Status, Card/KPI Status Group, Card/Patient, Card/Patient Detail, Card/Template Version, Card/Attention, Card/Detail, Card/Summary, Card/Table, Card/Panel, Card/Link, Profile Validation, Folder, Folder Group, Patient Table, RecordSections | Familia grande: puede necesitar varias carpetas |
+| ⬜ | Chart | Vertical Bar, Vertical Bar Segment, Horizontal Bar Segment, Horizontal Progress Bar, Horizontal Stacked Bar, Vertical Stacked Bar, Card/Chart, Chart/Detail, Chart/Vertical Stacked Bar, Chart/Horizontal Stacked Bar, Chart/KPI, Chart Detail Row, Chart Axis Tick | |
+| ⬜ | Checkbox | Checkbox, Checkbox Item, Checkbox Group | |
+| ⬜ | Contextual Menu | Contextual Menu, Contextual Menu Item | |
+| ⬜ | Date Picker | Date Picker/Standard, Date Picker/With Range | |
+| ⬜ | Divider | Divider | Bloquea Table Criteria |
+| ⬜ | Drawer | Form Drawer, Patient Drawer, Drawer Timeline | |
+| ⬜ | Empty State | Empty State | |
+| ⬜ | File Upload | File Upload, Dropzone, Uploaded File | |
+| ⬜ | Filter and Sort | Filter and Sort, Filter Row | |
+| ⬜ | Filter Button | Filter Button, Filter Button Group, Filter Bar | |
+| ⬜ | Focus Ring | Focus Ring | |
+| ⬜ | Form | General Actions Form, Accordion Form, Accordion Form Group, Form Record, Form Record Group | |
+| ⬜ | Header | Nav Bar/Default, Nav Bar/Settings, Heading, Heading Profile, Heading/Icon, Focus Bar | |
+| ⬜ | Input Field | Input Field, Inline Options Field, Dropdown Select, Dropdown Menu, Date Input, Text Area, Input OTP | |
+| ⬜ | List | List Selection | |
+| ⬜ | Modal | Modal | |
+| ⬜ | Notification menu | Notification Menu, Notification, Reminder | |
+| ✅ | Pagination | Pagination, Pagination Item | |
+| ⬜ | Progress Indicator | Progress Indicator, Progress Indicator Item | |
+| ✅ | Radio Button | Radio Button Group, Radio Button Item | |
+| ✅ | ScrollBar | ScrollBar | |
+| ✅ | Search | Search | |
+| ✅ | Segmented Button | Segmented Button, Segmented Button Item | |
+| ⬜ | Selection Pill | Selection Pill, Selection Pill Group | |
+| ⬜ | Sidebar | Sidebar, Sidebar Item, Sidebar Rail Button, Sidebar/Rail, Sidebar/Settings, Sidebar/Pages (con Item, Group, Rail, Rail Button, Rail Panels), Logo / His + Manager | |
+| ⬜ | Slider | Slider | |
+| ⬜ | Switch | Switch, Switch Group | |
+| ⬜ | Table | Table, Table Toolbar, Table Title, Table Column, Table Info Column, Table Info Cell | Bloquea Table Criteria |
+| ⬜ | Tabs | Tabs, Tabs Item | |
+| ⬜ | Timeline | Timeline, Timeline/Item | |
+| ⬜ | Toast | Toast | |
+| ⬜ | Tooltip | Tooltip, Tooltip Item | |
+
+## Patterns
+
+| ✓ | Pattern | Notas |
+|---|---|---|
+| 🟡 | Table Criteria | Escrito en parte: falta documentar Table, Table Toolbar y Divider |
+| ⬜ | Content/List | |
+| ⬜ | Content/Record | |
+| ⬜ | Content/Dashboard | |
+| ⬜ | Content/Menu | |
+| ⬜ | Content/Timeline | |
+| ⬜ | Content/Form | |
+| ⬜ | Content/Settings | |
+| ⬜ | Content/Calendar Month | |
+
+## Templates
+
+| ✓ | Template | Notas |
+|---|---|---|
+| ⬜ | UI Shell (App, Focus, Settings) | Se documentan juntos en `design/templates/ui-shell/` |
+
+## Resuelto
+
+- 2026-12-04 · Segmented Button: contraste del texto verificado en Light y Dark.
+- 2026-12-04 · Segmented Button: si `value` no coincide con ningún item, se selecciona el primero.
+- 2026-12-04 · Segmented Button: se da por resuelto el bajo contraste del fondo del segmento seleccionado y no se requiere otra comparación con Figma.

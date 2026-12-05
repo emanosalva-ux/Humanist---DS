@@ -90,7 +90,7 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 
 ## Tokens relacionados
 
-Variables de Figma: colecciones `.primitives` (`color/*`, `opacity/*`) y `semantic` (`color/*`, `opacity/disabled`). Pendiente de exportar a `tokens/`.
+Variables de Figma: colecciones `.primitives` (`color/*`, `opacity/*`) y `semantic` (`color/*`, `opacity/disabled`). Exportadas en `tokens/color/`.
 
 ## Do / Don't
 

@@ -14,7 +14,7 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
 | Elementos deshabilitados | Exentos |
 
 - Se valida en los modos **Light y Dark**.
-- Pares pendientes de verificar: `color/text-icon/placeholder` y `color/border/caption` sobre `color/background/surface-1`; `color/text-icon/secondary` sobre `color/background/surface-2`; `color/border/accent/primary` sobre `color/background/page`.
+- Pares pendientes de verificar: `color/text-icon/placeholder` y `color/border/caption` sobre `color/background/surface-1`; `color/border/accent/primary` sobre `color/background/page`.
 
 ### 2. Foco visible
 

@@ -2,6 +2,10 @@
 
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
+## 2026-12-04
+- **tokens/color** — Colores y opacidad exportados de Figma a `tokens/color/` en formato DTCG (primitivos, semánticos Light y Dark). Style Dictionary genera `build/tokens/theme.css` para Tailwind 4 (`npm run tokens`). Las clases no repiten el grupo (`bg-page`, `text-base`, `border-base`); `text-base` es color, no tamaño de letra. Prueba: falta el resto de categorías y automatizar la importación.
+- **components/segmented-button** — Contraste de texto e iconos verificado en Light y Dark: cumple 4,5:1. Confirmado: si `value` no coincide con ningún item, se selecciona el primero. Solo documentación.
+
 ## 2026-12-02
 - **patterns/table-criteria** — Documentación nueva del pattern de orden y filtros de las tablas (`_Table Criteria`, chips `Badge Filter` y botones `filter`/`sort` de `Table Toolbar`; 4 archivos, `status: draft`, `sync: pending-docs`: queda pendiente hasta documentar `Table`, `Table Toolbar` y `Divider`). Label "Campo: valor" con el valor en estilo oración; chip de orden primero, luego divisor y filtros; cada filtro corresponde a una columna visible; orden por defecto "Fecha: más reciente" (la regla se mueve aquí desde `element-types`) con la excepción "Fecha: Desde hoy" en listados de citas futuras; direcciones como "Hora de cita: más próxima". Pendiente: qué hace la `x` del chip de orden.
 - **element-types** — Las tablas se muestran por defecto por fecha de creación del registro, del más reciente al más antiguo.
