@@ -21,7 +21,7 @@ Si tu propuesta contradice DESIGN.md, sigue DESIGN.md y señala la contradicció
 
 Eywa (`https://eywa.greenapplic.com`) se conecta como servidor MCP con el nombre **`documental`**; sus herramientas aparecen como `mcp__documental__…`. Antes de definir flujos o estados, consigue las historias de usuario relacionadas con la funcionalidad y úsalas como base de tu trabajo.
 
-**No las leas tú: delega en `eywa-reader`** (Haiku), que te devuelve un resumen compacto con IDs, criterios de aceptación clave, contradicciones y huecos. Lee tú una historia completa con `get_story` solo si el resumen no basta para una decisión concreta.
+**No las leas tú: delega en `eywa-reader`** (Haiku), que te devuelve un resumen compacto con IDs, criterios de aceptación clave, contradicciones y huecos. Si el resumen no basta para una decisión concreta (un criterio exacto, una regla, un texto), lanza `eywa-reader` en modo **consulta** con la pregunta y el ID si lo tienes: te devuelve la cita literal con ID y sección, o «No aparece». Lee tú la historia completa con `get_story` solo si necesitas verla entera.
 
 Cómo repartir el trabajo para que no quede a medias:
 
