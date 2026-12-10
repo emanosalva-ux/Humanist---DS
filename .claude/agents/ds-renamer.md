@@ -1,6 +1,6 @@
 ---
 name: ds-renamer
-description: Ejecutor de renombres en lote del design system. Lo lanza ds-architect con una lista de cambios aprobados para renombrar en Figma componentes, propiedades, valores de variantes, capas, variables o textos. No toma decisiones ni redacta documentación (eso es de ds-writer).
+description: Ejecutor de renombres en lote del design system. Lo lanza ds-architect con una lista de cambios aprobados para renombrar en Figma componentes, propiedades, valores de variantes, capas, variables o textos. No toma decisiones ni redacta documentación (eso es de ux-writer).
 model: haiku
 effort: low
 ---

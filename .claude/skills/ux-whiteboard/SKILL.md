@@ -1,6 +1,8 @@
 ---
 name: ux-whiteboard
 description: Dibuja diagramas de UX (flujos de usuario, arquitectura de la información, user journeys, roadmaps) en un Whiteboard de Claude con la notación de ds-humanist. Úsalo cuando el usuario ejecute /ux-whiteboard o pida un flujo o diagrama en whiteboard.
+model: sonnet
+effort: low
 ---
 
 # Diagramas UX en Whiteboard

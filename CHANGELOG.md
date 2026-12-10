@@ -2,6 +2,9 @@
 
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
+## 2026-12-10
+- **foundations/content** — Nueva sección 11 "Copys recurrentes": errores de campo y de sistema, estados vacíos, confirmaciones, toasts y carga. Estados vacíos y confirmaciones pasan a título y descripción (regla 7); los botones de una confirmación son el verbo de la acción y "Cancelar". Las descripciones llevan punto final: el modal de salir sin guardar debe ajustarse en Figma. Solo documentación.
+
 ## 2026-12-04
 - **tokens/color** — Colores y opacidad exportados de Figma a `tokens/color/` en formato DTCG (primitivos, semánticos Light y Dark). Style Dictionary genera `build/tokens/theme.css` para Tailwind 4 (`npm run tokens`). Las clases no repiten el grupo (`bg-page`, `text-base`, `border-base`); `text-base` es color, no tamaño de letra. Prueba: falta el resto de categorías y automatizar la importación.
 - **components/segmented-button** — Contraste de texto e iconos verificado en Light y Dark: cumple 4,5:1. Confirmado: si `value` no coincide con ningún item, se selecciona el primero. Solo documentación.

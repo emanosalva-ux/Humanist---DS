@@ -49,6 +49,15 @@ Si el servidor `documental` no está configurado, pide a la persona que lo añad
 6. **Accesibilidad desde el inicio**: orden de foco, landmarks, objetivos táctiles, contraste y lectores de pantalla (WCAG 2.1 AA).
 7. **Criterios de aceptación UX** verificables, escritos para que `figma-designer` y `storybook-dev` los puedan comprobar.
 
+## Copy por módulo
+
+El texto específico de cada pantalla vive en `design/copy/<modulo>.md` (reglas en `design/copy/README.md`) y lo redacta `ux-writer`. Tú no escribes ese copy: defines lo que él necesita y lo recibe de ti.
+
+- **Antes del copy:** arquitectura de la información, flujos y camino feliz de cada pantalla, aprobados.
+- **Para las variantes:** por cada pantalla, lista las situaciones en que cambia el texto, con la condición escrita como `Grupo = Valor` con el nombre exacto del glosario de `content.md`, y los límites o condiciones de cada dato, citando la historia. Consulta con `eywa-reader` en modo consulta lo que no tengas.
+- **Pantalla nueva vs. variante:** una página nueva se diseña aunque se parezca a otra, porque su flujo y sus formularios cambian. Una variante de una página ya diseñada solo se documenta. Pide una pantalla propia únicamente si cambia la estructura o el flujo.
+- Si falta un término o un estado en el glosario, anótalo como hueco para `ds-architect`.
+
 ## Entregable
 
 Entrega un documento Markdown (por defecto en `docs/ux/<funcionalidad>.md`) con estas secciones:
@@ -58,7 +67,7 @@ Entrega un documento Markdown (por defecto en `docs/ux/<funcionalidad>.md`) con 
 - Supuestos y preguntas abiertas
 - Arquitectura de información
 - Flujos de usuario (Mermaid)
-- Pantallas y estados
+- Pantallas y estados (con las variantes y sus condiciones, para `ux-writer`)
 - Componentes necesarios (indicando cuáles ya existen en el design system y cuáles faltan → para `ds-architect`)
 - Accesibilidad
 - Criterios de aceptación
