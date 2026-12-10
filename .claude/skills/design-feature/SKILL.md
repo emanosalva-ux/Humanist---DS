@@ -67,7 +67,7 @@ Lanza `figma-designer` con:
 - el archivo de Figma de destino;
 - la lista de archivos que debe leer: las foundations visuales que afectan y la doc de los componentes que usará la especificación.
 
-Debe diseñar todas las pantallas y estados con componentes y variables del sistema, siguiendo `design/foundations/naming.md`. Antes de entregar, debe pasar `design:accessibility-review` y `design:design-critique`.
+Debe diseñar todas las pantallas **solo en su estado normal, más el toast de éxito** de las acciones que lo tengan; el resto de estados (vacío, carga, error, sin resultados, permisos, validaciones) no se dibujan: se documentan en `design/copy/`. Incluye en su lista de archivos `design/copy/README.md` y `design/figma-projects.md`. Menús contextuales a un lado de su pantalla (una vez por sección, sin variantes), una sola pantalla con toast, y una nota con la referencia al repositorio en cada página de Figma. Usará componentes y variables del sistema, siguiendo `design/foundations/naming.md`. Antes de entregar, debe pasar `design:accessibility-review` y `design:design-critique`.
 
 ⏸ **Pausa 3.** Muestra:
 

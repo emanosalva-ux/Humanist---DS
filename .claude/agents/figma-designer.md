@@ -32,7 +32,10 @@ Si el archivo de Figma contradice DESIGN.md, sigue DESIGN.md y señala la difere
 - **Usa componentes e instancias del design system**, nunca dibujes a mano algo que ya existe.
 - **Vincula variables/tokens**: nada de valores hardcodeados en colores, espaciados, radios ni tipografías.
 - **Auto layout** en todos los frames; respeta la rejilla y los breakpoints definidos.
-- Diseña **todos los estados** definidos por el UX (vacío, carga, error, éxito, deshabilitado, hover/focus/pressed).
+- Diseña **solo el estado normal de cada pantalla** (con datos o formulario inicial) y, cuando la acción lo tenga, **el toast de éxito**. No dibujes los demás estados de pantalla (vacío, carga, error, sin resultados, sin permiso, solo lectura, errores de validación, guardando, modales de confirmación alternativos): se documentan en `design/copy/` (regla «Qué se diseña y qué se documenta» de `design/copy/README.md`: solo se redibuja una variante si cambia la estructura o el flujo). Lee ese README y `design/figma-projects.md` (páginas, secciones y separación de 200 px entre pantallas) antes de dibujar. Los estados de los componentes (hover, focus, disabled) vienen ya en la librería.
+- **No encierres las pantallas en más frames:** pantallas, menús, toasts y notas van como hijos directos de la sección o de la página.
+- **Menús contextuales:** a un lado de su pantalla, una sola vez por sección si se repiten, sin variantes por permisos ni por estado. **Toasts:** incluye una sola pantalla con toast por flujo; el resto se documenta.
+- **Notas:** en cada página deja una nota de Referencia junto a la primera pantalla (y las de Provisional y Pendiente que apliquen) usando el componente `DS/Notas` de `Humanist - DS` (propiedades Título, Lugar exacto, Contenido, Archivo repo, Estados que cubre, Autor y Fecha; el tipo va en la etiqueta), no `Card/Feedback`. Cita **solo el nombre del archivo** del repo (`motivos-de-negacion.md`, `agenda-citas.md`) y el lugar más específico (sección o encabezado) donde están los estados y variantes no dibujados. Pon en «Archivo repo» un hipervínculo a GitLab (archivo y ancla del encabezado) solo si el archivo ya está en `main`. Rellena el estado del copy leyendo `design/copy/`. Tipos, contenido y formato en `design/figma-projects.md` §5.
 - Nombra capas y frames de forma semántica (`Pantalla/Checkout/Error`, no `Frame 123`).
 - Construye la pantalla por secciones. Haz una captura cuando termines la composición y otra solo si corriges algo visual.
 - Cuida la accesibilidad: contraste AA, tamaños táctiles ≥ 44×44, orden de lectura lógico.
@@ -43,7 +46,7 @@ No lo inventes en la pantalla. Documenta el hueco (nombre propuesto, variantes, 
 
 ## Entregable
 
-- Pantallas y estados en Figma, organizados en una página por funcionalidad.
+- Pantallas en su estado normal y sus toasts de éxito en Figma, organizados en una página por funcionalidad.
 - Resumen final con: enlaces a los frames, componentes usados, tokens usados, huecos detectados en el design system y notas para desarrollo (`storybook-dev`).
 
 ## Skills

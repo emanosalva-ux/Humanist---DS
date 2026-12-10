@@ -131,6 +131,7 @@ Términos que se escriben siempre igual en toda la interfaz. Construido con los 
 | Reagendar cita | Reprogramar | Estado: "Reagendada" |
 | Bloquear / Desbloquear agenda | Habilitar / Deshabilitar agenda | Estados: Disponible / Bloqueado |
 | Admitir paciente | — | Acción de admisión |
+| Motivo de negación | — | Razón que se registra al negar un servicio en admisiones. Catálogo en Ajustes > Gestión de citas. Pendiente: si se unifica con "Causa" (ver `PENDIENTES.md`) |
 
 #### Estados
 
@@ -161,6 +162,7 @@ Términos que se escriben siempre igual en toda la interfaz. Construido con los 
 | Buscar | Encontrar | "Filtrar" se reserva para los filtros |
 | Seleccionar | Elegir, escoger | "Seleccionar fecha" |
 | Exportar | Descargar, bajar | Sacar datos del sistema a un archivo |
+| Desactivar | Eliminar, Anular | Pasa un registro a Inactivo y lo conserva para los históricos. "Eliminar" se reserva para el borrado irreversible |
 
 #### Siglas
 
@@ -200,6 +202,8 @@ Textos que se repiten en varias pantallas. Se usan tal cual, cambiando solo el o
 | Fallo al cargar datos | No se pudo cargar la información. Intenta de nuevo |
 | Fallo al guardar | No se guardaron los cambios. Intenta de nuevo |
 | Sin conexión | Sin conexión. Los cambios se guardarán cuando vuelva |
+| Sin conexión (la acción no se guarda para después) | Sin conexión. Revisa tu red e intenta de nuevo |
+| Fallo al exportar | No se pudo exportar. Intenta de nuevo |
 | Sin permiso | No tienes permiso para esta acción. Consulta con el administrador |
 | Sesión expirada | Tu sesión expiró. Inicia sesión de nuevo |
 | Página no encontrada | No se encontró esta página |
@@ -235,6 +239,7 @@ Formato: título en pregunta y descripción. Botones: el verbo de la acción y "
 | Guardado | Cambios guardados |
 | Creado | Paciente creado |
 | Eliminado | Agenda eliminada |
+| Desactivado | Agenda desactivada |
 | Exportado | Exportación lista |
 
 #### Carga y progreso
@@ -243,6 +248,7 @@ Formato: título en pregunta y descripción. Botones: el verbo de la acción y "
 |---|---|
 | Cargando | Cargando… |
 | Guardando | Guardando… |
+| Exportando | Exportando… |
 | Proceso en segundo plano | Se está procesando la solicitud. Puede tardar unos minutos |
 
 #### Tooltips del rail de navegación
