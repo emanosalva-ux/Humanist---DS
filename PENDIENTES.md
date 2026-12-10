@@ -2,13 +2,13 @@
 
 Registro interno para la construcción del sistema: qué está abierto, qué falta documentar y en qué vamos. No es parte de la documentación del design system.
 
-Última actualización: 2026-12-04. La lista de componentes se leyó de la librería de Figma ese día.
+Última actualización: 2026-12-10. La lista de componentes se leyó de la librería de Figma ese día.
 
 ## Resumen
 
 | Qué | Documentado | Total |
 |---|---|---|
-| Componentes (una carpeta por página de Figma) | 8 | 38 |
+| Componentes (una carpeta por página de Figma) | 9 | 38 |
 | Patterns `Content/…` | 0 | 8 |
 | Table Criteria (pattern) | Parcial | 1 |
 | Template UI Shell | 0 | 1 |
@@ -85,7 +85,7 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 | ⬜ | Checkbox | Checkbox, Checkbox Item, Checkbox Group | |
 | ⬜ | Contextual Menu | Contextual Menu, Contextual Menu Item | |
 | ⬜ | Date Picker | Date Picker/Standard, Date Picker/With Range | |
-| ⬜ | Divider | Divider | Bloquea Table Criteria |
+| ✅ | Divider | Divider | |
 | ⬜ | Drawer | Form Drawer, Patient Drawer, Drawer Timeline | |
 | ⬜ | Empty State | Empty State | |
 | ⬜ | File Upload | File Upload, Dropzone, Uploaded File | |
@@ -118,7 +118,7 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 
 | ✓ | Pattern | Notas |
 |---|---|---|
-| 🟡 | Table Criteria | Escrito en parte: falta documentar Table, Table Toolbar y Divider |
+| 🟡 | Table Criteria | Escrito en parte: falta documentar Table y Table Toolbar (Divider ya está) |
 | ⬜ | Content/List | |
 | ⬜ | Content/Record | |
 | ⬜ | Content/Dashboard | |

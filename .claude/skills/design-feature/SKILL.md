@@ -42,7 +42,7 @@ Lanza `ux-architect` con la funcionalidad. Debe:
 ⏸ **Pausa 1.** Muestra al usuario:
 
 - las historias consideradas;
-- los flujos y las pantallas;
+- los flujos y las pantallas, **con sus diagramas**: copia en el mensaje los bloques Mermaid de «Flujos de usuario» tal cual, uno por flujo, y enlaza el archivo en la sección del flujo (ruta clicable `docs/ux/<funcionalidad>.md:<línea>`). Si el archivo ya está en `main`, añade además la URL de GitLab con el ancla `#flujos-de-usuario`, donde GitLab dibuja los diagramas. No dibujes whiteboard salvo que el usuario lo pida;
 - los supuestos y las preguntas abiertas;
 - la lista de lo que falta en el sistema.
 
