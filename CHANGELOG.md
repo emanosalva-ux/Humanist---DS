@@ -3,6 +3,7 @@
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
 ## 2026-12-10
+- **foundations/content** — Tooltips del `Sidebar/Rail`: cada botón muestra el nombre de su módulo, en estilo oración y sin la flecha (↴) del nombre de capa. Los tooltips que dependen de la pantalla (p. ej. Metas PyM) quedan pendientes para el copy del módulo (`PENDIENTES.md`). Solo documentación.
 - **foundations/content** — Nueva sección 11 "Copys recurrentes": errores de campo y de sistema, estados vacíos, confirmaciones, toasts y carga. Estados vacíos y confirmaciones pasan a título y descripción (regla 7); los botones de una confirmación son el verbo de la acción y "Cancelar". Las descripciones llevan punto final: el modal de salir sin guardar debe ajustarse en Figma. Solo documentación.
 
 ## 2026-12-04
