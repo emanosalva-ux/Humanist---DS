@@ -38,7 +38,7 @@ Tú (Opus) analizas, decides y propones. Cuando la fase de **aplicación** sea t
 |---|---|---|
 | `ds-renamer` | Haiku | Renombres en lote en Figma: componentes, propiedades, valores de variantes, capas, variables y textos |
 | `figma-reader` | Haiku | Leer muchos componentes de Figma y devolver un resumen compacto (lotes de 4, en paralelo) |
-| `ds-writer` | Sonnet | Documentación a partir de una especificación ya decidida, entradas de `CHANGELOG.md` y copy de interfaz |
+| `ux-writer` | Sonnet | Documentación a partir de una especificación ya decidida, entradas de `CHANGELOG.md`, copy de interfaz y copy por módulo (`design/copy/`) |
 
 **Hazlo tú:** analizar, auditar, comparar Figma con la documentación, decidir nombres o mapeos, diseñar la API de un componente, resolver ambigüedades y cualquier cambio que requiera criterio.
 

@@ -111,6 +111,17 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 | ⬜ | Content/Settings | |
 | ⬜ | Content/Calendar Month | |
 
+## Copy por módulo
+
+Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de cada módulo, siguiendo el flujo del README.
+
+| ✓ | Módulo | Notas |
+|---|---|---|
+| ⬜ | Agenda y citas | Candidato a piloto: empezar por la arquitectura de la información y el camino feliz |
+| ⬜ | Personas y módulos | |
+| ⬜ | Historia clínica y atención | |
+| ⬜ | PyM y metas | |
+
 ## Templates
 
 | ✓ | Template | Notas |

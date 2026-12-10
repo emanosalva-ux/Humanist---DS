@@ -1,6 +1,6 @@
 # Contenido y tono de voz
 
-Cómo escribe el producto: tono, trato, mayúsculas, formatos y tipos de mensaje. Aplica a todos los textos de la interfaz.
+Cómo escribe el producto: tono, trato, mayúsculas, formatos y tipos de mensaje. Aplica a todos los textos de la interfaz. El texto concreto de cada pantalla y sus variantes está en [`design/copy/`](../copy/README.md).
 
 ## Reglas de uso
 
@@ -64,10 +64,12 @@ Cómo escribe el producto: tono, trato, mayúsculas, formatos y tipos de mensaje
 
 ### 7. Estados vacíos, confirmaciones y toasts
 
-- **Estado vacío:** qué no hay y qué puede hacer el usuario. Ejemplo: "Aún no hay registros. Crea el primero".
-- **Confirmación de una acción destructiva:** pregunta directa con la acción concreta, sin "¿Estás seguro…?", y botones con el verbo. Ejemplo: "¿Eliminar la agenda?" · "Eliminar" / "Cancelar".
-- **Salir con cambios sin guardar:** "Si sales ahora, se perderán los datos que ingresaste" · "Salir" / "Cancelar".
+- **Estado vacío:** título (qué no hay) y descripción (qué puede hacer el usuario), con botón opcional. Ejemplo: "Aún no hay agendas" · "Crea la primera para empezar."
+- **Confirmación:** siempre título en pregunta con la acción concreta, sin "¿Estás seguro…?", y descripción con la consecuencia. Los botones son el verbo de la acción y "Cancelar". Ejemplo: "¿Eliminar la agenda?" · "Esta acción no se puede deshacer." · "Eliminar" / "Cancelar".
+- **Salir con cambios sin guardar:** "¿Salir sin guardar?" · "Si sales ahora, se perderán los datos que ingresaste." · "Salir" / "Cancelar".
 - **Toast:** una frase corta en pasado sobre lo que ocurrió ("Cambios guardados").
+
+Los textos recurrentes de cada situación están en la sección 11.
 
 ### 8. Formatos
 
@@ -176,6 +178,72 @@ Se escriben siempre igual y, la primera vez que aparecen en una pantalla, tienen
 | Sisbén | Sisbén | Sistema de identificación de potenciales beneficiarios |
 | RDA | RDA | Resumen digital de atención: documento electrónico estandarizado con los datos clínicos más importantes de una atención (consulta, urgencia u hospitalización), que se comparte en el sistema de interoperabilidad de la historia clínica electrónica |
 | RETHUS | RETHUS | Registro único nacional del talento humano en salud |
+
+### 11. Copys recurrentes
+
+Textos que se repiten en varias pantallas. Se usan tal cual, cambiando solo el objeto (paciente, agenda, cita…). Los botones salen de la regla 4 y las descripciones llevan punto final (regla 9). Los textos del sistema no nombran al producto ni usan "nosotros": se redactan de forma directa o impersonal.
+
+#### Errores de campo (helper)
+
+| Situación | Copy |
+|---|---|
+| Campo obligatorio vacío | Este campo es obligatorio |
+| Formato inválido | Revisa el formato. Ejemplo: DD/MM/AAAA |
+| Fecha fuera de rango | La fecha no puede ser posterior a hoy |
+| Valor duplicado | Ya existe un paciente con este documento |
+| Mínimo o máximo | Escribe entre 10 y 150 caracteres |
+
+#### Errores de sistema
+
+| Situación | Copy |
+|---|---|
+| Fallo al cargar datos | No se pudo cargar la información. Intenta de nuevo |
+| Fallo al guardar | No se guardaron los cambios. Intenta de nuevo |
+| Sin conexión | Sin conexión. Los cambios se guardarán cuando vuelva |
+| Sin permiso | No tienes permiso para esta acción. Consulta con el administrador |
+| Sesión expirada | Tu sesión expiró. Inicia sesión de nuevo |
+| Página no encontrada | No se encontró esta página |
+
+No se nombran los botones en el texto ("Reintentar", "Volver"): la acción disponible ya se ve en pantalla.
+
+#### Estados vacíos
+
+Formato: título, descripción y botón opcional, centrados.
+
+| Situación | Título | Descripción |
+|---|---|---|
+| Sin registros | Aún no hay agendas | Crea la primera para empezar. |
+| Falta un filtro previo | Selecciona una ciudad para ver la agenda | Para ver las agendas disponibles, primero selecciona una ciudad. |
+| Búsqueda sin resultados | No hay resultados | Prueba con otra búsqueda o cambia los filtros. |
+| Gráfico sin datos | No hay datos para mostrar | Cambia el periodo para ver la información. |
+
+#### Confirmaciones
+
+Formato: título en pregunta y descripción. Botones: el verbo de la acción y "Cancelar".
+
+| Situación | Título | Descripción |
+|---|---|---|
+| Eliminar | ¿Eliminar la agenda? | Esta acción no se puede deshacer. |
+| Salir sin guardar | ¿Salir sin guardar? | Si sales ahora, se perderán los datos que ingresaste. |
+| Salir de un flujo | ¿Salir sin agendar la cita? | Si sales ahora, se perderán los datos que ingresaste. |
+| Bloquear | ¿Bloquear la agenda? | Los pacientes no podrán agendar citas en ella. |
+
+#### Toasts de éxito
+
+| Situación | Copy |
+|---|---|
+| Guardado | Cambios guardados |
+| Creado | Paciente creado |
+| Eliminado | Agenda eliminada |
+| Exportado | Exportación lista |
+
+#### Carga y progreso
+
+| Situación | Copy |
+|---|---|
+| Cargando | Cargando… |
+| Guardando | Guardando… |
+| Proceso en segundo plano | Se está procesando la solicitud. Puede tardar unos minutos |
 
 ## Tokens relacionados
 

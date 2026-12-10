@@ -27,6 +27,7 @@ tokens/                  ← valores (JSON, estándar DTCG): fuente de verdad
 design/
 ├── foundations/         ← color, typography, spacing, elevation, shape, motion, iconography, accessibility, content
 ├── components/          ← componentes individuales reutilizables
+├── copy/                ← texto específico de cada pantalla y sus variantes, por módulo
 ├── patterns/            ← combinaciones de componentes que resuelven un problema concreto (incluido el contenido de página que va dentro del UI Shell)
 ├── templates/           ← estructura global de la aplicación: UI Shell (App, Focus, Settings)
 ├── decisions/           ← registro de decisiones (ADR)
@@ -75,7 +76,7 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 | `figma-designer` | color, typography, spacing, elevation, shape, motion, iconography, accessibility | `usage.md`, `style.md`, `accessibility.md` | `tokens/` |
 | `ds-architect` | todas | todos | `tokens/`, `decisions/`, `CHANGELOG.md` — es el responsable de mantenerlos |
 | `storybook-dev` | motion, accessibility | `style.md`, `accessibility.md`, `code.md` | `tokens/` |
-| `ds-writer` | naming, content | Los que le indique `ds-architect` | Redacta documentación y copy a partir de especificaciones ya aprobadas (Sonnet) |
+| `ux-writer` | naming, content | `design/copy/` y los que le indique `ds-architect` | Redacta documentación y copy (incluido el copy por módulo) a partir de especificaciones ya aprobadas (Sonnet) |
 | `ds-renamer` | naming | — | Aplica renombres en lote ya aprobados en Figma (Haiku) |
 | `eywa-reader` | — | — | Resume para `ux-architect` las historias de usuario de Eywa (Haiku) |
 
