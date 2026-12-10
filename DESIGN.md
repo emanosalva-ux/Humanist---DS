@@ -24,6 +24,8 @@ Jerarquías claras, datos críticos destacados, estados siempre visibles, textos
 DESIGN.md                ← este índice
 CHANGELOG.md             ← historial de cambios del sistema
 tokens/                  ← valores (JSON, estándar DTCG): fuente de verdad
+docs/
+└── ux/                  ← especificación UX de cada funcionalidad (<funcionalidad>.md): flujos, pantallas, estados y criterios de aceptación
 design/
 ├── foundations/         ← color, typography, spacing, elevation, shape, motion, iconography, accessibility, content
 ├── components/          ← componentes individuales reutilizables
