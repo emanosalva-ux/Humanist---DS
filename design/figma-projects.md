@@ -44,7 +44,8 @@ Orden de la plantilla:
 - **Flujo:** la pantalla consecuente va a la **derecha** de la anterior.
 - **Sin frames contenedores:** las pantallas, menús, toasts y notas son hijos directos de la sección o de la página; no se encierran en frames de agrupación.
 - **Secciones:** el flujo principal va en su propia sección; los **estados de error** en otra; los **demás estados** en otra aparte.
-- **Menús contextuales** de tablas o tarjetas: se arman aparte y se ubican **a un lado de la pantalla** a la que pertenecen.
+- **Menús contextuales** de tablas o tarjetas: se arman aparte y se ubican **a un lado de la primera pantalla** a la que pertenecen.
+  - Va **solo** (la pieza del menú, sin duplicar la pantalla con el menú abierto).
   - Si el mismo menú se repite en varias pantallas, se pone **una sola vez por sección**.
   - No se dibujan las variantes del menú por permisos o por estado del registro: se documentan.
 - **Pantallas con toast:** se incluye **una sola** por flujo. Los demás toasts se documentan en `design/copy/`.
