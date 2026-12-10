@@ -39,6 +39,23 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 - [ ] Table Criteria: qué hace la `x` del chip de orden (ocultarla o volver al orden por defecto).
 - [ ] Pagination: revisar el área táctil del item en móvil cuando se defina el responsive.
 
+### Copy y terminología (Motivos de negación, HU-P-16)
+
+- [ ] **P7 · "Causa" o "Motivo":** "Causas de cancelación" y "Motivos de negación" conviven en el índice de Gestión de citas. Decidir si se unifica. No entra al glosario hasta resolverse.
+- [ ] **P8 · Estado "Negada":** el glosario de estados de cita no lo tiene. Decidir si la negación es un estado de la cita o del servicio. No entra al glosario hasta resolverse.
+- [ ] **Preguntas P-A a P-K de la especificación** (`docs/ux/motivos-de-negacion.md`): los textos que dependen de ellas están marcados en `design/copy/agenda-citas.md` (columna Regla). P-C (Activar) queda como fila pendiente, sin copy.
+- [ ] Copy recurrente "Activado" (toast) pendiente hasta resolver P-C.
+- [ ] Modal de desactivar: no hay copy para el botón en curso ("Desactivando…") ni se definió dónde se muestra el error al desactivar.
+
+### Huecos del sistema detectados en Motivos de negación (provisionales en Figma)
+
+Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos de negación` del archivo `HIS - EP-02 - Parametrización`.
+
+- [ ] **Hueco 5 · Input Field:** falta helper permanente en estado neutro y contador de caracteres ("n/20", "n/200"). Provisional: `Card/Feedback` info bajo los campos del drawer. Retirar cuando `Input Field` los incluya.
+- [ ] **Hueco 7 · UI Shell/Settings:** falta la propiedad `showModal` (existe en `UI Shell/App`). Provisional: rectángulo de overlay más `Modal` en posición absoluta. Retirar cuando exista la propiedad.
+- [ ] **Hueco 9 · Bloque de auditoría** (creado y modificado por, fecha y hora): no hay componente. Provisional: `Card/Feedback` info con dos líneas en el drawer de edición. Retirar cuando exista el componente o el pattern.
+- [ ] Huecos sin pantalla por ahora (estados que solo se documentan): estado de carga y de error de `Table`, `Button` en carga, `Input Field` en solo lectura, `Toast` de error y alerta de error a nivel de formulario.
+
 ### Tokens
 
 - [ ] Exportar el resto de categorías: espaciado, tipografía, radios, sombras (effect styles), iconografía, breakpoints y motion. Hoy solo están color y opacidad.
@@ -117,7 +134,7 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 
 | ✓ | Módulo | Notas |
 |---|---|---|
-| ⬜ | Agenda y citas | Candidato a piloto: empezar por la arquitectura de la información y el camino feliz |
+| 🟡 | Agenda y citas | `design/copy/agenda-citas.md` creado con "Motivos de negación" (HU-P-16-HIS+, todo `Propuesto`). Faltan las demás pantallas del módulo y la aprobación del usuario |
 | ⬜ | Personas y módulos | |
 | ⬜ | Historia clínica y atención | |
 | ⬜ | PyM y metas | Recordar al empezar: definir los tooltips que dependen de la pantalla (p. ej. en Metas PyM) |

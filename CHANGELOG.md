@@ -3,6 +3,8 @@
 Cambios del design system, del más reciente al más antiguo. Cada entrada indica fecha, elemento, qué cambió y su estado de sincronización.
 
 ## 2026-12-10
+- **copy/agenda-citas** — Archivo nuevo con el copy de "Motivos de negación" (HU-P-16-HIS+): listado, drawer nuevo y editar, modal de desactivar y salir sin guardar. Camino feliz, variantes (permisos, estados del Registro, carga, exportación) y mensajes (vacío, sin resultados, errores de carga, validación, unicidad, guardado, conexión, permiso). Todo `Propuesto`. Los textos que dependen de las preguntas abiertas P-A a P-K quedan marcados; "Activar" (P-C) queda como fila pendiente. Solo documentación.
+- **foundations/content** — Glosario: "Motivo de negación" (Agenda y citas) y "Desactivar" (Acciones generales, frente a Eliminar y Anular). Sección 11: variante de "Sin conexión" sin guardado diferido, "Fallo al exportar", toast "Desactivado" y "Exportando…". Quedan fuera del glosario la unificación "Causa/Motivo" y el estado "Negada" (`PENDIENTES.md`). Solo documentación.
 - **foundations/content** — Tooltips del `Sidebar/Rail`: cada botón muestra el nombre de su módulo, en estilo oración y sin la flecha (↴) del nombre de capa. Los tooltips que dependen de la pantalla (p. ej. Metas PyM) quedan pendientes para el copy del módulo (`PENDIENTES.md`). Solo documentación.
 - **foundations/content** — Nueva sección 11 "Copys recurrentes": errores de campo y de sistema, estados vacíos, confirmaciones, toasts y carga. Estados vacíos y confirmaciones pasan a título y descripción (regla 7); los botones de una confirmación son el verbo de la acción y "Cancelar". Las descripciones llevan punto final: el modal de salir sin guardar debe ajustarse en Figma. Solo documentación.
 
