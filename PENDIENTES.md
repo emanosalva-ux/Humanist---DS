@@ -120,7 +120,7 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 | ⬜ | Agenda y citas | Candidato a piloto: empezar por la arquitectura de la información y el camino feliz |
 | ⬜ | Personas y módulos | |
 | ⬜ | Historia clínica y atención | |
-| ⬜ | PyM y metas | |
+| ⬜ | PyM y metas | Recordar al empezar: definir los tooltips que dependen de la pantalla (p. ej. en Metas PyM) |
 
 ## Templates
 

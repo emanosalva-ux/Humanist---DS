@@ -245,6 +245,21 @@ Formato: título en pregunta y descripción. Botones: el verbo de la acción y "
 | Guardando | Guardando… |
 | Proceso en segundo plano | Se está procesando la solicitud. Puede tardar unos minutos |
 
+#### Tooltips del rail de navegación
+
+Cada botón de módulo del `Sidebar/Rail` muestra un tooltip con el nombre del módulo al que lleva, en estilo oración y sin punto final. No se usa la flecha (↴) que aparece en el nombre de las capas en Figma.
+
+| Botón | Tooltip |
+|---|---|
+| Agenda médica y admisiones | Agenda médica y admisiones |
+| Historia clínica | Historia clínica |
+| Cumplimiento de metas PyM | Cumplimiento de metas PyM |
+| Convenios y contratos | Convenios y contratos |
+| Farmacia | Farmacia |
+| Financiera | Financiera |
+
+Los tooltips que dependen de la pantalla (por ejemplo, los de PyM y metas) se definen en el copy de cada módulo (`design/copy/`).
+
 ## Tokens relacionados
 
 No aplica: el contenido no usa tokens. La tipografía de cada texto está en [typography.md](typography.md).
