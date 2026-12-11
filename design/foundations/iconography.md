@@ -16,7 +16,7 @@ Los iconos son de **[Lucide](https://lucide.dev)** (repositorio: [github.com/luc
 
 ## Tokens relacionados
 
-Variables de Figma: `semantic` → `icon/base`, `color/text-icon/*`, `dimension/*`. Pendiente de exportar a `tokens/`.
+Variables de Figma: colecciones `border` (`icon/base`), `color` (`color/text-icon/*`) y `dimension`. Pendiente de exportar a `tokens/`.
 
 ## Do / Don't
 

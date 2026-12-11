@@ -8,7 +8,7 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 
 | Qué | Documentado | Total |
 |---|---|---|
-| Componentes (una carpeta por página de Figma) | 9 | 38 |
+| Componentes (una carpeta por página de Figma) | 10 | 38 |
 | Patterns `Content/…` | 0 | 8 |
 | Table Criteria (pattern) | Parcial | 1 |
 | Template UI Shell | 0 | 1 |
@@ -27,6 +27,7 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 - [ ] Badge: texto sobre fondos de acento, sobre todo `yellow` y `orange`.
 - [ ] Button: borde de `secondary` (`color/border/base`), mínimo 3:1.
 - [ ] Pagination: texto de los items.
+- [ ] Table: texto de celdas (`secondary`) y cabecera informativa (`caption-1`) sobre `color/background/page`, mínimo 4,5:1.
 - [ ] Radio Button: `color/border/accent/primary` sobre `color/background/page`, mínimo 3:1.
 - [ ] ScrollBar: `thumb` (`color/background/action/secondary-small`), mínimo 3:1.
 - [ ] Search: `placeholder` (4,5:1) y borde `color/border/caption` (3:1) sobre `color/background/surface-1`.
@@ -37,6 +38,7 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 - [ ] ScrollBar: si la barra y el color del `thumb` llevan transición.
 - [ ] Search: validar las propuestas de `placeholder`, `results`, `ariaLabel` y los eventos.
 - [ ] Table Criteria: qué hace la `x` del chip de orden (ocultarla o volver al orden por defecto).
+- [ ] Table: validar las props de datos y eventos propuestas (`columns`, `rows`, `onSortChange`, etc.) y resolver los puntos de «Por confirmar en Figma» de `design/components/table/code.md`.
 - [ ] Pagination: revisar el área táctil del item en móvil cuando se defina el responsive.
 
 ### Copy y terminología (Motivos de negación, HU-P-16)
@@ -108,7 +110,7 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 | ⬜ | Sidebar | Sidebar, Sidebar Item, Sidebar Rail Button, Sidebar/Rail, Sidebar/Settings, Sidebar/Pages (con Item, Group, Rail, Rail Button, Rail Panels), Logo / His + Manager | |
 | ⬜ | Slider | Slider | |
 | ⬜ | Switch | Switch, Switch Group | |
-| ⬜ | Table | Table, Table Toolbar, Table Title, Table Column, Table Info Column, Table Info Cell | Bloquea Table Criteria |
+| ✅ | Table | Table, Table Toolbar, Table Title, Table Column, Table Info Column, Table Info Cell | Las props de datos y eventos de `code.md` son propuestas. Ver «Por confirmar en Figma» |
 | ⬜ | Tabs | Tabs, Tabs Item | |
 | ⬜ | Timeline | Timeline, Timeline/Item | |
 | ⬜ | Toast | Toast | |
@@ -118,7 +120,7 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 
 | ✓ | Pattern | Notas |
 |---|---|---|
-| 🟡 | Table Criteria | Escrito en parte: falta documentar Table y Table Toolbar (Divider ya está) |
+| 🟡 | Table Criteria | Escrito en parte: ya están documentados todos sus componentes (Table, Table Toolbar, Divider); falta revisar el pattern y quitar el aviso de borrador |
 | ⬜ | Content/List | |
 | ⬜ | Content/Record | |
 | ⬜ | Content/Dashboard | |

@@ -10,7 +10,7 @@ sync: pending-docs
 
 # Table Criteria — Uso
 
-> **Pendiente.** Este pattern se completa cuando estén documentados los componentes que lo forman: `Table` y `Table Toolbar`. Ya documentados: `Badge Filter`, `Button`, `Divider` y `ScrollBar`. Hasta entonces, las reglas de esta página son un borrador.
+> **Borrador.** Ya están documentados todos los componentes que forman este pattern: `Badge Filter`, `Button`, `Divider`, `ScrollBar`, `Table` y `Table Toolbar`. Falta revisar las reglas de esta página contra ellos y resolver la decisión pendiente de la `x` del chip de orden.
 
 ## Propósito
 

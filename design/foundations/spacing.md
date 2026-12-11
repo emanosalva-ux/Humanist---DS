@@ -72,7 +72,7 @@ Por ahora la app es solo Desktop.
 
 ## Tokens relacionados
 
-Variables de Figma: `.primitives` (`scale/*`), `semantic` (`space/*`, `dimension/*`), `breakpoints` (`screen-*`). Pendiente de exportar a `tokens/`.
+Variables de Figma: `.primitives` (`scale/*`), colecciones `spacing` (`space/*`) y `dimension` (`dimension/*`), `breakpoints` (`screen-*`). Pendiente de exportar a `tokens/`.
 
 ## Do / Don't
 

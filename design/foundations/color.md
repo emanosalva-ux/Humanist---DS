@@ -5,11 +5,11 @@ Los colores se organizan en dos niveles: **primitivos** (paleta cruda) y **semá
 | Colección | Modos | Rol |
 |---|---|---|
 | `.primitives` | Mode 1 | Paleta cruda. Privada (prefijo `.`): solo se referencia por alias |
-| `semantic` | Light · Dark | Tokens con intención. Son los que se usan |
+| `color` | Light · Dark | Tokens con intención. Son los que se usan |
 
 ## Reglas de uso
 
-1. **Nunca uses primitivos directamente.** Usa siempre un token de `semantic`.
+1. **Nunca uses primitivos directamente.** Usa siempre un token de `color`.
 2. **Elige el token por su función, no por su color.** Un texto de error usa `color/text-icon/feedback/error`, no "rojo 700".
 3. **Respeta el par fondo/contenido.** Sobre un fondo `accent/<x>` o `*-solid`, el texto o icono es el `on-<x>` correspondiente.
 4. **Valida en Light y Dark.** Todo token semántico debe funcionar en los dos modos.
@@ -90,7 +90,7 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 
 ## Tokens relacionados
 
-Variables de Figma: colecciones `.primitives` (`color/*`, `opacity/*`) y `semantic` (`color/*`, `opacity/disabled`). Exportadas en `tokens/color/`.
+Variables de Figma: colecciones `.primitives` (`color/*`, `opacity/*`), `color` (`color/*`) y `opacity` (`opacity/disabled`). Exportadas en `tokens/color/`.
 
 ## Do / Don't
 

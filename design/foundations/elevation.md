@@ -41,7 +41,7 @@ Composición de cada estilo (x, y, blur, spread, color):
 | `elevation/4` | 0, 8, 16, -4, `subtle` | 0, 24, 48, -8, `strong` |
 | `focus/ring` | 0, 0, 2, 2, `focus` | — |
 
-### Piezas (`semantic` → `effects/shadow/*`)
+### Piezas (colección `effects` → `shadow/*`)
 
 Los efectos son la excepción a las escalas del sistema: cada propiedad tiene su propia escala y las piezas se combinan libremente en los estilos.
 
@@ -64,7 +64,7 @@ La elevación también se expresa con el fondo: `color/background/page` y `surfa
 
 ## Tokens relacionados
 
-Variables de Figma: `semantic` → `effects/shadow/*`. Effect styles: `elevation/*`, `focus/*`. Pendiente de exportar a `tokens/`.
+Variables de Figma: colección `effects` (`effects/shadow/*`). Effect styles: `elevation/*`, `focus/*`. Pendiente de exportar a `tokens/`.
 
 ## Do / Don't
 
