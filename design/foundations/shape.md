@@ -14,7 +14,7 @@ Radios de borde y grosores de línea.
 
 ## Tokens relacionados
 
-Variables de Figma: `semantic` → `border/radius/*`, `border/width/*`. Pendiente de exportar a `tokens/`.
+Variables de Figma: colección `border` (`border/radius/*`, `border/width/*`). Pendiente de exportar a `tokens/`.
 
 ## Do / Don't
 
