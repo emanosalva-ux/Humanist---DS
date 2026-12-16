@@ -2,13 +2,13 @@
 
 Registro interno para la construcción del sistema: qué está abierto, qué falta documentar y en qué vamos. No es parte de la documentación del design system.
 
-Última actualización: 2026-12-10. La lista de componentes se leyó de la librería de Figma ese día.
+Última actualización: 2026-12-16. La lista de componentes se leyó de la librería de Figma ese día.
 
 ## Resumen
 
 | Qué | Documentado | Total |
 |---|---|---|
-| Componentes (una carpeta por página de Figma) | 10 | 38 |
+| Componentes (una carpeta por página de Figma) | 13 | 38 |
 | Patterns `Content/…` | 0 | 8 |
 | Table Criteria (pattern) | Parcial | 1 |
 | Template UI Shell | 0 | 1 |
@@ -27,18 +27,23 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 - [ ] Badge: texto sobre fondos de acento, sobre todo `yellow` y `orange`.
 - [ ] Button: borde de `secondary` (`color/border/base`), mínimo 3:1.
 - [ ] Pagination: texto de los items.
+- [ ] Contextual Menu: `hotkey` (`color/text-icon/caption-2`) sobre `raised` da 4,43:1 en Light y 3,67:1 en Dark (3,03:1 con hover); mínimo 4,5:1.
 - [ ] Table: texto de celdas (`secondary`) y cabecera informativa (`caption-1`) sobre `color/background/page`, mínimo 4,5:1.
-- [ ] Radio Button: `color/border/accent/primary` sobre `color/background/page`, mínimo 3:1.
 - [ ] ScrollBar: `thumb` (`color/background/action/secondary-small`), mínimo 3:1.
 - [ ] Search: `placeholder` (4,5:1) y borde `color/border/caption` (3:1) sobre `color/background/surface-1`.
 
 ### Decisiones por tomar
 
+- [ ] Checkbox: resolver los puntos de «Por confirmar en Figma» de `design/components/checkbox/code.md` (estado de error del grupo, nombre de capa `Frame 1`, texto sin salto de línea).
 - [ ] ScrollBar: cómo se ve la esquina cuando se cruzan las dos barras.
 - [ ] ScrollBar: si la barra y el color del `thumb` llevan transición.
 - [ ] Search: validar las propuestas de `placeholder`, `results`, `ariaLabel` y los eventos.
 - [ ] Table Criteria: qué hace la `x` del chip de orden (ocultarla o volver al orden por defecto).
-- [ ] Table: validar las props de datos y eventos propuestas (`columns`, `rows`, `onSortChange`, etc.) y resolver los puntos de «Por confirmar en Figma» de `design/components/table/code.md`.
+- [ ] Table, selección y exportación: confirmar qué significa "todos" (página o todos los filtrados), si la selección se conserva al paginar o filtrar, y si sin selección hay botón de exportar. Mover los labels "Exportar seleccionados ({n})" y "Exportar todo" a `design/copy/` cuando se defina el módulo.
+- [ ] Table: validar con el desarrollador las props de datos y eventos propuestas (`columns`, `rows`, `onSortChange`, `copyable`, etc.), y resolver los puntos de «Por confirmar en Figma» de `design/components/table/code.md`.
+- [ ] Contextual Menu: confirmar si el menú "Fila" de HIS EP-02 (`4086:3466`, con "Editar") es una versión anterior; definir el foco por teclado y la transición de apertura.
+- [ ] Hotkeys (`design/foundations/hotkeys.md`): resolver las decisiones del borrador (alcance, teclas de una sola letra según WCAG 2.1.4, formato y Mac) y añadir los atajos de las demás pantallas a medida que aparezcan.
+- [ ] Table, columna de acciones: documentar las excepciones en las que Editar sí va en el menú, a medida que aparezcan.
 - [ ] Pagination: revisar el área táctil del item en móvil cuando se defina el responsive.
 
 ### Copy y terminología (Motivos de negación, HU-P-16)
@@ -84,12 +89,12 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 | ⬜ | Calendar | Agenda Slot, Calendar Header, Calendar Panel, Timeline | |
 | ⬜ | Card | Card/Feedback, Card/KPI, Card/KPI Status, Card/KPI Status Group, Card/Patient, Card/Patient Detail, Card/Template Version, Card/Attention, Card/Detail, Card/Summary, Card/Table, Card/Panel, Card/Link, Profile Validation, Folder, Folder Group, Patient Table, RecordSections | Familia grande: puede necesitar varias carpetas |
 | ⬜ | Chart | Vertical Bar, Vertical Bar Segment, Horizontal Bar Segment, Horizontal Progress Bar, Horizontal Stacked Bar, Vertical Stacked Bar, Card/Chart, Chart/Detail, Chart/Vertical Stacked Bar, Chart/Horizontal Stacked Bar, Chart/KPI, Chart Detail Row, Chart Axis Tick | |
-| ⬜ | Checkbox | Checkbox, Checkbox Item, Checkbox Group | |
-| ⬜ | Contextual Menu | Contextual Menu, Contextual Menu Item | |
+| ✅ | Checkbox | Checkbox, Checkbox Item, Checkbox Group | Ver «Por confirmar en Figma» en `code.md` |
+| ✅ | Contextual Menu | Contextual Menu, Contextual Menu Item | Reglas de tablas incluidas. Ver «Por confirmar en Figma» en `code.md` |
 | ⬜ | Date Picker | Date Picker/Standard, Date Picker/With Range | |
 | ✅ | Divider | Divider | |
 | ⬜ | Drawer | Form Drawer, Patient Drawer, Drawer Timeline | |
-| ⬜ | Empty State | Empty State | |
+| ✅ | Empty State | Empty State | Ver «Por confirmar en Figma» en `code.md` (ilustración, label "Nuevo") |
 | ⬜ | File Upload | File Upload, Dropzone, Uploaded File | |
 | ⬜ | Filter and Sort | Filter and Sort, Filter Row | |
 | ⬜ | Filter Button | Filter Button, Filter Button Group, Filter Bar | |
@@ -145,10 +150,16 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 
 | ✓ | Template | Notas |
 |---|---|---|
-| ⬜ | UI Shell (App, Focus, Settings) | Se documentan juntos en `design/templates/ui-shell/` |
+| ⬜ | UI Shell (App, Focus, Settings) | Se documentan juntos en `design/templates/ui-shell/`. Al crearlo, documentar los anchos de contenido y cambiar el enlace de `design/components/table/usage.md` («Columnas, ancho y pantalla de detalle»), que hoy apunta a `design/foundations/spacing.md` |
 
 ## Resuelto
 
+- 2026-12-16 · Table: reglas de columnas (mínimo 3, máximo 12, elegidas por importancia), pantalla de detalle derivada, ancho de contenido según columnas y scroll horizontal. Una sola `Table` por pantalla. `ux-architect` lee estas reglas cuando la pantalla tiene tabla.
+- 2026-12-16 · Table: documentados los tipos de columna y de celda (para qué sirve cada uno y cuántos puede haber por tabla), `showCopy`, la regla de acciones por columna, que la columna `select` es única y empieza desmarcada, y el enlace a Checkbox en la anatomía de `_Table Cell`. Quedan por confirmar el icono de orden de `header-number` y la confirmación al copiar.
+- 2026-12-16 · Checkbox documentado (4 archivos). Table ya enlaza a Checkbox en la columna `select`.
+- 2026-12-16 · Checkbox, corregido en Figma: el texto deshabilitado usa `color/text-icon/action/disabled`, el slot `items` solo admite `Checkbox Item` y el gap del grupo es `space/level-2`.
+- 2026-12-16 · Checkbox: la casilla marcada en Dark (relleno a 1,89:1 sobre el fondo) se comprobó visualmente y se da por válida; el estado se lee por el icono (8,36:1).
+- 2026-12-16 · Radio Button: contraste de `color/border/accent/primary` sobre `color/background/page` verificado desde los tokens exportados: 8,23:1 en Light y 3,19:1 en Dark (mínimo 3:1).
 - 2026-12-04 · Segmented Button: contraste del texto verificado en Light y Dark.
 - 2026-12-04 · Segmented Button: si `value` no coincide con ningún item, se selecciona el primero.
 - 2026-12-04 · Segmented Button: se da por resuelto el bajo contraste del fondo del segmento seleccionado y no se requiere otra comparación con Figma.

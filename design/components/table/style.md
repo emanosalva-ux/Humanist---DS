@@ -61,6 +61,24 @@ Columna vertical sin padding ni gap; ajustada al contenido. Se compone de encabe
 
 Fila horizontal, padding horizontal 16 px, gap `space/level-1` (4 px) por defecto o `space/level-2` (8 px) en `primary`, `text`, `actions`, `number` y `progress`. `empty` lleva padding 12 / 16. Texto `color/text-icon/secondary`.
 
+Contenido de cada `type`:
+
+| `type` | Contenido | Propiedades que usa |
+|---|---|---|
+| `header` | Texto del encabezado e icono `arrow-up-down` para ordenar | `value`, `showSort` |
+| `header-number` | Encabezado de una columna `number`, con icono `arrow-up-down` | `value` |
+| `select-header` | [Checkbox](../checkbox/style.md) de la cabecera | — |
+| `select` | [Checkbox](../checkbox/style.md) de la fila | `showDivider` |
+| `primary` | Nombre o descripción corta del registro e icono `copy` | `value`, `showCopy`, `showDivider` |
+| `text` | Texto e icono `copy` | `value`, `showCopy`, `showDivider` |
+| `number` | Número, con o sin formato, e icono `copy` | `value`, `showCopy`, `showDivider` |
+| `badge` | [Badge](../badge/style.md) `filled` `md` | `showDivider` |
+| `progress` | Progreso o porcentaje ("50%") | `showDivider` |
+| `actions` | `Icon Button` `tertiary` `sm` (`eye`, `pencil`, `ellipsis`) o `Button` `secondary` `sm` | `showDetail`, `showEdit`, `showOptions`, `showButton`, `showDivider` |
+| `empty` | Celda sin valor | — |
+
+El icono `copy` (`showCopy`) solo se ve al pasar el cursor por la celda. Ver [Uso](usage.md#comportamiento).
+
 ### Table Info Cell (`490:605`)
 
 Fila horizontal sin gap, padding horizontal 8 px:
@@ -88,7 +106,7 @@ Columna vertical, ancho fijo 232 px, alto ajustado. Un `header` (`Table Info Cel
 | `showPagination` | Booleana | `true` / `false` | `true` |
 | `columns` | Slot | `Table Column` | — |
 
-4 variantes en Figma. Faltan: `skeletonLoading=true` con `default`, `empty` y `no-results`, y `skeletonLoading=false` con `none`.
+4 variantes en Figma. `skeletonLoading=true` existe solo con `state=default`: el esqueleto es el mismo para cualquier tipo de celda y tiene prioridad sobre `state` mientras cargan los datos. `none` existe solo con `skeletonLoading=false`.
 
 ### Table Toolbar
 
@@ -121,7 +139,7 @@ Columna vertical, ancho fijo 232 px, alto ajustado. Un `header` (`Table Info Cel
 | `showSort`, `showCopy`, `showButton` | Booleana | — | `false` |
 | `showDivider`, `showOptions`, `showEdit`, `showDetail` | Booleana | — | `true` |
 
-13 variantes. Solo `header` y `text` tienen versión `skeletonLoading=true`.
+13 variantes. Solo `header` y `text` tienen versión `skeletonLoading=true`: el esqueleto es el mismo para todos los tipos de celda (intencional).
 
 ### Table Info Cell
 

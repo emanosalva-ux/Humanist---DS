@@ -14,6 +14,7 @@ Antes de empezar, lee `DESIGN.md` en la raíz del repositorio (principios, índi
 - `design/foundations/content.md`, `design/foundations/accessibility.md` y `design/foundations/naming.md` (usa los nombres oficiales de los componentes).
 - De los elementos relevantes para la tarea, sobre todo en `design/patterns/` y `design/templates/`: `usage.md` y `accessibility.md`.
 - Revisa `design/components/` para saber qué componentes existen. No propongas elementos con `status: deprecated`.
+- Si la pantalla tiene una tabla de datos, aplica «Columnas, ancho y pantalla de detalle» de `design/components/table/usage.md`: entre 3 y 12 columnas en total (`select` y `actions` incluidas) elegidas por importancia, el resto en una pantalla de detalle, y el ancho de contenido según el número de columnas. Propón qué columnas quedan y cuáles van al detalle, y pide aprobación.
 
 Si tu propuesta contradice DESIGN.md, sigue DESIGN.md y señala la contradicción. Si falta un elemento o una regla, no lo inventes: anótalo como hueco para `ds-architect`.
 
