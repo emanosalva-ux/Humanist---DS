@@ -69,6 +69,7 @@ Por ahora la app es solo Desktop.
 1. El contenido se **centra** horizontalmente; el espacio sobrante a cada lado es margen flexible.
 2. El contenido nunca se estira más allá de su ancho máximo: en pantallas más grandes solo crecen los márgenes.
 3. El ancho siempre se aplica con el token, nunca con valores fijos.
+4. Una tabla tiene entre 3 y 12 columnas, contando todas (`select` y `actions` incluidas). Cómo elegirlas y cuándo llevar datos a una pantalla de detalle: ver [Table](../components/table/usage.md#columnas-ancho-y-pantalla-de-detalle).
 
 ## Tokens relacionados
 

@@ -14,7 +14,9 @@ sync: pending-code
 
 - **`Table`:** `<table>` con `<caption>` o `aria-labelledby` apuntando al `title`. Encabezados en `<th scope="col">`. Si la tabla es interactiva (selección, orden), se mantiene como tabla, no como `role="grid"`, salvo que se implemente navegación por celdas con flechas.
 - **Orden:** `aria-sort="ascending"`, `"descending"` o `"none"` en el `<th>` de la columna. El icono `arrow-up-down` va dentro de un `<button>` con nombre accesible ("Ordenar por Fecha").
+- **Selección y exportación:** el número de registros seleccionados y el label del botón de exportar cambian con la selección; anunciar "{n} registros seleccionados" en la región `aria-live="polite"`.
 - **Selección:** cada `Checkbox` de fila tiene nombre ("Seleccionar fila: <nombre>"); el de cabecera ("Seleccionar todas las filas") usa `aria-checked="mixed"` si la selección es parcial.
+- **Copiar celda (`showCopy`):** el icono `copy` va dentro de un `<button>` con nombre accesible ("Copiar <valor>"). Aparece al pasar el cursor y también cuando la celda o el botón reciben foco por teclado, no solo con hover. Al copiar, anunciar "Copiado" en una región `aria-live="polite"`.
 - **Chip `records`:** texto, no necesita rol. Se incluye en el nombre de la tabla ("Actividades clínicas, 24 registros").
 - **Tabla informativa:** `<table>` o lista de definición (`<dl>`), según los datos. Si hay cabecera de columna, `<th scope="col">`. Es de solo lectura.
 - **Estados `empty` y `no-results`:** el `Empty State` va dentro de la región de la tabla.

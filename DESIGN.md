@@ -27,7 +27,7 @@ tokens/                  ← valores (JSON, estándar DTCG): fuente de verdad
 docs/
 └── ux/                  ← especificación UX de cada funcionalidad (<funcionalidad>.md): flujos, pantallas, estados y criterios de aceptación
 design/
-├── foundations/         ← color, typography, spacing, elevation, shape, motion, iconography, accessibility, content
+├── foundations/         ← color, typography, spacing, elevation, shape, motion, iconography, accessibility, content, hotkeys
 ├── components/          ← componentes individuales reutilizables
 ├── copy/                ← texto específico de cada pantalla y sus variantes, por módulo
 ├── patterns/            ← combinaciones de componentes que resuelven un problema concreto (incluido el contenido de página que va dentro del UI Shell)
