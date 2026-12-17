@@ -1,12 +1,11 @@
-# Publica Storybook en GitHub Pages cada vez que cambia la rama base (v2).
+# Publica Storybook en GitHub Pages cada vez que cambia la rama base (main).
 # Requiere Settings › Pages › Source: GitHub Actions. La dirección aparece ahí.
-# Cuando v2 se fusione en main, cambia la rama de "on.push.branches" a main.
 
 name: Storybook
 
 on:
   push:
-    branches: [v2]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

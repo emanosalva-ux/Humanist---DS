@@ -4,9 +4,9 @@ La fuente de verdad del sistema es `DESIGN.md`; léelo cuando la tarea toque el 
 
 ## Rama base
 
-Rama base: `v2`
+Rama base: `main`
 
-Es la rama de integración: las skills de git (`/git-mr`, `/git-main`, `/git-sync`) y `/design-feature` parten de ella y fusionan en ella. `main` conserva la versión vigente (etiqueta `v1.0.0`) hasta que la v2 esté lista; entonces se fusiona `v2` en `main`, se etiqueta `v2.0.0` y aquí se vuelve a poner `main`.
+Es la rama de integración: las skills de git (`/git-mr`, `/git-main`, `/git-sync`) y `/design-feature` parten de ella y fusionan en ella. Solo se mantiene la versión 2: la 1.0 se retiró (ni rama ni etiqueta).
 
 ## Pendientes
 

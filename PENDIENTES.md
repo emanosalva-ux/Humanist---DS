@@ -84,7 +84,6 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 
 ### Migración a GitHub
 
-- [ ] En GitHub (Settings › General), poner `v2` como rama por defecto: hoy es `main`, y los pull requests y el clon apuntarían ahí.
 - [ ] Notas de Paper que enlazan a archivos en GitLab: cambiar el enlace a GitHub (`design/paper-projects.md` §5).
 - [ ] Si el recordatorio de los lunes u otra rutina en la nube usa el repositorio de GitLab, cambiarla al de GitHub.
 
@@ -176,6 +175,7 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 
 ## Resuelto
 
+- 2026-12-17 · Solo se mantiene la versión 2: `v2` pasa a ser `main` (rama base y por defecto en GitHub) y se retiran la rama `v2` y la etiqueta `v1.0.0`. Storybook se publica desde `main`.
 - 2026-12-17 · El repositorio pasa de GitLab a GitHub (`emanosalva-ux/Humanist---DS`, privado) con `main`, `v2` y `v1.0.0`; GitLab queda como estaba, sin más cambios. Storybook se publica con GitHub Actions, el paquete npm va a GitHub Packages y las skills, el agente `paper-designer` y la documentación hablan de pull requests y enlazan a GitHub.
 - 2026-12-17 · Puntos débiles del tema de tokens corregidos: fuente por defecto (Manrope con respaldo), duración y curva por defecto de `transition`, sombras con color precalculado (sin `color-mix`), sin `static` (el CSS solo lleva lo usado), Dark según el sistema, validación de referencias, `npm run tokens:check` y revisión de contraste. Escalas por valor y recortadas, `text-default`, `text-h1`/`text-h2` y retirado el peso 900. Cerrados: nombres antiguos en `design/` (migrados), cómo recibe la app `theme.css` (paquete npm en GitLab).
 - 2026-12-17 · Paper sustituye a Figma: retirados `/sync-figma` y `figma-reader`; `figma-designer` pasa a `paper-designer`. Agentes, skills, `DESIGN.md`, `CLAUDE.md` y la documentación hablan de Paper y enlazan su proyecto. Cerrados «Figma deja de ser fuente de verdad» y la revisión de `/sync-figma` y `/design-feature`.
