@@ -2,7 +2,6 @@
 name: Divider
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=90-33
 storybook:
 last_synced: 2026-12-10
 sync: pending-code
@@ -18,16 +17,16 @@ sync: pending-code
 | `size` | string | `sm`, `md`, `lg` | `sm` | Grosor: 1, 2 o 4 px |
 | `surface` | string | `default`, `on-surface` | `default` | Fondo sobre el que se coloca; define el color |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | Componente `Divider` | `Divider` |
 | `orientation` | `orientation` |
 | `size` | `size` |
 | `surface` | `surface` |
 
-Los nombres coinciden 1:1 entre Figma y código.
+Los nombres coinciden 1:1 entre Paper y código.
 
 ## Eventos
 
@@ -41,14 +40,14 @@ No acepta hijos. Se coloca entre dos elementos de un contenedor en flex o grid. 
 
 | Parte | Token |
 |---|---|
-| Grosor `sm` / `md` / `lg` | `border/width/sm` · `border/width/md` · `border/width/lg` |
-| Color `surface=default` | `color/border/base` |
-| Color `surface=on-surface` | `color/border/action/base` |
+| Grosor `sm` / `md` / `lg` | `border-sm` · `border-md` · `border-lg` |
+| Color `surface=default` | `border-base` |
+| Color `surface=on-surface` | `border-action-base` |
 
 ## Comportamiento técnico
 
 - El grosor es fijo; el largo rellena el eje largo del contenedor (`align-self: stretch` en vertical, `width: 100%` en horizontal).
-- El color cambia entre Light y Dark solo con `color/border/base`; `color/border/action/base` es el mismo en ambos modos.
+- El color cambia entre Light y Dark solo con `border-base`; `border-action-base` es el mismo en ambos modos.
 
 ## Casos límite
 
@@ -57,5 +56,4 @@ No acepta hijos. Se coloca entre dos elementos de un contenedor en flex o grid. 
 
 ## Referencias
 
-- Figma: component set `90:33` (página `90:20`).
 - Código y Storybook: pendientes.

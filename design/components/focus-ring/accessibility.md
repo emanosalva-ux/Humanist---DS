@@ -2,7 +2,6 @@
 name: Focus Ring
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=824-2860
 storybook:
 last_synced: 2026-12-16
 sync: pending-code
@@ -30,17 +29,17 @@ No necesita ARIA. El anillo no se anuncia.
 
 ## Contraste y tamaño
 
-El anillo debe tener al menos 3:1 frente al fondo adyacente (WCAG 1.4.11). Calculado desde los tokens exportados (`tokens/color/`), `color/border/action/primary-event` es `#1f4e79` en ambos modos:
+El anillo debe tener al menos 3:1 frente al fondo adyacente (WCAG 1.4.11). Calculado desde los tokens exportados (`tokens/color/`), `border-action-primary-event` es `#1f4e79` en ambos modos:
 
 | Fondo | Light | Dark | Mínimo |
 |---|---|---|---|
-| `color/background/page` | 8,23:1 | 1,89:1 | 3:1 |
-| `color/background/surface-1` | 7,94:1 | 1,69:1 | 3:1 |
-| `color/background/surface-2` | 7,60:1 | 1,43:1 | 3:1 |
+| `bg-page` | 8,23:1 | 1,89:1 | 3:1 |
+| `bg-surface-1` | 7,94:1 | 1,69:1 | 3:1 |
+| `bg-surface-2` | 7,60:1 | 1,43:1 | 3:1 |
 
 - **Light:** cumple en los tres fondos.
 - **Dark:** el cálculo da menos de 3:1 en los tres fondos (el token vale lo mismo en ambos modos). Se comprobó visualmente el 2026-12-16 y se da por válido.
-- Grosor `border/width/sm` (1 px). WCAG 2.4.13 (AAA, no obligatorio) pide un indicador de al menos 2 px de perímetro.
+- Grosor `border-sm` (1 px). WCAG 2.4.13 (AAA, no obligatorio) pide un indicador de al menos 2 px de perímetro.
 
 ## Movimiento reducido
 

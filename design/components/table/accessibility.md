@@ -2,7 +2,6 @@
 name: Table
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=669-4424
 storybook:
 last_synced: 2026-12-10
 sync: pending-code
@@ -48,9 +47,9 @@ El contenedor con desbordamiento horizontal debe recibir foco (`tabindex="0"`) p
 
 ## Contraste y tamaño
 
-- Texto de celdas (`color/foreground/secondary`) y cabeceras de la tabla informativa (`color/foreground/caption-1`): mínimo 4,5:1 sobre `color/background/page`. Pendiente verificar.
-- Borde de `search` (`color/border/caption`) y placeholder: ya en pendientes de [Search](../search/accessibility.md).
-- Líneas entre filas (`color/border/base`) son decorativas; ver [Divider](../divider/accessibility.md).
+- Texto de celdas (`text-secondary`) y cabeceras de la tabla informativa (`text-caption-1`): mínimo 4,5:1 sobre `bg-page`. Pendiente verificar.
+- Borde de `search` (`border-caption`) y placeholder: ya en pendientes de [Search](../search/accessibility.md).
+- Líneas entre filas (`border-base`) son decorativas; ver [Divider](../divider/accessibility.md).
 - Botones de la toolbar de 36 × 36 px: cumplen el mínimo de 24 × 24 px.
 - Los controles pequeños dentro de celdas (copiar, editar, detalle) deben tener un área de pulsación de al menos 24 × 24 px.
 - Ocultar columnas o filas no debe ser la única vía para llegar a un dato: la información no puede depender de un desplazamiento horizontal sin alternativa por teclado.

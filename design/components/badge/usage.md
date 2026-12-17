@@ -2,7 +2,6 @@
 name: Badge
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=57-131
 storybook:
 last_synced: 2026-12-01
 sync: pending-code
@@ -14,7 +13,7 @@ sync: pending-code
 
 Etiqueta corta que marca un estado, una categoría o un metadato de un registro, sin interrumpir la lectura.
 
-| Pieza | Nombre en Figma | Rol |
+| Pieza | Nombre en Paper | Rol |
 |---|---|---|
 | Badge | `Badge` | Etiqueta de estado, categoría o dato. `type=outline` para datos neutros, como fechas |
 | Filtro | `Badge Filter` | Chip que muestra un filtro u orden aplicado en una tabla (`Table/Criteria`) y permite quitarlo |
@@ -49,7 +48,7 @@ Etiqueta corta que marca un estado, una categoría o un metadato de un registro,
 | Una o dos palabras ("Vencida") | Frases o textos que necesitan salto de línea |
 | Usa siempre el mismo color para el mismo estado o categoría en todo el producto | Cambiar el color de un estado entre pantallas |
 | Acompaña el color con un texto claro | Comunicar el estado solo con el color |
-| Muestra iconos solo si aportan significado | Dejar los iconos de ejemplo de Figma (vienen visibles por defecto) |
+| Muestra iconos solo si aportan significado | Dejar los iconos de ejemplo de Paper (vienen visibles por defecto) |
 | Usa `outline` para datos neutros | Usar `outline` para estados |
 
 ## Contenido y microcopy
@@ -73,5 +72,4 @@ Etiqueta corta que marca un estado, una categoría o un metadato de un registro,
 
 ## Referencias
 
-- Figma: página `🔗 Badge` (node `57:20`); badge `57:131`, filtro `273:5025`.
 - `design/foundations/color.md` (colores de acento), `content.md` (estados).

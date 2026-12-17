@@ -2,9 +2,8 @@
 name: <Nombre del elemento>
 type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
-figma:                 # link al componente en Figma
 storybook:             # link a la story
-last_synced:           # AAAA-MM-DD, última comparación con Figma
+last_synced:           # AAAA-MM-DD, última revisión
 sync: up-to-date       # up-to-date | pending-docs | pending-code
 ---
 

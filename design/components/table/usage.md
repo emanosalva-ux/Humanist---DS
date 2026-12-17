@@ -2,7 +2,6 @@
 name: Table
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=669-4424
 storybook:
 last_synced: 2026-12-10
 sync: pending-code
@@ -12,7 +11,7 @@ sync: pending-code
 
 ## Propósito
 
-Tabla de datos para listar, buscar, filtrar y ordenar registros. Esta carpeta documenta la página `🔗 Table` de Figma completa: `Table` (la tabla), `Table Toolbar`, `Table Title`, `Table Column` y la tabla informativa de solo lectura (`Table Info Column` y `Table Info Cell`). Las piezas internas `_Table Cell` y `_Table Criteria` se describen dentro de ellas.
+Tabla de datos para listar, buscar, filtrar y ordenar registros. Esta carpeta documenta el componente completo: `Table` (la tabla), `Table Toolbar`, `Table Title`, `Table Column` y la tabla informativa de solo lectura (`Table Info Column` y `Table Info Cell`). Las piezas internas `_Table Cell` y `_Table Criteria` se describen dentro de ellas.
 
 ## Cuándo usar / Cuándo no usar
 
@@ -98,7 +97,7 @@ Tabla de datos para listar, buscar, filtrar y ordenar registros. Esta carpeta do
 
 ### Columnas, ancho y pantalla de detalle
 
-Reglas para decidir qué columnas muestra una `Table` y en qué ancho de contenido va. Las aplica quien diseña la pantalla (el usuario o `ux-architect`); `figma-designer` las respeta al maquetar.
+Reglas para decidir qué columnas muestra una `Table` y en qué ancho de contenido va. Las aplica quien diseña la pantalla (el usuario o `ux-architect`); `paper-designer` las respeta al maquetar.
 
 **Número de columnas**
 
@@ -126,7 +125,7 @@ No van en la tabla, sino en el detalle: textos largos (observaciones, descripcio
 
 | Columnas visibles | Ancho de contenido |
 |---|---|
-| 3 | 832 (`dimension/size-111`). Pantallas tipo menú con listados que pueden seguir creciendo |
+| 3 | 832 (`w-208`). Pantallas tipo menú con listados que pueden seguir creciendo |
 | 4 o más | `fluid`, sin ancho máximo |
 
 Estos anchos los aplica la plantilla UI Shell; su documentación (`design/templates/ui-shell/`) está pendiente. Mientras tanto, la fuente es `design/foundations/spacing.md`.
@@ -145,7 +144,3 @@ Estos anchos los aplica la plantilla UI Shell; su documentación (`design/templa
 - `Table Title` usa un chip de [Badge](../badge/usage.md).
 - Los estados `empty` y `no-results` usan [Empty State](../empty-state/usage.md).
 - Las columnas `select` usan [Checkbox](../checkbox/usage.md) sin texto.
-
-## Referencias
-
-- Figma: página `🔗 Table` (node `167:30`); `Table` `669:4424`, `Table Toolbar` `967:10619`, `Table Title` `967:10592`, `Table Column` `169:359`, `Table Info Column` `490:606`, `Table Info Cell` `490:605`.

@@ -2,7 +2,6 @@
 name: Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=45-313
 storybook:
 last_synced: 2026-12-02
 sync: pending-code
@@ -40,7 +39,7 @@ sync: pending-code
 ## Contraste y tamaño
 
 - Texto e iconos: mínimo 4.5:1 sobre el fondo de cada tipo (`tertiary` y `quaternary` sobre el fondo de la página).
-- Borde de `secondary` (`color/border/base`): mínimo 3:1 frente al fondo. Pendiente de verificar.
+- Borde de `secondary` (`border-base`): mínimo 3:1 frente al fondo. Pendiente de verificar.
 - `disabled` está exento de contraste.
 - Todos los tamaños superan el mínimo de 24 × 24 px (el más pequeño mide 28 px).
 - El tipo no se comunica solo con el color: `destructive` debe decir en el texto qué elimina.

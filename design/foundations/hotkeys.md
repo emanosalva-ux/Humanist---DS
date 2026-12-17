@@ -2,7 +2,7 @@
 
 Registro de los atajos de teclado del producto. Aquí se define el formato y las reglas; la tabla recoge cada atajo, qué hace y dónde vale. Se completa a medida que las pantallas los incorporan.
 
-Estado: **borrador**. Los atajos de abajo salen de Figma (HIS EP-02) y están **por validar** con producto y desarrollo.
+Estado: **borrador**. Los atajos de abajo salen de Paper (HIS EP-02) y están **por validar** con producto y desarrollo.
 
 ## Reglas de uso
 
@@ -19,22 +19,22 @@ Estado: **borrador**. Los atajos de abajo salen de Figma (HIS EP-02) y están **
 El formato con el que se escribe un atajo en la interfaz y en esta documentación. **Propuesta, pendiente de decisión**: texto con `+` y nombres de tecla en inglés tal como aparecen en el teclado (`Shift+A`, `Ctrl+Enter`).
 
 - `Shift`, `Ctrl`, `Alt`, `Enter`, `Esc`; letras en mayúscula.
-- Sin símbolos de Mac (⇧⌘): hoy conviven en Figma `Shift+A`, `Ctrl+Enter` y `⇧⌘A`.
+- Sin símbolos de Mac (⇧⌘): hoy conviven en Paper `Shift+A`, `Ctrl+Enter` y `⇧⌘A`.
 - En Mac se muestra el equivalente (`Ctrl` ↔ `⌘`); definir cuando se confirme si hay usuarios en Mac.
 
 ## Registro
 
 | Acción | Atajo | Dónde vale | Se muestra | Estado | Fuente |
 |---|---|---|---|---|---|
-| Activar / Desactivar | `Shift+A` | Opciones de una fila de tabla | Sí, en el `Contextual Menu` | Por validar | HIS EP-02 `4099:19190` |
-| Exportar | `Ctrl+Enter` | Opciones de una fila de tabla | Sí, en el `Contextual Menu` | Por validar | HIS EP-02 `4099:19191` |
-| Ir al registro de seguridad | `Shift+R` | Opciones de una fila de tabla | No (el hotkey está definido pero oculto en Figma) | Por validar | HIS EP-02 `4099:19193` |
+| Activar / Desactivar | `Shift+A` | Opciones de una fila de tabla | Sí, en el `Contextual Menu` | Por validar | HIS EP-02 |
+| Exportar | `Ctrl+Enter` | Opciones de una fila de tabla | Sí, en el `Contextual Menu` | Por validar | HIS EP-02 |
+| Ir al registro de seguridad | `Shift+R` | Opciones de una fila de tabla | No (el hotkey está definido pero oculto en Paper) | Por validar | HIS EP-02 |
 
-Fuente de la lectura: instancia `Contextual Menu` `4099:19194`, página `↳ Motivos de negación` del archivo `HIS - EP-02 - Parametrización`.
+Fuente de la lectura: `Contextual Menu` de Motivos de negación (HIS - EP-02 - Parametrización).
 
 ### Descartados
 
-- `⇧⌘A` en "Editar" y "Desactivar" (menú "Fila" `4086:3466`): es el valor por defecto de `Contextual Menu Item` repetido en dos acciones; no se toma como atajo real.
+- `⇧⌘A` en "Editar" y "Desactivar" (menú "Fila"): es el valor por defecto de `Contextual Menu Item` repetido en dos acciones; no se toma como atajo real.
 
 ## Decisiones por tomar
 

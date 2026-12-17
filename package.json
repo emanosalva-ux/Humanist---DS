@@ -1,11 +1,36 @@
 {
-  "name": "ds-humanist",
-  "private": true,
+  "name": "@greenapps-group/ds-humanist",
   "type": "module",
   "scripts": {
-    "tokens": "node tokens/build.mjs"
+    "tokens": "node tokens/build.mjs",
+    "docs": "node storybook/generate-docs.mjs",
+    "storybook": "npm run docs && storybook dev -p 6006",
+    "build-storybook": "npm run docs && storybook build",
+    "tokens:check": "npm run tokens && node tokens/check.mjs",
+    "prepublishOnly": "npm run tokens:check"
   },
   "devDependencies": {
-    "style-dictionary": "5.8.0"
+    "@storybook/addon-a11y": "^11.0.7",
+    "@storybook/addon-docs": "^11.0.7",
+    "@storybook/react-vite": "^11.0.7",
+    "@tailwindcss/node": "^4.3.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.7",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
+  },
+  "version": "2.0.0-alpha.0",
+  "description": "Tokens de ds-humanist para Tailwind 4 y Paper",
+  "files": [
+    "build/tokens/"
+  ],
+  "exports": {
+    "./theme.css": "./build/tokens/theme.css",
+    "./classes.json": "./build/tokens/classes.json",
+    "./paper-tokens.json": "./build/tokens/paper-tokens.json"
+  },
+  "publishConfig": {
+    "registry": "https://gitlab.com/api/v4/projects/greenapps-group%2Fds-humanist/packages/npm/"
   }
 }

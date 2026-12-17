@@ -2,7 +2,7 @@
 
 Documentación, tokens y reglas del design system Humanist de GreenApps. Es la fuente de verdad que usan diseño, desarrollo y los agentes de Claude Code.
 
-- **Librería de Figma:** [Humanist - DS](https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/)
+- **Proyecto de Paper:** [Humanist](https://app.paper.design/files/01MA2AWSY6C5P7DVYDMMKQEB3V)
 - **Índice de la documentación:** [DESIGN.md](DESIGN.md)
 - **Historial de cambios:** [CHANGELOG.md](CHANGELOG.md)
 
@@ -16,6 +16,7 @@ Documentación, tokens y reglas del design system Humanist de GreenApps. Es la f
 | `design/decisions/` | Registro de decisiones (ADR) |
 | `docs/ux/` | Especificación UX de cada funcionalidad: flujos, pantallas, estados y criterios de aceptación (la crea `ux-architect`) |
 | `tokens/` | Valores de los tokens (JSON, estándar DTCG) |
+| `.storybook/`, `storybook/` | Storybook (React): configuración y páginas que muestran la documentación de los `.md` |
 | `.claude/` | Agentes y comandos de Claude Code |
 
 ## Personas encargadas
@@ -34,6 +35,17 @@ Documentación, tokens y reglas del design system Humanist de GreenApps. Es la f
 
 2. Abre la carpeta con Claude Code y ejecuta `/ds-help` para ver los comandos y agentes disponibles.
 3. Lee [DESIGN.md](DESIGN.md) antes de crear o cambiar un elemento.
+
+## Ver la documentación en Storybook
+
+```
+npm install
+npm run storybook
+```
+
+Se abre en http://localhost:6006. Las páginas se generan a partir de los `.md` cada vez que arranca: para cambiar la documentación, edita el `.md`, no `storybook/docs/`. Esas páginas también se guardan en el repositorio: si añades, quitas o renombras un `.md`, ejecuta `npm run docs` y sube los cambios de `storybook/docs/`. `npm run build-storybook` genera el sitio estático en `storybook-static/`.
+
+También se publica en GitLab Pages: cada cambio en `v2` lanza `.gitlab-ci.yml`, que compila Storybook y lo publica. La dirección está en GitLab › Deploy › Pages.
 
 ## Cómo proponer cambios
 

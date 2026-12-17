@@ -37,11 +37,11 @@ Construye el resumen **leyendo los archivos en este momento**, no de memoria, pa
    - qué hace, en una frase;
    - en qué comandos participa;
    - qué skills de plugins usa.
-3. **Flujo habitual**, en una línea: `/design-feature` para diseñar → `/sync-figma` para llevar los cambios de Figma a la documentación y al código.
+3. **Flujo habitual**, en una línea: `/design-feature` para diseñar en Paper → `storybook-dev` para llevar a código los elementos con `sync: pending-code`.
 4. **Requisitos**, solo los que apliquen:
-   - MCP de Figma autorizado (`/mcp`);
+   - MCP de Paper autorizado (`/mcp`);
    - servidor `documental` para Eywa;
-   - plugins `design` y `figma` instalados.
+   - plugin `design` instalado.
 
 **Con argumento** (el nombre de un comando o agente), muestra solo ese elemento con más detalle:
 

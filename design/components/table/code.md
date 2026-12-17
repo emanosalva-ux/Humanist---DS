@@ -2,7 +2,6 @@
 name: Table
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=669-4424
 storybook:
 last_synced: 2026-12-10
 sync: pending-code
@@ -12,7 +11,7 @@ sync: pending-code
 
 ## API / props
 
-Las props de las variantes y booleanas salen de Figma. Las de datos (`columns`, `rows`, `sort`, `filters`, eventos) son **propuestas**, pendientes de validar con el desarrollador.
+Las props de las variantes y booleanas salen de Paper. Las de datos (`columns`, `rows`, `sort`, `filters`, eventos) son **propuestas**, pendientes de validar con el desarrollador.
 
 ### Table
 
@@ -48,7 +47,7 @@ Validación en desarrollo: más de una columna `select`, `primary` o `badge` es 
 
 | Prop de la columna | Tipo | Por defecto | Tipos | Descripción |
 |---|---|---|---|---|
-| `copyable` | boolean | `false` | `primary`, `text`, `number` | `showCopy` en Figma. Muestra el botón `copy` al pasar el cursor o al recibir foco la celda; al pulsarlo copia el contenido de la celda al portapapeles |
+| `copyable` | boolean | `false` | `primary`, `text`, `number` | `showCopy` en Paper. Muestra el botón `copy` al pasar el cursor o al recibir foco la celda; al pulsarlo copia el contenido de la celda al portapapeles |
 
 ### TableToolbar
 
@@ -75,9 +74,9 @@ Validación en desarrollo: más de una columna `select`, `primary` o `badge` es 
 | `TableInfoCell` | `text` | string | — | — |
 | `TableInfoColumn` | `rows` | slot (`TableInfoCell`) | — | — |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Table` · `state`, `skeletonLoading`, `showCriteria`, `showScrollbar`, `showPagination` | Mismo nombre |
 | `Table` · slot `columns` | `columns` |
@@ -117,7 +116,7 @@ Reglas (props propuestas; el comportamiento viene de producto):
 - Botón de exportar, en el grupo `actions` de `Table Toolbar` (botón terciario): visible solo si `selection.length > 0`.
   - Label con una parte seleccionada: "Exportar seleccionados ({n})".
   - Label con todos seleccionados: "Exportar todo".
-- Al cambiar la página, de filtros o de búsqueda, hay que definir si la selección se conserva o se limpia (ver «Por confirmar en Figma»).
+- Al cambiar la página, de filtros o de búsqueda, hay que definir si la selección se conserva o se limpia (ver «Por confirmar en Paper»).
 
 ## Columna de acciones
 
@@ -153,26 +152,24 @@ Ver [Estilo](style.md#tokens).
 ## Casos límite
 
 - Solo una `Table` por pantalla; dos o más en la misma vista no es un uso válido.
-- `columns.length` entre 3 y 12, contando todas las columnas (`select` y `actions` incluidas); fuera de ese rango es un error de configuración. Con 3 columnas el contenido usa 832 (`dimension/size-111`); con 4 o más, `fluid` (ver [Uso](usage.md#columnas-ancho-y-pantalla-de-detalle)).
+- `columns.length` entre 3 y 12, contando todas las columnas (`select` y `actions` incluidas); fuera de ese rango es un error de configuración. Con 3 columnas el contenido usa 832 (`w-208`); con 4 o más, `fluid` (ver [Uso](usage.md#columnas-ancho-y-pantalla-de-detalle)).
 - Si las columnas no caben, la tabla se desplaza en horizontal con `ScrollBar`; no se reducen ni se ocultan columnas para evitarlo.
 - Sin registros y con búsqueda activa: `no-results`, no `empty`.
-- `skeletonLoading=true` tiene prioridad sobre `state`: mientras carga se muestra el esqueleto y `state` (`empty`, `no-results`) se resuelve cuando llega la respuesta. Por eso Figma solo tiene el esqueleto de `default`.
+- `skeletonLoading=true` tiene prioridad sobre `state`: mientras carga se muestra el esqueleto y `state` (`empty`, `no-results`) se resuelve cuando llega la respuesta. Por eso Paper solo tiene el esqueleto de `default`.
 - Celdas sin valor: tipo `empty`.
 - Tabla informativa con columnas de distinta longitud: no válido; error en desarrollo.
 
-## Por confirmar en Figma
+## Por confirmar en Paper
 
-1. La página se llama `🔗 Table` (`167:30`).
-2. Las raíces de `Table Toolbar` y `Table Title` tienen medidas fijas (880 × 132 y 798 × 116); confirmar si deben ser ajustadas al contenido.
-3. Los nombres de `Table Column` varían entre instancias (`Table/Column`, `UDL/Table Column`, `Table Column`); unificar.
-4. Valores Dark por componente y celdas internas de cada tipo de `Table Column`: no revisados.
-5. Selección y exportación: confirmar (a) qué significa "todos": los de la página visible o todos los registros que cumplen los filtros, incluidas otras páginas; (b) si la selección se conserva al paginar o filtrar; (c) si sin selección se muestra algún botón de exportar (en HIS EP-02 el toolbar tiene "Exportar" siempre visible); (d) dónde vive el botón de exportar y si el `Button` terciario del toolbar es el mismo.
-6. El `gap` entre el bloque de la tabla y la paginación (16 px) no tiene token en la capa.
-7. El grosor del borde de `search` (1 px) no tiene variable enlazada.
+1. Las raíces de `Table Toolbar` y `Table Title` tienen medidas fijas (880 × 132 y 798 × 116); confirmar si deben ser ajustadas al contenido.
+2. Los nombres de `Table Column` varían entre instancias (`Table/Column`, `UDL/Table Column`, `Table Column`); unificar.
+3. Valores Dark por componente y celdas internas de cada tipo de `Table Column`: no revisados.
+4. Selección y exportación: confirmar (a) qué significa "todos": los de la página visible o todos los registros que cumplen los filtros, incluidas otras páginas; (b) si la selección se conserva al paginar o filtrar; (c) si sin selección se muestra algún botón de exportar (en HIS EP-02 el toolbar tiene "Exportar" siempre visible); (d) dónde vive el botón de exportar y si el `Button` terciario del toolbar es el mismo.
+5. El `gap` entre el bloque de la tabla y la paginación (16 px) no tiene token en la capa.
+6. El grosor del borde de `search` (1 px) no tiene variable enlazada.
 8. `header-number` tiene el icono `arrow-up-down`, pero no está enlazado a `showSort` como en `header`: no se puede ocultar.
 9. Copiar celda: falta definir la confirmación al copiar (por ejemplo, un `Toast` o un tooltip "Copiado").
 
 ## Referencias
 
-- Figma: página `167:30`; `Table` `669:4424`.
 - Código y Storybook: pendientes.

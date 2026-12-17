@@ -2,7 +2,6 @@
 name: Checkbox
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=108-20
 storybook:
 last_synced: 2026-12-16
 sync: pending-code
@@ -20,7 +19,7 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 |---|---|---|---|---|
 | `checked` | boolean \| `"indeterminate"` | `true`, `false`, `"indeterminate"` | `false` | Estado de la casilla (controlado) |
 | `defaultChecked` | boolean | — | `false` | Estado inicial (no controlado) |
-| `disabled` | boolean | — | `false` | Deshabilita la casilla (`state=disabled` en Figma) |
+| `disabled` | boolean | — | `false` | Deshabilita la casilla (`state=disabled` en Paper) |
 | `name` | string | — | — | Nombre del input |
 | `value` | string | — | — | Valor enviado con el formulario |
 | `aria-label` | string | — | — | Obligatorio si no hay texto visible (tablas) |
@@ -29,7 +28,7 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 
 | Prop | Tipo | Por defecto | Descripción |
 |---|---|---|---|
-| `label` | string | "Opción" (Figma) | Texto de la opción |
+| `label` | string | "Opción" (Paper) | Texto de la opción |
 
 **CheckboxGroup**
 
@@ -43,9 +42,9 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 | `showInfo` | boolean | `true`, `false` | `true` | Muestra el icono `info` junto a la etiqueta |
 | `children` | node | Solo `CheckboxItem` | — | Opciones (slot `items`) |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Checkbox` | `Checkbox` |
 | `Checkbox Item` | `CheckboxItem` |
@@ -71,7 +70,7 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 
 - `CheckboxGroup` > fila de etiqueta (`label`, `mandatory`, `info`) > lista de `CheckboxItem`.
 - `CheckboxItem` > `Checkbox` + texto.
-- Los hijos del grupo solo pueden ser `CheckboxItem` (en Figma el slot tiene `Checkbox Item` como único valor preferido).
+- Los hijos del grupo solo pueden ser `CheckboxItem` (en Paper el slot tiene `Checkbox Item` como único valor preferido).
 - `Table` usa `Checkbox` sin texto en `_Table Cell` `type=select-header` y `type=select` (ver [Table](../table/code.md)).
 - Solo disposición vertical.
 
@@ -79,13 +78,13 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 
 | Parte | Tokens |
 |---|---|
-| Casilla | `dimension/size-6`, `border/radius/xsm` |
-| Casilla `false` | fondo `color/background/page`, borde `color/border/accent/primary` + `border/width/sm` |
-| Casilla `true` / `indeterminate` | fondo `color/background/action/base-solid`, sin borde |
-| Icono | `check` / `minus`, `dimension/size-5`, trazo `icon/base`, `color/foreground/action/on-base` |
-| Casilla disabled | `opacity/disabled` |
-| Opción | gap `space/level-2`; texto `body/sm/regular` + `color/foreground/base` (disabled: `color/foreground/action/disabled`) |
-| Grupo | gap `space/level-2`; fila de etiqueta gap `space/level-1`; `label` `body/sm/bold` + `color/foreground/base`; "*" `body/sm/bold` + `color/foreground/accent/red`; `info` `dimension/size-6`; `items` gap `space/level-2` |
+| Casilla | `size-4`, `rounded-xsm` |
+| Casilla `false` | fondo `bg-page`, borde `border-accent-primary` + `border-sm` |
+| Casilla `true` / `indeterminate` | fondo `bg-action-base-solid`, sin borde |
+| Icono | `check` / `minus`, `size-3`, trazo `stroke-icon`, `text-action-on-base` |
+| Casilla disabled | `opacity-disabled` |
+| Opción | `gap-2`; texto `text-body-sm-regular` + `text-default` (disabled: `text-action-disabled`) |
+| Grupo | `gap-2`; fila de etiqueta `gap-1`; `label` `text-body-sm-bold` + `text-default`; "*" `text-body-sm-bold` + `text-accent-red`; `info` `size-4`; `items` `gap-2` |
 
 ## Comportamiento técnico
 
@@ -103,7 +102,7 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 - Todas las opciones deshabilitadas: el grupo no recibe foco.
 - `Checkbox` sin `label` ni `aria-label`: no permitido.
 
-## Por confirmar en Figma
+## Por confirmar en Paper
 
 1. **Sin estado de error:** `Checkbox Group` no tiene `validation` ni `helper`, a diferencia de Radio Button Group. Decidir si se añaden para grupos obligatorios.
 2. **Nombre de capa:** la fila de etiqueta del grupo se llama `Frame 1`; en Radio Button se llama `label`.
@@ -111,5 +110,4 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 
 ## Referencias
 
-- Figma: `Checkbox` `108:39` (variantes `108:25` a `108:36`), `Checkbox Item` `108:46`, `Checkbox Group` `108:47` (página `108:20`).
 - Código y story: pendientes.

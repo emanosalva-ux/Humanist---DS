@@ -2,7 +2,6 @@
 name: Checkbox
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=108-20
 storybook:
 last_synced: 2026-12-16
 sync: pending-code
@@ -14,9 +13,9 @@ sync: pending-code
 
 Permite marcar o desmarcar opciones **independientes**: se pueden elegir varias, una o ninguna. También indica una selección parcial (`indeterminate`) cuando una casilla agrupa a otras, como la cabecera de una tabla.
 
-Esta carpeta documenta la página `🔗 Checkbox` de Figma completa:
+Esta carpeta documenta el componente completo:
 
-| Pieza | Nombre en Figma | Rol |
+| Pieza | Nombre en Paper | Rol |
 |---|---|---|
 | Casilla | `Checkbox` | La casilla sola, sin texto. Se usa directamente en tablas (columna `select`) y como pieza de la opción |
 | Opción | `Checkbox Item` | Casilla + texto. Se coloca dentro del slot `items` del grupo |
@@ -64,14 +63,10 @@ Esta carpeta documenta la página `🔗 Checkbox` de Figma completa:
 - `indeterminate` no se alcanza pulsando: lo calcula la interfaz cuando algunas de las casillas que agrupa están marcadas. Al pulsar una casilla `indeterminate`, se marcan todas.
 - Una opción deshabilitada no responde al click y conserva su valor.
 - No tiene estado de hover. El foco se muestra con el componente Focus Ring (ver [Accesibilidad](accessibility.md)).
-- El grupo no tiene estado de error en Figma (Radio Button sí lo tiene). Ver «Por confirmar en Figma» en [Código](code.md).
+- El grupo no tiene estado de error en Paper (Radio Button sí lo tiene). Ver «Por confirmar en Paper» en [Código](code.md).
 
 ## Relación con otros elementos
 
 - [Table](../table/usage.md) usa `Checkbox` sin texto en la columna `select` (cabecera y filas). La cabecera pasa a `indeterminate` con una selección parcial y a `true` con todas.
 - [Radio Button](../radio-button/usage.md) es su equivalente de opción única; comparten la fila de etiqueta (`label`, `mandatory`, `info`).
 - El icono `info` de la etiqueta es el componente de icono `info` de la librería.
-
-## Referencias
-
-- Figma: página `🔗 Checkbox` (`108:20`); `Checkbox` `108:39`, `Checkbox Item` `108:46`, `Checkbox Group` `108:47`.

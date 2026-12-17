@@ -1,16 +1,4 @@
 {
-  "screen-large": {
-    "$type": "dimension",
-    "$value": "393px"
-  },
-  "screen-standard": {
-    "$type": "dimension",
-    "$value": "393px"
-  },
-  "screen-small": {
-    "$type": "dimension",
-    "$value": "393px"
-  },
   "typography": {
     "family": {
       "$type": "fontFamily",
@@ -36,10 +24,6 @@
       "extrabold": {
         "$type": "fontWeight",
         "$value": 800
-      },
-      "black": {
-        "$type": "fontWeight",
-        "$value": 900
       }
     },
     "size": {
@@ -119,19 +103,19 @@
       }
     },
     "paragraph-spacing": {
-      "size 1": {
+      "1": {
         "$type": "dimension",
         "$value": "{scale.200}"
       },
-      "size 2": {
+      "2": {
         "$type": "dimension",
         "$value": "{scale.200}"
       },
-      "size 3": {
+      "3": {
         "$type": "dimension",
         "$value": "{scale.200}"
       },
-      "size 4": {
+      "4": {
         "$type": "dimension",
         "$value": "{scale.200}"
       }

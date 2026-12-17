@@ -30,7 +30,7 @@ Si un módulo crece demasiado, se parte en ese momento.
 
 ## Qué se diseña y qué se documenta
 
-- **Página nueva:** se diseña en Figma aunque se parezca a otra, porque su flujo y sus formularios cambian.
+- **Página nueva:** se diseña en Paper aunque se parezca a otra, porque su flujo y sus formularios cambian.
 - **Variante de una página ya diseñada** (otro estado, otro contenido, otro rol): no se redibuja. Se documenta aquí qué cambia y qué texto lleva.
 - **Variante que cambia la estructura o el flujo:** se diseña como pantalla propia.
 
@@ -66,11 +66,11 @@ Cada pantalla del módulo tiene tres partes y las mismas cinco columnas:
 
 1. Historias de usuario del módulo (`eywa-reader`).
 2. Arquitectura de la información, flujos y camino feliz (`ux-architect`). **Aprobación.**
-3. Pantallas del camino feliz en Figma (`figma-designer`).
+3. Pantallas del camino feliz en Paper (`paper-designer`).
 4. Copy base del módulo (`ux-writer`). **Aprobación.**
 5. Variantes y condiciones, sacadas de las historias (`ux-architect` y `eywa-reader`).
 6. Copy de las variantes y mensajes (`ux-writer`). **Aprobación.**
-7. Pantallas solo para las variantes que cambian estructura o flujo (`figma-designer`).
+7. Pantallas solo para las variantes que cambian estructura o flujo (`paper-designer`).
 8. `PENDIENTES.md` al día; los términos nuevos entran primero al glosario de `content.md`.
 
 Un término o un estado nuevo entra primero al glosario de `content.md` y después se usa aquí.

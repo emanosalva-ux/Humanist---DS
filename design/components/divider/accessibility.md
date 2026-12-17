@@ -2,7 +2,6 @@
 name: Divider
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=90-33
 storybook:
 last_synced: 2026-12-10
 sync: pending-code
@@ -30,7 +29,7 @@ Por defecto se oculta del árbol de accesibilidad. Solo se expone si el separado
 ## Contraste y tamaño
 
 - Es decorativo: el criterio de contraste no textual (WCAG 1.4.11, 3:1) no se le exige mientras la agrupación se entienda también por el espacio y el orden.
-- Valores calculados frente a `color/background/page`: `default` 1,4:1 en Light y 2,16:1 en Dark; `on-surface` 2,47:1 en Light y 6,29:1 en Dark.
+- Valores calculados frente a `bg-page`: `default` 1,4:1 en Light y 2,16:1 en Dark; `on-surface` 2,47:1 en Light y 6,29:1 en Dark.
 - No debe ser el único modo de indicar un límite que el usuario necesita percibir (por ejemplo, el borde de un campo). Para eso se usan los bordes del componente.
 
 ## Movimiento reducido

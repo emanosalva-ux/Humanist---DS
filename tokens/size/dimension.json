@@ -1,756 +1,517 @@
 {
-  "dimension": {
-    "size-1": {
-      "$type": "dimension",
-      "$value": "{scale.0}"
-    },
-    "size-2": {
-      "$type": "dimension",
-      "$value": "{scale.25}"
-    },
-    "size-3": {
-      "$type": "dimension",
-      "$value": "{scale.50}"
-    },
-    "size-4": {
-      "$type": "dimension",
-      "$value": "{scale.100}"
-    },
-    "size-5": {
-      "$type": "dimension",
-      "$value": "{scale.150}"
-    },
-    "size-6": {
-      "$type": "dimension",
-      "$value": "{scale.200}"
-    },
-    "size-7": {
-      "$type": "dimension",
-      "$value": "{scale.250}"
-    },
-    "size-8": {
-      "$type": "dimension",
-      "$value": "{scale.300}"
-    },
-    "size-9": {
-      "$type": "dimension",
-      "$value": "{scale.400}"
-    },
-    "size-10": {
-      "$type": "dimension",
-      "$value": "{scale.450}"
-    },
-    "size-11": {
-      "$type": "dimension",
-      "$value": "{scale.500}"
-    },
-    "size-12": {
-      "$type": "dimension",
-      "$value": "{scale.550}"
-    },
-    "size-13": {
-      "$type": "dimension",
-      "$value": "{scale.600}"
-    },
-    "size-14": {
-      "$type": "dimension",
-      "$value": "{scale.700}"
-    },
-    "size-15": {
-      "$type": "dimension",
-      "$value": "{scale.800}"
-    },
-    "size-16": {
-      "$type": "dimension",
-      "$value": "{scale.900}"
-    },
-    "size-17": {
-      "$type": "dimension",
-      "$value": "{scale.1000}"
-    },
-    "size-18": {
-      "$type": "dimension",
-      "$value": "{scale.1100}"
-    },
-    "size-19": {
-      "$type": "dimension",
-      "$value": "{scale.1200}"
-    },
-    "size-20": {
-      "$type": "dimension",
-      "$value": "{scale.1300}"
-    },
-    "size-21": {
-      "$type": "dimension",
-      "$value": "{scale.1400}"
-    },
-    "size-22": {
-      "$type": "dimension",
-      "$value": "{scale.1500}"
-    },
-    "size-23": {
-      "$type": "dimension",
-      "$value": "{scale.1600}"
-    },
-    "size-24": {
-      "$type": "dimension",
-      "$value": "{scale.1700}"
-    },
-    "size-25": {
-      "$type": "dimension",
-      "$value": "{scale.1800}"
-    },
-    "size-26": {
-      "$type": "dimension",
-      "$value": "{scale.1900}"
-    },
-    "size-27": {
-      "$type": "dimension",
-      "$value": "{scale.2000}"
-    },
-    "size-28": {
-      "$type": "dimension",
-      "$value": "{scale.2100}"
-    },
-    "size-29": {
-      "$type": "dimension",
-      "$value": "{scale.2200}"
-    },
-    "size-30": {
-      "$type": "dimension",
-      "$value": "{scale.2300}"
-    },
-    "size-31": {
-      "$type": "dimension",
-      "$value": "{scale.2400}"
-    },
-    "size-32": {
-      "$type": "dimension",
-      "$value": "{scale.2500}"
-    },
-    "size-33": {
-      "$type": "dimension",
-      "$value": "{scale.2600}"
-    },
-    "size-34": {
-      "$type": "dimension",
-      "$value": "{scale.2700}"
-    },
-    "size-35": {
-      "$type": "dimension",
-      "$value": "{scale.2800}"
-    },
-    "size-36": {
-      "$type": "dimension",
-      "$value": "{scale.2900}"
-    },
-    "size-37": {
-      "$type": "dimension",
-      "$value": "{scale.3000}"
-    },
-    "size-38": {
-      "$type": "dimension",
-      "$value": "{scale.3100}"
-    },
-    "size-39": {
-      "$type": "dimension",
-      "$value": "{scale.3200}"
-    },
-    "size-40": {
-      "$type": "dimension",
-      "$value": "{scale.3300}"
-    },
-    "size-41": {
-      "$type": "dimension",
-      "$value": "{scale.3400}"
-    },
-    "size-42": {
-      "$type": "dimension",
-      "$value": "{scale.3500}"
-    },
-    "size-43": {
-      "$type": "dimension",
-      "$value": "{scale.3600}"
-    },
-    "size-44": {
-      "$type": "dimension",
-      "$value": "{scale.3700}"
-    },
-    "size-45": {
-      "$type": "dimension",
-      "$value": "{scale.3800}"
-    },
-    "size-46": {
-      "$type": "dimension",
-      "$value": "{scale.3900}"
-    },
-    "size-47": {
-      "$type": "dimension",
-      "$value": "{scale.4000}"
-    },
-    "size-48": {
-      "$type": "dimension",
-      "$value": "{scale.4100}"
-    },
-    "size-49": {
-      "$type": "dimension",
-      "$value": "{scale.4200}"
-    },
-    "size-50": {
-      "$type": "dimension",
-      "$value": "{scale.4300}"
-    },
-    "size-51": {
-      "$type": "dimension",
-      "$value": "{scale.4400}"
-    },
-    "size-52": {
-      "$type": "dimension",
-      "$value": "{scale.4500}"
-    },
-    "size-53": {
-      "$type": "dimension",
-      "$value": "{scale.4600}"
-    },
-    "size-54": {
-      "$type": "dimension",
-      "$value": "{scale.4700}"
-    },
-    "size-55": {
-      "$type": "dimension",
-      "$value": "{scale.4800}"
-    },
-    "size-56": {
-      "$type": "dimension",
-      "$value": "{scale.4900}"
-    },
-    "size-57": {
-      "$type": "dimension",
-      "$value": "{scale.5000}"
-    },
-    "size-58": {
-      "$type": "dimension",
-      "$value": "{scale.5100}"
-    },
-    "size-59": {
-      "$type": "dimension",
-      "$value": "{scale.5200}"
-    },
-    "size-60": {
-      "$type": "dimension",
-      "$value": "{scale.5300}"
-    },
-    "size-61": {
-      "$type": "dimension",
-      "$value": "{scale.5400}"
-    },
-    "size-62": {
-      "$type": "dimension",
-      "$value": "{scale.5500}"
-    },
-    "size-63": {
-      "$type": "dimension",
-      "$value": "{scale.5600}"
-    },
-    "size-64": {
-      "$type": "dimension",
-      "$value": "{scale.5700}"
-    },
-    "size-65": {
-      "$type": "dimension",
-      "$value": "{scale.5800}"
-    },
-    "size-66": {
-      "$type": "dimension",
-      "$value": "{scale.5900}"
-    },
-    "size-67": {
-      "$type": "dimension",
-      "$value": "{scale.6000}"
-    },
-    "size-68": {
-      "$type": "dimension",
-      "$value": "{scale.6100}"
-    },
-    "size-69": {
-      "$type": "dimension",
-      "$value": "{scale.6200}"
-    },
-    "size-70": {
-      "$type": "dimension",
-      "$value": "{scale.6300}"
-    },
-    "size-71": {
-      "$type": "dimension",
-      "$value": "{scale.6400}"
-    },
-    "size-72": {
-      "$type": "dimension",
-      "$value": "{scale.6500}"
-    },
-    "size-73": {
-      "$type": "dimension",
-      "$value": "{scale.6600}"
-    },
-    "size-74": {
-      "$type": "dimension",
-      "$value": "{scale.6700}"
-    },
-    "size-75": {
-      "$type": "dimension",
-      "$value": "{scale.6800}"
-    },
-    "size-76": {
-      "$type": "dimension",
-      "$value": "{scale.6900}"
-    },
-    "size-77": {
-      "$type": "dimension",
-      "$value": "{scale.7000}"
-    },
-    "size-78": {
-      "$type": "dimension",
-      "$value": "{scale.7100}"
-    },
-    "size-79": {
-      "$type": "dimension",
-      "$value": "{scale.7200}"
-    },
-    "size-80": {
-      "$type": "dimension",
-      "$value": "{scale.7300}"
-    },
-    "size-81": {
-      "$type": "dimension",
-      "$value": "{scale.7400}"
-    },
-    "size-82": {
-      "$type": "dimension",
-      "$value": "{scale.7500}"
-    },
-    "size-83": {
-      "$type": "dimension",
-      "$value": "{scale.7600}"
-    },
-    "size-84": {
-      "$type": "dimension",
-      "$value": "{scale.7700}"
-    },
-    "size-85": {
-      "$type": "dimension",
-      "$value": "{scale.7800}"
-    },
-    "size-86": {
-      "$type": "dimension",
-      "$value": "{scale.7900}"
-    },
-    "size-87": {
-      "$type": "dimension",
-      "$value": "{scale.8000}"
-    },
-    "size-88": {
-      "$type": "dimension",
-      "$value": "{scale.8100}"
-    },
-    "size-89": {
-      "$type": "dimension",
-      "$value": "{scale.8200}"
-    },
-    "size-90": {
-      "$type": "dimension",
-      "$value": "{scale.8300}"
-    },
-    "size-91": {
-      "$type": "dimension",
-      "$value": "{scale.8400}"
-    },
-    "size-92": {
-      "$type": "dimension",
-      "$value": "{scale.8500}"
-    },
-    "size-93": {
-      "$type": "dimension",
-      "$value": "{scale.8600}"
-    },
-    "size-94": {
-      "$type": "dimension",
-      "$value": "{scale.8700}"
-    },
-    "size-95": {
-      "$type": "dimension",
-      "$value": "{scale.8800}"
-    },
-    "size-96": {
-      "$type": "dimension",
-      "$value": "{scale.8900}"
-    },
-    "size-97": {
-      "$type": "dimension",
-      "$value": "{scale.9000}"
-    },
-    "size-98": {
-      "$type": "dimension",
-      "$value": "{scale.9100}"
-    },
-    "size-99": {
-      "$type": "dimension",
-      "$value": "{scale.9200}"
-    },
-    "size-100": {
-      "$type": "dimension",
-      "$value": "{scale.9300}"
-    },
-    "size-101": {
-      "$type": "dimension",
-      "$value": "{scale.9400}"
-    },
-    "size-102": {
-      "$type": "dimension",
-      "$value": "{scale.9500}"
-    },
-    "size-103": {
-      "$type": "dimension",
-      "$value": "{scale.9600}"
-    },
-    "size-104": {
-      "$type": "dimension",
-      "$value": "{scale.9700}"
-    },
-    "size-105": {
-      "$type": "dimension",
-      "$value": "{scale.9800}"
-    },
-    "size-106": {
-      "$type": "dimension",
-      "$value": "{scale.9900}"
-    },
-    "size-107": {
-      "$type": "dimension",
-      "$value": "{scale.10000}"
-    },
-    "size-108": {
-      "$type": "dimension",
-      "$value": "{scale.10100}"
-    },
-    "size-109": {
-      "$type": "dimension",
-      "$value": "{scale.10200}"
-    },
-    "size-110": {
-      "$type": "dimension",
-      "$value": "{scale.10300}"
-    },
-    "size-111": {
-      "$type": "dimension",
-      "$value": "{scale.10400}"
-    },
-    "size-112": {
-      "$type": "dimension",
-      "$value": "{scale.10500}"
-    },
-    "size-113": {
-      "$type": "dimension",
-      "$value": "{scale.10600}"
-    },
-    "size-114": {
-      "$type": "dimension",
-      "$value": "{scale.10700}"
-    },
-    "size-115": {
-      "$type": "dimension",
-      "$value": "{scale.10800}"
-    },
-    "size-116": {
-      "$type": "dimension",
-      "$value": "{scale.10900}"
-    },
-    "size-117": {
-      "$type": "dimension",
-      "$value": "{scale.11000}"
-    },
-    "size-118": {
-      "$type": "dimension",
-      "$value": "{scale.11100}"
-    },
-    "size-119": {
-      "$type": "dimension",
-      "$value": "{scale.11200}"
-    },
-    "size-120": {
-      "$type": "dimension",
-      "$value": "{scale.11300}"
-    },
-    "size-121": {
-      "$type": "dimension",
-      "$value": "{scale.11400}"
-    },
-    "size-122": {
-      "$type": "dimension",
-      "$value": "{scale.11500}"
-    },
-    "size-123": {
-      "$type": "dimension",
-      "$value": "{scale.11600}"
-    },
-    "size-124": {
-      "$type": "dimension",
-      "$value": "{scale.11700}"
-    },
-    "size-125": {
-      "$type": "dimension",
-      "$value": "{scale.11800}"
-    },
-    "size-126": {
-      "$type": "dimension",
-      "$value": "{scale.11900}"
-    },
-    "size-127": {
-      "$type": "dimension",
-      "$value": "{scale.12000}"
-    },
-    "size-128": {
-      "$type": "dimension",
-      "$value": "{scale.12100}"
-    },
-    "size-129": {
-      "$type": "dimension",
-      "$value": "{scale.12200}"
-    },
-    "size-130": {
-      "$type": "dimension",
-      "$value": "{scale.12300}"
-    },
-    "size-131": {
-      "$type": "dimension",
-      "$value": "{scale.12400}"
-    },
-    "size-132": {
-      "$type": "dimension",
-      "$value": "{scale.12500}"
-    },
-    "size-133": {
-      "$type": "dimension",
-      "$value": "{scale.12600}"
-    },
-    "size-134": {
-      "$type": "dimension",
-      "$value": "{scale.12700}"
-    },
-    "size-135": {
-      "$type": "dimension",
-      "$value": "{scale.12800}"
-    },
-    "size-136": {
-      "$type": "dimension",
-      "$value": "{scale.12900}"
-    },
-    "size-137": {
-      "$type": "dimension",
-      "$value": "{scale.13000}"
-    },
-    "size-138": {
-      "$type": "dimension",
-      "$value": "{scale.13100}"
-    },
-    "size-139": {
-      "$type": "dimension",
-      "$value": "{scale.13200}"
-    },
-    "size-140": {
-      "$type": "dimension",
-      "$value": "{scale.13300}"
-    },
-    "size-141": {
-      "$type": "dimension",
-      "$value": "{scale.13400}"
-    },
-    "size-142": {
-      "$type": "dimension",
-      "$value": "{scale.13500}"
-    },
-    "size-143": {
-      "$type": "dimension",
-      "$value": "{scale.13600}"
-    },
-    "size-144": {
-      "$type": "dimension",
-      "$value": "{scale.13700}"
-    },
-    "size-145": {
-      "$type": "dimension",
-      "$value": "{scale.13800}"
-    },
-    "size-146": {
-      "$type": "dimension",
-      "$value": "{scale.13900}"
-    },
-    "size-147": {
-      "$type": "dimension",
-      "$value": "{scale.14000}"
-    },
-    "size-148": {
-      "$type": "dimension",
-      "$value": "{scale.14100}"
-    },
-    "size-149": {
-      "$type": "dimension",
-      "$value": "{scale.14200}"
-    },
-    "size-150": {
-      "$type": "dimension",
-      "$value": "{scale.14300}"
-    },
-    "size-151": {
-      "$type": "dimension",
-      "$value": "{scale.14400}"
-    },
-    "size-152": {
-      "$type": "dimension",
-      "$value": "{scale.14500}"
-    },
-    "size-153": {
-      "$type": "dimension",
-      "$value": "{scale.14600}"
-    },
-    "size-154": {
-      "$type": "dimension",
-      "$value": "{scale.14700}"
-    },
-    "size-155": {
-      "$type": "dimension",
-      "$value": "{scale.14800}"
-    },
-    "size-156": {
-      "$type": "dimension",
-      "$value": "{scale.14900}"
-    },
-    "size-157": {
-      "$type": "dimension",
-      "$value": "{scale.15000}"
-    },
-    "size-158": {
-      "$type": "dimension",
-      "$value": "{scale.15100}"
-    },
-    "size-159": {
-      "$type": "dimension",
-      "$value": "{scale.15200}"
-    },
-    "size-160": {
-      "$type": "dimension",
-      "$value": "{scale.15300}"
-    },
-    "size-161": {
-      "$type": "dimension",
-      "$value": "{scale.15400}"
-    },
-    "size-162": {
-      "$type": "dimension",
-      "$value": "{scale.15500}"
-    },
-    "size-163": {
-      "$type": "dimension",
-      "$value": "{scale.15600}"
-    },
-    "size-164": {
-      "$type": "dimension",
-      "$value": "{scale.15700}"
-    },
-    "size-165": {
-      "$type": "dimension",
-      "$value": "{scale.15800}"
-    },
-    "size-166": {
-      "$type": "dimension",
-      "$value": "{scale.15900}"
-    },
-    "size-167": {
-      "$type": "dimension",
-      "$value": "{scale.16000}"
-    },
-    "size-168": {
-      "$type": "dimension",
-      "$value": "{scale.16100}"
-    },
-    "size-169": {
-      "$type": "dimension",
-      "$value": "{scale.16200}"
-    },
-    "size-170": {
-      "$type": "dimension",
-      "$value": "{scale.16300}"
-    },
-    "size-171": {
-      "$type": "dimension",
-      "$value": "{scale.16400}"
-    },
-    "size-172": {
-      "$type": "dimension",
-      "$value": "{scale.16500}"
-    },
-    "size-173": {
-      "$type": "dimension",
-      "$value": "{scale.16600}"
-    },
-    "size-174": {
-      "$type": "dimension",
-      "$value": "{scale.16700}"
-    },
-    "size-175": {
-      "$type": "dimension",
-      "$value": "{scale.16800}"
-    },
-    "size-176": {
-      "$type": "dimension",
-      "$value": "{scale.16900}"
-    },
-    "size-177": {
-      "$type": "dimension",
-      "$value": "{scale.17000}"
-    },
-    "size-178": {
-      "$type": "dimension",
-      "$value": "{scale.17100}"
-    },
-    "size-179": {
-      "$type": "dimension",
-      "$value": "{scale.17200}"
-    },
-    "size-180": {
-      "$type": "dimension",
-      "$value": "{scale.17300}"
-    },
-    "size-181": {
-      "$type": "dimension",
-      "$value": "{scale.17400}"
-    },
-    "size-182": {
-      "$type": "dimension",
-      "$value": "{scale.17500}"
-    },
-    "size-183": {
-      "$type": "dimension",
-      "$value": "{scale.17600}"
-    },
-    "size-184": {
-      "$type": "dimension",
-      "$value": "{scale.17700}"
-    },
-    "size-185": {
-      "$type": "dimension",
-      "$value": "{scale.17800}"
-    },
-    "size-186": {
-      "$type": "dimension",
-      "$value": "{scale.17900}"
-    },
-    "size-187": {
-      "$type": "dimension",
-      "$value": "{scale.18000}"
-    },
-    "full": {
-      "$type": "dimension",
-      "$value": "{scale.full}"
-    }
+  "px": {
+    "$type": "dimension",
+    "$value": "{scale.0}",
+    "$description": "1px"
+  },
+  "0_5": {
+    "$type": "dimension",
+    "$value": "{scale.25}",
+    "$description": "2px"
+  },
+  "1": {
+    "$type": "dimension",
+    "$value": "{scale.50}",
+    "$description": "4px"
+  },
+  "2": {
+    "$type": "dimension",
+    "$value": "{scale.100}",
+    "$description": "8px"
+  },
+  "3": {
+    "$type": "dimension",
+    "$value": "{scale.150}",
+    "$description": "12px"
+  },
+  "4": {
+    "$type": "dimension",
+    "$value": "{scale.200}",
+    "$description": "16px"
+  },
+  "5": {
+    "$type": "dimension",
+    "$value": "{scale.250}",
+    "$description": "20px"
+  },
+  "6": {
+    "$type": "dimension",
+    "$value": "{scale.300}",
+    "$description": "24px"
+  },
+  "8": {
+    "$type": "dimension",
+    "$value": "{scale.400}",
+    "$description": "32px"
+  },
+  "9": {
+    "$type": "dimension",
+    "$value": "{scale.450}",
+    "$description": "36px"
+  },
+  "10": {
+    "$type": "dimension",
+    "$value": "{scale.500}",
+    "$description": "40px"
+  },
+  "11": {
+    "$type": "dimension",
+    "$value": "{scale.550}",
+    "$description": "44px"
+  },
+  "12": {
+    "$type": "dimension",
+    "$value": "{scale.600}",
+    "$description": "48px"
+  },
+  "14": {
+    "$type": "dimension",
+    "$value": "{scale.700}",
+    "$description": "56px"
+  },
+  "16": {
+    "$type": "dimension",
+    "$value": "{scale.800}",
+    "$description": "64px"
+  },
+  "18": {
+    "$type": "dimension",
+    "$value": "{scale.900}",
+    "$description": "72px"
+  },
+  "20": {
+    "$type": "dimension",
+    "$value": "{scale.1000}",
+    "$description": "80px"
+  },
+  "22": {
+    "$type": "dimension",
+    "$value": "{scale.1100}",
+    "$description": "88px"
+  },
+  "24": {
+    "$type": "dimension",
+    "$value": "{scale.1200}",
+    "$description": "96px"
+  },
+  "28": {
+    "$type": "dimension",
+    "$value": "{scale.1400}",
+    "$description": "112px"
+  },
+  "32": {
+    "$type": "dimension",
+    "$value": "{scale.1600}",
+    "$description": "128px"
+  },
+  "36": {
+    "$type": "dimension",
+    "$value": "{scale.1800}",
+    "$description": "144px"
+  },
+  "40": {
+    "$type": "dimension",
+    "$value": "{scale.2000}",
+    "$description": "160px"
+  },
+  "44": {
+    "$type": "dimension",
+    "$value": "{scale.2200}",
+    "$description": "176px"
+  },
+  "48": {
+    "$type": "dimension",
+    "$value": "{scale.2400}",
+    "$description": "192px"
+  },
+  "52": {
+    "$type": "dimension",
+    "$value": "{scale.2600}",
+    "$description": "208px"
+  },
+  "56": {
+    "$type": "dimension",
+    "$value": "{scale.2800}",
+    "$description": "224px"
+  },
+  "60": {
+    "$type": "dimension",
+    "$value": "{scale.3000}",
+    "$description": "240px"
+  },
+  "64": {
+    "$type": "dimension",
+    "$value": "{scale.3200}",
+    "$description": "256px"
+  },
+  "68": {
+    "$type": "dimension",
+    "$value": "{scale.3400}",
+    "$description": "272px"
+  },
+  "72": {
+    "$type": "dimension",
+    "$value": "{scale.3600}",
+    "$description": "288px"
+  },
+  "76": {
+    "$type": "dimension",
+    "$value": "{scale.3800}",
+    "$description": "304px"
+  },
+  "80": {
+    "$type": "dimension",
+    "$value": "{scale.4000}",
+    "$description": "320px"
+  },
+  "84": {
+    "$type": "dimension",
+    "$value": "{scale.4200}",
+    "$description": "336px"
+  },
+  "88": {
+    "$type": "dimension",
+    "$value": "{scale.4400}",
+    "$description": "352px"
+  },
+  "92": {
+    "$type": "dimension",
+    "$value": "{scale.4600}",
+    "$description": "368px"
+  },
+  "96": {
+    "$type": "dimension",
+    "$value": "{scale.4800}",
+    "$description": "384px"
+  },
+  "100": {
+    "$type": "dimension",
+    "$value": "{scale.5000}",
+    "$description": "400px"
+  },
+  "104": {
+    "$type": "dimension",
+    "$value": "{scale.5200}",
+    "$description": "416px"
+  },
+  "108": {
+    "$type": "dimension",
+    "$value": "{scale.5400}",
+    "$description": "432px"
+  },
+  "112": {
+    "$type": "dimension",
+    "$value": "{scale.5600}",
+    "$description": "448px"
+  },
+  "116": {
+    "$type": "dimension",
+    "$value": "{scale.5800}",
+    "$description": "464px"
+  },
+  "120": {
+    "$type": "dimension",
+    "$value": "{scale.6000}",
+    "$description": "480px"
+  },
+  "124": {
+    "$type": "dimension",
+    "$value": "{scale.6200}",
+    "$description": "496px"
+  },
+  "128": {
+    "$type": "dimension",
+    "$value": "{scale.6400}",
+    "$description": "512px"
+  },
+  "132": {
+    "$type": "dimension",
+    "$value": "{scale.6600}",
+    "$description": "528px"
+  },
+  "136": {
+    "$type": "dimension",
+    "$value": "{scale.6800}",
+    "$description": "544px"
+  },
+  "140": {
+    "$type": "dimension",
+    "$value": "{scale.7000}",
+    "$description": "560px"
+  },
+  "144": {
+    "$type": "dimension",
+    "$value": "{scale.7200}",
+    "$description": "576px"
+  },
+  "148": {
+    "$type": "dimension",
+    "$value": "{scale.7400}",
+    "$description": "592px"
+  },
+  "152": {
+    "$type": "dimension",
+    "$value": "{scale.7600}",
+    "$description": "608px"
+  },
+  "156": {
+    "$type": "dimension",
+    "$value": "{scale.7800}",
+    "$description": "624px"
+  },
+  "160": {
+    "$type": "dimension",
+    "$value": "{scale.8000}",
+    "$description": "640px"
+  },
+  "164": {
+    "$type": "dimension",
+    "$value": "{scale.8200}",
+    "$description": "656px"
+  },
+  "168": {
+    "$type": "dimension",
+    "$value": "{scale.8400}",
+    "$description": "672px"
+  },
+  "172": {
+    "$type": "dimension",
+    "$value": "{scale.8600}",
+    "$description": "688px"
+  },
+  "176": {
+    "$type": "dimension",
+    "$value": "{scale.8800}",
+    "$description": "704px"
+  },
+  "180": {
+    "$type": "dimension",
+    "$value": "{scale.9000}",
+    "$description": "720px"
+  },
+  "184": {
+    "$type": "dimension",
+    "$value": "{scale.9200}",
+    "$description": "736px"
+  },
+  "188": {
+    "$type": "dimension",
+    "$value": "{scale.9400}",
+    "$description": "752px"
+  },
+  "192": {
+    "$type": "dimension",
+    "$value": "{scale.9600}",
+    "$description": "768px"
+  },
+  "196": {
+    "$type": "dimension",
+    "$value": "{scale.9800}",
+    "$description": "784px"
+  },
+  "200": {
+    "$type": "dimension",
+    "$value": "{scale.10000}",
+    "$description": "800px"
+  },
+  "204": {
+    "$type": "dimension",
+    "$value": "{scale.10200}",
+    "$description": "816px"
+  },
+  "208": {
+    "$type": "dimension",
+    "$value": "{scale.10400}",
+    "$description": "832px"
+  },
+  "212": {
+    "$type": "dimension",
+    "$value": "{scale.10600}",
+    "$description": "848px"
+  },
+  "216": {
+    "$type": "dimension",
+    "$value": "{scale.10800}",
+    "$description": "864px"
+  },
+  "220": {
+    "$type": "dimension",
+    "$value": "{scale.11000}",
+    "$description": "880px"
+  },
+  "224": {
+    "$type": "dimension",
+    "$value": "{scale.11200}",
+    "$description": "896px"
+  },
+  "228": {
+    "$type": "dimension",
+    "$value": "{scale.11400}",
+    "$description": "912px"
+  },
+  "232": {
+    "$type": "dimension",
+    "$value": "{scale.11600}",
+    "$description": "928px"
+  },
+  "236": {
+    "$type": "dimension",
+    "$value": "{scale.11800}",
+    "$description": "944px"
+  },
+  "240": {
+    "$type": "dimension",
+    "$value": "{scale.12000}",
+    "$description": "960px"
+  },
+  "244": {
+    "$type": "dimension",
+    "$value": "{scale.12200}",
+    "$description": "976px"
+  },
+  "248": {
+    "$type": "dimension",
+    "$value": "{scale.12400}",
+    "$description": "992px"
+  },
+  "252": {
+    "$type": "dimension",
+    "$value": "{scale.12600}",
+    "$description": "1008px"
+  },
+  "256": {
+    "$type": "dimension",
+    "$value": "{scale.12800}",
+    "$description": "1024px"
+  },
+  "260": {
+    "$type": "dimension",
+    "$value": "{scale.13000}",
+    "$description": "1040px"
+  },
+  "264": {
+    "$type": "dimension",
+    "$value": "{scale.13200}",
+    "$description": "1056px"
+  },
+  "268": {
+    "$type": "dimension",
+    "$value": "{scale.13400}",
+    "$description": "1072px"
+  },
+  "272": {
+    "$type": "dimension",
+    "$value": "{scale.13600}",
+    "$description": "1088px"
+  },
+  "276": {
+    "$type": "dimension",
+    "$value": "{scale.13800}",
+    "$description": "1104px"
+  },
+  "280": {
+    "$type": "dimension",
+    "$value": "{scale.14000}",
+    "$description": "1120px"
+  },
+  "284": {
+    "$type": "dimension",
+    "$value": "{scale.14200}",
+    "$description": "1136px"
+  },
+  "288": {
+    "$type": "dimension",
+    "$value": "{scale.14400}",
+    "$description": "1152px"
+  },
+  "292": {
+    "$type": "dimension",
+    "$value": "{scale.14600}",
+    "$description": "1168px"
+  },
+  "296": {
+    "$type": "dimension",
+    "$value": "{scale.14800}",
+    "$description": "1184px"
+  },
+  "300": {
+    "$type": "dimension",
+    "$value": "{scale.15000}",
+    "$description": "1200px"
+  },
+  "304": {
+    "$type": "dimension",
+    "$value": "{scale.15200}",
+    "$description": "1216px"
+  },
+  "308": {
+    "$type": "dimension",
+    "$value": "{scale.15400}",
+    "$description": "1232px"
+  },
+  "312": {
+    "$type": "dimension",
+    "$value": "{scale.15600}",
+    "$description": "1248px"
+  },
+  "316": {
+    "$type": "dimension",
+    "$value": "{scale.15800}",
+    "$description": "1264px"
+  },
+  "320": {
+    "$type": "dimension",
+    "$value": "{scale.16000}",
+    "$description": "1280px"
+  },
+  "324": {
+    "$type": "dimension",
+    "$value": "{scale.16200}",
+    "$description": "1296px"
+  },
+  "328": {
+    "$type": "dimension",
+    "$value": "{scale.16400}",
+    "$description": "1312px"
+  },
+  "332": {
+    "$type": "dimension",
+    "$value": "{scale.16600}",
+    "$description": "1328px"
+  },
+  "336": {
+    "$type": "dimension",
+    "$value": "{scale.16800}",
+    "$description": "1344px"
+  },
+  "340": {
+    "$type": "dimension",
+    "$value": "{scale.17000}",
+    "$description": "1360px"
+  },
+  "344": {
+    "$type": "dimension",
+    "$value": "{scale.17200}",
+    "$description": "1376px"
+  },
+  "348": {
+    "$type": "dimension",
+    "$value": "{scale.17400}",
+    "$description": "1392px"
+  },
+  "352": {
+    "$type": "dimension",
+    "$value": "{scale.17600}",
+    "$description": "1408px"
+  },
+  "356": {
+    "$type": "dimension",
+    "$value": "{scale.17800}",
+    "$description": "1424px"
+  },
+  "360": {
+    "$type": "dimension",
+    "$value": "{scale.18000}",
+    "$description": "1440px"
   }
 }

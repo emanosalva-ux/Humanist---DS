@@ -2,7 +2,6 @@
 name: Table Criteria
 type: pattern
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=212-430
 storybook:
 last_synced: 2026-12-02
 sync: pending-docs
@@ -23,9 +22,9 @@ En código no es un componente público: `Table` lo renderiza a partir del orden
 
 En `TableToolbar`: `filterable` y `sortable` (boolean, por defecto `true`) muestran los botones de filtro y orden.
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Table` · `showCriteria` | Se muestra si la tabla es ordenable o filtrable |
 | `_Table Criteria` · `showSort` | Siempre visible (hay un orden por defecto) |
@@ -52,9 +51,9 @@ En `TableToolbar`: `filterable` y `sortable` (boolean, por defecto `true`) muest
 
 | Parte | Tokens |
 |---|---|
-| Contenedor | gap `space/level-2`; padding 16 px arriba, 4 px abajo |
-| Fila | gap `space/level-2`, `overflow-x: auto`, sin salto de línea |
-| Divisor | `color/border/base`, `border/width/sm`, 20 px de alto |
+| Contenedor | `gap-2`; padding 16 px arriba, 4 px abajo |
+| Fila | `gap-2`, `overflow-x: auto`, sin salto de línea |
+| Divisor | `border-base`, `border-sm`, 20 px de alto |
 
 ## Comportamiento técnico
 
@@ -70,5 +69,4 @@ En `TableToolbar`: `filterable` y `sortable` (boolean, por defecto `true`) muest
 
 ## Referencias
 
-- Figma: `_Table Criteria` `212:430`, `Table Toolbar` `212:405`, `Table` `669:4424`.
 - Código y Storybook: pendientes.

@@ -2,7 +2,6 @@
 name: Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=45-313
 storybook:
 last_synced: 2026-12-02
 sync: pending-code
@@ -31,9 +30,9 @@ Se exportan `Button`, `IconButton` y `SplitButton`.
 
 **SplitButton**: `label`, `onClick`, `menuLabel` (nombre accesible de la flecha), `options` (acciones del menú), `disabled`. Por ahora solo `primary` y `md`; conviene implementarlo reutilizando `Button` e `IconButton` para poder añadir tipos y tamaños después.
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Button` / `Icon Button` / `Split Button` | `Button` / `IconButton` / `SplitButton` |
 | `label` | `label` |
@@ -45,7 +44,7 @@ Se exportan `Button`, `IconButton` y `SplitButton`.
 | `showIconRight` + `↳ iconRight` | `iconRight` (presente o no) |
 | Icon Button · `icon` | `icon` |
 
-En Figma los iconos vienen visibles por defecto y `size` es `sm`; en código no hay iconos por defecto y `size` es `md`, el más usado.
+En Paper los iconos vienen visibles por defecto y `size` es `sm`; en código no hay iconos por defecto y `size` es `md`, el más usado.
 
 ## Eventos
 
@@ -64,15 +63,15 @@ En Figma los iconos vienen visibles por defecto y `size` es `sm`; en código no 
 
 | Parte | Tokens |
 |---|---|
-| Contenedor | `border/radius/sm`; padding y separación por tamaño (ver `style.md`) |
-| `primary` | `color/background/action/base-solid` · hover `base-solid-event` · contenido `color/foreground/action/on-base` |
-| `secondary` | borde `border/width/sm` + `color/border/base` · hover `color/background/action/secondary-event` · contenido `color/foreground/action/base` |
-| `tertiary` | hover `color/background/action/secondary-event` · contenido `color/foreground/action/base` |
-| `quaternary` | hover `color/background/action/secondary-event` · contenido `color/foreground/action/primary` |
-| `destructive` | `color/background/action/destructive` · hover `destructive-event` · contenido `color/foreground/action/destructive` |
-| Texto | `body/sm/semibold` |
-| Iconos | `dimension/size-7` |
-| `disabled` | `opacity/disabled` |
+| Contenedor | `rounded-sm`; padding y separación por tamaño (ver `style.md`) |
+| `primary` | `bg-action-base-solid` · hover `base-solid-event` · contenido `text-action-on-base` |
+| `secondary` | borde `border-sm` + `border-base` · hover `bg-action-secondary-event` · contenido `text-action-base` |
+| `tertiary` | hover `bg-action-secondary-event` · contenido `text-action-base` |
+| `quaternary` | hover `bg-action-secondary-event` · contenido `text-action-primary` |
+| `destructive` | `bg-action-destructive` · hover `destructive-event` · contenido `text-action-destructive` |
+| Texto | `text-body-sm-semibold` |
+| Iconos | `size-5` |
+| `disabled` | `opacity-disabled` |
 
 ## Comportamiento técnico
 
@@ -80,7 +79,7 @@ En Figma los iconos vienen visibles por defecto y `size` es `sm`; en código no 
 - `disabled` nativo; usar `aria-disabled` solo si el botón debe seguir recibiendo foco para explicar el motivo.
 - Evitar doble envío mientras la acción está en curso (deshabilitar o ignorar clics repetidos).
 - `white-space: nowrap`.
-- Sin alto fijo: el alto sale del padding y del contenido (`sm` 28 px, `md` 36 px, `lg` 44 px), igual que el hug de Figma.
+- Sin alto fijo: el alto sale del padding y del contenido (`sm` 28 px, `md` 36 px, `lg` 44 px), igual que el hug de Paper.
 
 ## Casos límite
 
@@ -89,5 +88,4 @@ En Figma los iconos vienen visibles por defecto y `size` es `sm`; en código no 
 
 ## Referencias
 
-- Figma: Button `45:313`, Icon Button `45:458`, Split Button `45:506` (página `45:20`).
 - Código y Storybook: pendientes.

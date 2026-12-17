@@ -2,7 +2,6 @@
 name: Divider
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=90-33
 storybook:
 last_synced: 2026-12-10
 sync: pending-code
@@ -21,9 +20,9 @@ Línea fina que separa contenido dentro de una misma superficie: grupos de accio
 - Cuando el espacio por sí solo no basta para que se entienda la agrupación.
 
 **No usar:**
-- Entre cada elemento de una lista: es ruido visual. Usar espacio (`space/*`).
+- Entre cada elemento de una lista: es ruido visual. Usar espacio (`p-*`, `gap-*`).
 - Para dar forma a un contenedor: para eso están el borde y el fondo del propio componente.
-- Como separador entre grupos de páginas de Figma: eso es un `Divider` de documentación (`-`), no este componente.
+- Como separador entre grupos de páginas de Paper: eso es un `Divider` de documentación (`-`), no este componente.
 
 ## Casos de uso
 
@@ -50,7 +49,3 @@ Estático: no tiene hover, foco ni estados. El grosor es fijo y el largo rellena
 ## Relación con otros elementos
 
 Lo usa el pattern [Table Criteria](../../patterns/table-criteria/usage.md) (divisor vertical entre el chip de orden y los filtros). No depende de otros componentes.
-
-## Referencias
-
-- Figma: página `🔗 Divider` (node `90:20`), component set `90:33`.

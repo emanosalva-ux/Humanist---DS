@@ -1,88 +1,121 @@
 # Tokens
 
-Valores del design system versionados en el repositorio: color, opacidad, espaciado, medidas, bordes, tipografía, elevación, motion y breakpoints.
+Valores del design system: color, opacidad, espaciado, medidas, forma, tipografía, elevación, movimiento y pantallas.
 
+- **Este repositorio es la única fuente de verdad.** Los tokens se editan aquí; Paper y el código se generan a partir de estos JSON.
 - Formato: JSON según el estándar W3C Design Tokens (DTCG).
-- Jerarquía: **primitivos** (`color.neutral.50`, `scale.400`) → **semánticos** (`color.background.page`, `space.level-7`). Los nombres son los de Figma.
-- Los modos de Figma son archivos aparte: Light/Dark en `color/semantic.*`, Desktop/Mobile en `breakpoints/*`.
-- Hoy los valores se editan en Figma y se traen aquí. La importación todavía no está automatizada.
-- Nadie usa valores literales.
+- Los nombres siguen los grupos de Tailwind 4: **el nombre de un token es el de su clase** (`bg.page` → `bg-page`).
+- La explicación de cómo y cuándo usar cada token está en `design/foundations/`.
 
-La explicación de cómo y cuándo usar cada token está en `design/foundations/`.
+## Primitivos y semánticos
+
+| Capa | Archivos | Se usa… |
+|---|---|---|
+| **Primitivo** | `color/primitives.json`, `size/scale.json`, `breakpoints/mobile.json`, `breakpoints/desktop.json`, `effects/shadow.json` | Solo como referencia de otros tokens. No tienen clase ni van a Paper. En CSS son `--hs-*`. |
+| **Semántico** | Todos los demás | En diseño (Paper) y en código (clases de Tailwind). |
 
 ## Archivos
 
-| Archivo | Figma | Contenido |
+| Archivo | Contenido | Ejemplo → clase |
 |---|---|---|
-| `color/primitives.json` | `.primitives` (`color/*`, `opacity/*`) | Paleta cruda y escala de opacidad |
-| `color/semantic.light.json` | `color`, `opacity`, `effects` (color), modo Light | Colores semánticos, `opacity/disabled` y colores de sombra |
-| `color/semantic.dark.json` | Ídem, modo Dark | Ídem |
-| `size/scale.json` | `.primitives` (`scale/*`) | Escala primitiva de medidas (`scale/0` = 1 px, `scale/full` = 9999 px) |
-| `size/spacing.json` | `spacing` | `space/level-N` |
-| `size/dimension.json` | `dimension` | `dimension/size-N`, `dimension/full` |
-| `shape/border.json` | `border` | `border/radius/*`, `border/width/*`, `border/icon/base` (trazo de iconos) |
-| `motion/motion.json` | `motion` | `motion/duration/*`, `motion/easing/*` |
-| `effects/shadow.json` | `effects` (números) | Piezas de las sombras: `blur`, `spread`, `offset` |
-| `effects/elevation.json` | Effect styles | `elevation/*` y `focus/ring` |
-| `breakpoints/desktop.json` | `breakpoints`, modo Desktop | `screen-*` y `typography/*` |
-| `breakpoints/mobile.json` | `breakpoints`, modo Mobile | Ídem |
-| `typography/styles.json` | Text styles | `heading/*` y `body/*` |
-| `build.mjs` | — | Genera el CSS con Style Dictionary |
+| `color/primitives.json` | Paleta (`color.<tono>.<paso>`) y escala de opacidad (`opacity.05…95`) | — |
+| `size/scale.json` | Escala de medidas (`scale.0` = 1 px … `scale.full` = 9999 px) | — |
+| `breakpoints/mobile.json`, `desktop.json` | Tipografía por pantalla: `typography.family`, `weight`, `size`, `line-height`, `paragraph-spacing` | — |
+| `effects/shadow.json` | Piezas de las sombras: `blur`, `spread`, `offset` | — |
+| `color/semantic.light.json`, `semantic.dark.json` | `bg`, `text`, `border`, `chart`, `shadow` (color y opacidad) y `opacity.disabled` | `bg.page` → `bg-page`, `text.default` → `text-default` |
+| `size/spacing.json` | Espacio dentro y entre elementos, de 4 a 96 px | `4` → `p-4`, `gap-4` (16 px) |
+| `size/dimension.json` | Medidas de elementos: de 1 a 96 px y, por encima, de 16 en 16 hasta 1440 px | `10` → `w-10`, `h-10` (40 px); `px` → `w-px`; `0_5` → `w-0.5` |
+| `shape/border.json` | `rounded`, `border-width`, `stroke-width` | `rounded.md` → `rounded-md` |
+| `effects/elevation.json` | `shadow.elevation-N`, `shadow.focus-ring` | `shadow-elevation-2` |
+| `motion/motion.json` | `duration`, `ease` | `duration-level-3`, `ease-enter` |
+| `typography/styles.json` | `font.sans` y estilos de texto `text.<estilo>` | `text.h1` → `text-h1`, `text.body-sm-semibold` → `text-body-sm-semibold` |
+| `breakpoints/screens.json` | Pantallas: `screen-mobile` (402), `screen-tablet` (820), `screen-small` (1280), `screen-standard` (1440, ancho de diseño base), `screen-large` (1920) | `screen-tablet` → `max-screen-tablet:`, `screen-large:` |
+| `build.mjs` | Generador (ver abajo) | — |
+| `check.mjs` | Comprobación del tema con Tailwind (ver abajo) | — |
+| `MAPEO-TAILWIND.md` | Tabla completa de equivalencias. Se genera: no editar | — |
+| `CONTRASTE.md` | Pares texto/fondo por debajo de 4.5:1 en Light y Dark. Se genera: no editar | — |
 
 Notas de formato:
 
-- Los colores con opacidad guardan en `$value` el color ya calculado (hex de 8 dígitos) y en `$extensions` → `co.humanist.figma` las referencias al color y a la opacidad. El CSS generado usa esas referencias: si cambian, hay que actualizar también `$value`.
-- Los text styles de Figma no son nombres válidos en DTCG (`heading/.XXL` lleva punto): en el JSON van en minúsculas y sin punto (`text.heading.xxl`, `text.body.md.semibold-underline`), con el nombre de Figma en `$extensions` → `co.humanist.figma` → `name`. Ahí van también el `paragraphSpacing` y el `textDecoration`, que DTCG no recoge.
-- El letter-spacing de Figma (en %) se guarda en `em`: −0,63 % → `-0.0063em`.
+- **Espaciado y medidas se nombran por su valor, como en Tailwind:** N = px ÷ 4 (`4` = 16 px). El nombre no cambia aunque se añadan pasos. Un valor fuera de la escala no tiene token: si hace falta, se añade al JSON.
+- `shadow.subtle`, `default` y `strong` son **opacidades** que se aplican a `shadow.color`. El generador calcula el color final de cada una (`--shadow-color-subtle`…) para Light y Dark.
+- Los estilos de texto llevan en `$extensions` → `co.humanist` el `paragraphSpacing` y el `textDecoration`, que DTCG no recoge. Los `*-underline` no generan nada propio: se usa el estilo base + `underline`.
+- El letter-spacing se guarda en `em`: −0,63 % → `-0.0063em`.
 
-## Generar el CSS
+## Generar y comprobar
 
 ```
-npm install
 npm run tokens
+npm run tokens:check
 ```
 
-La salida es `build/tokens/theme.css`, para Tailwind 4. No se edita a mano.
+`npm run tokens` no tiene dependencias. Se detiene si una referencia no existe (`{color.neutral.55}`), y avisa de los pares con poco contraste. Genera estos archivos, que no se editan a mano:
 
-- Variables `--hs-*`: todos los tokens. Los espacios de los nombres de Figma pasan a guion (`paragraph-spacing/size 1` → `--hs-typography-paragraph-spacing-size-1`).
-- Dark se activa con `data-theme="dark"` y Mobile con `data-viewport="mobile"`. **Ponlos en `<html>`**: las sombras y los text styles se calculan en `:root` y no cambian si el atributo está en un elemento interior.
-- Cada text style genera `--hs-text-<nombre>-font` (para la propiedad `font`), `-letter-spacing` y, si los tiene, `-paragraph-spacing` y `-text-decoration`.
-- Bloque `@theme`: expone solo los tokens del sistema y desactiva las escalas por defecto de Tailwind (colores, espaciado, radios, sombras, curvas, fuentes, tamaños de letra y breakpoints). `p-4`, `shadow-md`, `text-lg` o `md:` ya no existen.
+| Salida | Para qué |
+|---|---|
+| `build/tokens/theme.css` | Tema de Tailwind 4 |
+| `build/tokens/classes.json` | Lista de las clases que genera el tema |
+| `build/tokens/paper-tokens.json` | Tokens para importar en Paper con `/sync-paper` (nombre, tipo, valor base y el otro modo en la descripción) |
+| `tokens/MAPEO-TAILWIND.md` | Tabla de equivalencias: token → Paper → variable de Tailwind → clases |
+| `tokens/CONTRASTE.md` | Revisión de contraste |
 
-## Nombres de las clases
+`npm run tokens:check` genera y compila el tema con Tailwind (dependencia de desarrollo). Falla si falta una clase de `classes.json` o una variante, si existe una clase prohibida (`bg-red-500`, `text-page`, `top-4`…), si la fuente, la transición o las sombras por defecto no son las del sistema, o si el tema tiene una variable que se apunta a sí misma. Ejecútalo antes de subir cambios de tokens.
 
-### Color
-
-El grupo del token decide el tipo de clase y no se repite en el nombre:
-
-| Token en Figma | Clases | Ejemplo |
-|---|---|---|
-| `color/background/<nombre>` | `bg-` | `bg-page`, `bg-accent-green` |
-| `color/foreground/<nombre>` | `text-` (los iconos heredan con `fill-current` / `stroke-current`) | `text-base`, `text-heading` |
-| `color/border/<nombre>` | `border-`, `outline-`, `ring-` | `border-base`, `outline-action-primary-event` |
-| `color/chart/<nombre>` | `bg-`, `fill-`, `stroke-`, `text-` | `bg-chart-green`, `fill-chart-green` |
-
-Cada color sirve solo para su tipo de clase: `bg-heading` no existe. **`text-base` es el color `color/foreground/base`**: los tamaños de letra de Tailwind están desactivados.
-
-### Resto
-
-| Token en Figma | Clases | Ejemplo |
-|---|---|---|
-| `space/level-N` | Cualquier clase de espaciado (`p-`, `m-`, `gap-`…) | `p-level-4`, `gap-level-2` |
-| `dimension/size-N` | Cualquier clase de medida (`w-`, `h-`, `size-`, `max-w-`…) | `h-size-9`, `max-w-size-97` |
-| `border/radius/<tamaño>` | `rounded-` | `rounded-sm`, `rounded-full` |
-| `elevation/<nivel>`, `focus/ring` | `shadow-` | `shadow-elevation-2`, `shadow-focus-ring` |
-| `motion/easing/<nombre>` | `ease-` | `ease-enter` |
-| `typography/family` | `font-sans` (y fuente por defecto de la página) | `font-sans` |
-| `typography/weight/<peso>` | `font-` | `font-semibold` |
-| Text style `heading/*`, `body/*` | `text-` (tamaño, interlineado, tracking y peso) | `text-heading-h1`, `text-body-sm-bold` |
-| `screen-<nombre>` | Variante responsive | `screen-small:p-level-2` |
-
-- Tailwind usa el mismo namespace para espaciado y medidas: técnicamente existe `p-size-6`, pero `dimension` no se usa para espaciado (ver `design/foundations/spacing.md`).
-- Las variantes `Underline` de los text styles no tienen clase propia: usa el estilo base + `underline` (`text-body-sm-medium underline`).
-- Sin clase de Tailwind (solo `--hs-*`): `border/width/*` y `border/icon/base`, `motion/duration/*`, `typography/paragraph-spacing/*`, `dimension/full` (`w-full` ya significa 100 %) y los colores de sombra.
+### Cómo está hecho `theme.css`
 
 ```css
 @import "tailwindcss";
-@import "./build/tokens/theme.css";
+@import "@greenapps-group/ds-humanist/theme.css";
 ```
+
+Impórtalo sin `layer(...)`: los bloques `:root` tienen que quedar fuera de capas.
+
+Cinco bloques, cada uno con una sola responsabilidad:
+
+1. **Primitivos** (`:root`): las variables `--hs-*`, con los valores crudos.
+2. **Semánticos** (`:root`): las variables con el nombre de Paper (`--bg-page`, `--spacing-4`, `--rounded-md`…), que apuntan a primitivos. Lo que Paper exporta usa estos nombres, así que funciona tal cual.
+3. **Dark**: cambia los semánticos de color. Sigue al sistema (`prefers-color-scheme`). `data-theme="dark"` o `data-theme="light"` en `<html>` (o en una zona) fuerza un modo. La variante `dark:` sigue la misma regla, pero normalmente no hace falta: `bg-page` ya cambia sola.
+4. **Mobile** (`@media (width < 820px)`): cambia los primitivos de tipografía. La base es Desktop (desktop-first, diseño a 1440 px); Tablet aún no tiene valores propios y usa los de Desktop.
+5. **Tailwind** (`@theme inline`): empieza con `--*: initial`, que borra todo el tema por defecto de Tailwind (`bg-red-500`, `text-lg`, `shadow-md`, `animate-spin`, `font-mono`, `md:`… dejan de existir). Después define los grupos estrictos apuntando a las variables de `:root`, más tres valores por defecto:
+   - `--default-font-family`: el texto sin clase usa Manrope, con `ui-sans-serif, system-ui, sans-serif` de respaldo.
+   - `--default-transition-duration` y `--default-transition-timing-function`: `transition` sin `duration-*` dura `duration-level-3` (200 ms) con `ease-enter`.
+
+   El CSS final solo incluye las clases que la app usa.
+
+**Desktop-first:** las clases sin prefijo son de escritorio. Para pantallas menores se usan las variantes `max-`: `max-screen-standard:` (< 1440), `max-screen-small:` (< 1280, Tablet y Mobile), `max-screen-tablet:` (< 820, Mobile). Para pantallas mayores, `screen-large:` (≥ 1920). `screen-mobile` no genera variante.
+
+**Grupos estrictos:** cada token genera clases solo en las propiedades que le corresponden.
+
+| Token | Clases que existen | No existen |
+|---|---|---|
+| `bg.*` | `bg-` | `text-page`, `border-page` |
+| `text.*` (texto e iconos con `currentColor`) | `text-` | `bg-heading` |
+| `border.*` | `border-` | `bg-base` |
+| `chart.*` | `bg-`, `fill-`, `stroke-` | `text-chart-*` |
+| espaciado `N` | `p-`, `gap-`, `space-x/y-`, `m-` (y sus lados: `px-`, `mt-`, `-mt-`…) | `top-4`, `inset-4` |
+| medida `N` | `w-`, `h-`, `size-`, `min-w/h-`, `max-w/h-` | `p-` con un valor que solo es medida (`p-7`) |
+| `text.<estilo>` | `text-<estilo>` (tamaño, interlineado, tracking y peso a la vez) | `leading-…`, `font-<estilo>` sueltos |
+
+Sin equivalente en Paper (solo código): `border-width`, `stroke-width`, `shadow.elevation-*`, `shadow.focus-ring`, `duration` y `ease`. En Paper, las sombras se arman con `--shadow-color` y las opacidades `--shadow-subtle/default/strong`.
+
+**No pegues en el proyecto el bloque `@theme` que exporta Paper**: el tema sale solo de `npm run tokens`.
+
+### Lo que el tema no puede impedir
+
+Tailwind genera siempre los valores arbitrarios (`p-[13px]`, `bg-[#fff]`) y algunas utilidades fijas (`p-px`, `duration-200`). Para que la app no se salte el sistema, configura en ella un lint de clases, por ejemplo [`eslint-plugin-better-tailwindcss`](https://github.com/schoero/eslint-plugin-better-tailwindcss) con `no-unknown-classes` y una regla que prohíba los valores arbitrarios, usando `theme.css` como entrada.
+
+## Distribución
+
+El tema se publica como paquete npm `@greenapps-group/ds-humanist` en el registro de paquetes del proyecto de GitLab. Solo incluye `build/tokens/`.
+
+- **Publicar** (cuando se etiqueta una versión): sube `version` en `package.json` y ejecuta `npm publish`. `prepublishOnly` ejecuta `tokens:check` antes. Hace falta un token de GitLab con permiso `api` en `~/.npmrc`:
+  ```
+  //gitlab.com/api/v4/projects/greenapps-group%2Fds-humanist/packages/npm/:_authToken=<token>
+  ```
+- **Instalar en la app:** en su `.npmrc`, `@greenapps-group:registry=https://gitlab.com/api/v4/projects/greenapps-group%2Fds-humanist/packages/npm/` (y el mismo `_authToken` si el proyecto es privado). Después, `npm install @greenapps-group/ds-humanist` e importa `@greenapps-group/ds-humanist/theme.css`.
+
+## Paper
+
+Paper no tiene modos: guarda el valor base (Light y Desktop) y el otro modo va en la descripción del token. Por eso `CONTRASTE.md` revisa Dark por ti. Los tipos que admite son color, opacidad, spacing, radius, fuente, tamaño, interlineado, tracking, peso y breakpoint; cada estilo de texto se reparte en 4 tokens con el mismo nombre (`--text-h1`, `--leading-h1`, `--tracking-h1` y `--font-h1`).
+
+Para sincronizar Paper con el repositorio usa `/sync-paper`.

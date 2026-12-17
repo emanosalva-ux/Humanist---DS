@@ -14,26 +14,26 @@ Familia del sistema: **Manrope**. Los valores tipográficos viven en la colecci�
 | `typography/line-height/*` | Mismos nombres que `size`; usa siempre el par `size/x` + `line-height/x` |
 | `typography/paragraph-spacing/size N` | Separación entre párrafos |
 
-La tipografía usa **tallas de camisa** (`xsm…5xlg`); el resto de valores numéricos del sistema usa escala ordinal (ver [naming.md](naming.md)).
+La tipografía usa **tallas de camisa** (`xsm…5xlg`); espaciado y tamaño se nombran por valor (ver [naming.md](naming.md)).
 
 ### Text styles
 
-Formato: `categoría/tamaño/peso`.
+Formato: clase `text-<tamaño>-<peso>` (por ejemplo `text-body-sm-semibold`) o `text-h1` / `text-h2` para los títulos.
 
-- **`heading/*`**: títulos. Escala `.XXL` > `.XL` > `.LG` > `H1` > `H2`. Los que empiezan con `.` son tamaños *display* (cifras destacadas, portadas); `H1` y `H2` son títulos de pantalla y de sección.
-- **`body/<xsm|sm|md|lg>/<peso>`**: texto corrido y de interfaz.
+- **`text-h1`, `text-h2`**: títulos. `h1` es el título de pantalla y `h2` el de sección.
+- **`text-body-<xsm|sm|md|lg>-<peso>`**: texto corrido y de interfaz.
   - `md`: cuerpo por defecto.
   - `sm`: interfaz densa, tablas, labels, campos.
   - `xsm`: captions, helpers y metadatos.
   - `lg`: texto destacado.
-  - Variantes con `Underline` para links.
+  - Los links usan el estilo del peso más `underline`.
 - Aplica siempre un text style; no combines tamaño y peso sueltos.
 
 ## Tokens relacionados
 
-Variables de Figma: `breakpoints` → `typography/*`. Text styles: `heading/*`, `body/*`. Exportadas en `tokens/breakpoints/` (variables, por modo) y `tokens/typography/styles.json` (text styles; clases `text-heading-h1`, `text-body-sm-bold`…).
+Fuente: `tokens/breakpoints/` (variables, por modo) y `tokens/typography/styles.json` (text styles; clases `text-h1`, `text-body-sm-bold`…). En Paper se importan desde `build/tokens/paper-tokens.json`.
 
 ## Do / Don't
 
-- ✅ Etiqueta de un campo con `body/sm/bold`.
+- ✅ Etiqueta de un campo con `text-body-sm-bold`.
 - ❌ Texto con tamaño y peso aplicados a mano, sin text style.

@@ -2,7 +2,6 @@
 name: Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=45-313
 storybook:
 last_synced: 2026-12-02
 sync: pending-code
@@ -14,7 +13,7 @@ sync: pending-code
 
 Lanza una acción: guardar, continuar, cancelar, abrir un menú. Es el elemento interactivo básico del sistema.
 
-| Pieza | Nombre en Figma | Rol |
+| Pieza | Nombre en Paper | Rol |
 |---|---|---|
 | Botón | `Button` | Acción con texto y, opcionalmente, iconos |
 | Botón de icono | `Icon Button` | Acción solo con icono, cuando el espacio es reducido y el icono se entiende solo |
@@ -40,7 +39,7 @@ Lanza una acción: guardar, continuar, cancelar, abrir un menú. Es el elemento 
 | `primary` | La acción principal de la pantalla o del bloque. Una por zona | "Guardar", "Agendar cita" |
 | `secondary` | Acciones importantes que no son la principal | "Exportar", "Cancelar" en un formulario |
 | `tertiary` | Acciones de baja prioridad o repetidas, sin fondo | "Ver más", acciones de una fila |
-| `quaternary` | Casos específicos de la interfaz. Como `tertiary`, pero con el contenido en `color/foreground/action/primary` | Botón de expandir y colapsar el sidebar |
+| `quaternary` | Casos específicos de la interfaz. Como `tertiary`, pero con el contenido en `text-action-primary` | Botón de expandir y colapsar el sidebar |
 | `destructive` | Acciones que borran o anulan algo | "Eliminar registro" |
 
 ## Do / Don't
@@ -50,7 +49,7 @@ Lanza una acción: guardar, continuar, cancelar, abrir un menú. Es el elemento 
 | Un solo `primary` por zona o por modal | Varios `primary` compitiendo |
 | Verbo en infinitivo que diga qué pasa ("Guardar cambios") | Textos genéricos ("Aceptar", "OK") si hay uno más claro |
 | Pide confirmación antes de una acción `destructive` irreversible | Eliminar sin confirmación |
-| Muestra iconos solo si ayudan a entender la acción | Dejar los iconos de ejemplo de Figma (vienen visibles por defecto) |
+| Muestra iconos solo si ayudan a entender la acción | Dejar los iconos de ejemplo de Paper (vienen visibles por defecto) |
 | Da a cada `Icon Button` un tooltip con su nombre | `Icon Button` sin nombre visible ni tooltip |
 
 ## Contenido y microcopy
@@ -62,10 +61,10 @@ Lanza una acción: guardar, continuar, cancelar, abrir un menú. Es el elemento 
 ## Comportamiento
 
 - Al pulsarlo (click, Enter o Espacio) ejecuta la acción.
-- `hover`: cambia el fondo. `disabled`: todo el botón con `opacity/disabled` y no responde.
+- `hover`: cambia el fondo. `disabled`: todo el botón con `opacity-disabled` y no responde.
 - El foco se muestra con el componente Focus Ring (ver `accessibility.md`).
 - `Split Button`: la parte izquierda ejecuta la acción principal; la flecha de la derecha abre un menú con las acciones relacionadas. Solo se usa en `primary` y `md`.
-- Si la acción tarda, el botón no debe poder pulsarse dos veces. No existe estado de carga en Figma.
+- Si la acción tarda, el botón no debe poder pulsarse dos veces. No existe estado de carga en Paper.
 
 ## Relación con otros elementos
 
@@ -73,7 +72,3 @@ Lanza una acción: guardar, continuar, cancelar, abrir un menú. Es el elemento 
 - `Split Button` se compone de un `Button` y un `Icon Button` (`primary`, `md`).
 - `quaternary` lo usa el botón de expandir y colapsar del `Sidebar`.
 - Los iconos son de Lucide (ver `design/foundations/iconography.md`).
-
-## Referencias
-
-- Figma: página `🔗 Button` (node `45:20`); Button `45:313`, Icon Button `45:458`, Split Button `45:506`.

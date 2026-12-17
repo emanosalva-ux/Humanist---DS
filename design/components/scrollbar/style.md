@@ -2,7 +2,6 @@
 name: ScrollBar
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=152-49
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -12,13 +11,13 @@ sync: pending-code
 
 ## Anatomía
 
-Auto layout en el eje de la orientación. Grosor `dimension/size-5`, separación entre partes `space/level-1`.
+Auto layout en el eje de la orientación. Grosor `size-3`, separación entre partes `gap-1`.
 
-| Capa (Figma) | Descripción | Medida |
+| Capa (Paper) | Descripción | Medida |
 |---|---|---|
-| `arrow-start` (arriba o izquierda) / `arrow-end` (abajo o derecha) | Flecha con un `triangle` dentro | `dimension/size-5` × `dimension/size-5` |
+| `arrow-start` (arriba o izquierda) / `arrow-end` (abajo o derecha) | Flecha con un `triangle` dentro | `size-3` × `size-3` |
 | `track` | Ocupa el espacio entre las flechas. Sin relleno | Llena el largo disponible |
-| `thumb` | Indicador de posición | Grosor `dimension/size-4` · radio `border/radius/full` · largo proporcional al contenido visible, mínimo `dimension/size-8` |
+| `thumb` | Indicador de posición | Grosor `size-2` · radio `rounded-full` · largo proporcional al contenido visible, mínimo `size-6` |
 
 ## Variantes
 
@@ -31,8 +30,8 @@ Auto layout en el eje de la orientación. Grosor `dimension/size-5`, separación
 
 | Estado | `thumb` | Flechas |
 |---|---|---|
-| `default` | `color/background/action/secondary-small` | `color/background/action/secondary-small-event` |
-| `hover` (también mientras se arrastra) | `color/background/action/secondary-small-event` | Sin cambio |
+| `default` | `bg-action-secondary-small` | `bg-action-secondary-small-event` |
+| `hover` (también mientras se arrastra) | `bg-action-secondary-small-event` | Sin cambio |
 
 No hay estado `disabled`: si no hay desbordamiento, la barra no se muestra.
 
@@ -40,16 +39,16 @@ No hay estado `disabled`: si no hay desbordamiento, la barra no se muestra.
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| Contenedor | Grosor | `dimension/size-5` |
-| Contenedor | Separación | `space/level-1` |
-| `arrow-start` / `arrow-end` | Ancho y alto | `dimension/size-5` |
-| `triangle` | Relleno | `color/background/action/secondary-small-event` |
-| `thumb` | Grosor | `dimension/size-4` |
-| `thumb` | Radio | `border/radius/full` |
-| `thumb` | Largo mínimo (`minHeight` en vertical, `minWidth` en horizontal; ambos vinculados en Figma) | `dimension/size-8` |
-| `thumb` | Relleno `default` | `color/background/action/secondary-small` |
-| `thumb` | Relleno `hover` | `color/background/action/secondary-small-event` |
-| Flechas (comportamiento) | Paso de desplazamiento | `dimension/size-9` |
+| Contenedor | Grosor | `size-3` |
+| Contenedor | Separación | `gap-1` |
+| `arrow-start` / `arrow-end` | Ancho y alto | `size-3` |
+| `triangle` | Relleno | `bg-action-secondary-small-event` |
+| `thumb` | Grosor | `size-2` |
+| `thumb` | Radio | `rounded-full` |
+| `thumb` | Largo mínimo (`minHeight` en vertical, `minWidth` en horizontal; ambos vinculados en Paper) | `size-6` |
+| `thumb` | Relleno `default` | `bg-action-secondary-small` |
+| `thumb` | Relleno `hover` | `bg-action-secondary-small-event` |
+| Flechas (comportamiento) | Paso de desplazamiento | `size-8` |
 
 ## Motion y animaciones
 
@@ -59,7 +58,3 @@ Sin definir. Pendiente decidir si la aparición/desaparición de la barra y el c
 
 - Desktop: este componente.
 - Mobile: barra nativa del sistema.
-
-## Referencias
-
-- Figma: component set `152:49`.

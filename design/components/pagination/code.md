@@ -2,7 +2,6 @@
 name: Pagination
 type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=142-31
 storybook:
 last_synced: 2026-11-30
 sync: pending-code     # up-to-date | pending-docs | pending-code
@@ -33,9 +32,9 @@ Componente `PaginationItem` (se exporta para poder insertarlo en el slot `pages`
 | `selected` | boolean | `true`, `false` | `false` | Página actual. |
 | `number` | number | — | 1 | Número de página. |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | Componente `Pagination` | `<Pagination>` |
 | Componente `Pagination Item` (publicado, va en el slot `pages`) | `PaginationItem` |
@@ -64,14 +63,14 @@ Componente `PaginationItem` (se exporta para poder insertarlo en el slot `pages`
 | Parte | Tokens |
 |---|---|
 | Contenedor | `justify-content: space-between`, alineado al centro |
-| `summary` | gap `space/level-2`; texto `body/sm/regular`, `color/foreground/secondary` |
-| `navigation` | gap `space/level-2` |
-| Lista de items | gap `space/level-1` |
-| Item | tamaño `dimension/size-9`, radio `border/radius/sm`, texto `body/sm/semibold` |
-| Item default | texto `color/foreground/action/primary` |
-| Item hover | fondo `color/background/action/secondary-event`, texto `color/foreground/action/primary` |
-| Item selected | fondo `color/background/action/primary-small-event`, texto `color/foreground/action/primary-event` |
-| Ellipsis | icono `ellipsis`, alto `dimension/size-6` |
+| `summary` | `gap-2`; texto `text-body-sm-regular`, `text-secondary` |
+| `navigation` | `gap-2` |
+| Lista de items | `gap-1` |
+| Item | tamaño `size-8`, radio `rounded-sm`, texto `text-body-sm-semibold` |
+| Item default | texto `text-action-primary` |
+| Item hover | fondo `bg-action-secondary-event`, texto `text-action-primary` |
+| Item selected | fondo `bg-action-primary-small-event`, texto `text-action-primary-event` |
+| Ellipsis | icono `ellipsis`, alto `h-4` |
 | Botones | tokens de `Button` |
 
 ## Comportamiento técnico
@@ -90,10 +89,9 @@ Componente `PaginationItem` (se exporta para poder insertarlo en el slot `pages`
 - `pageCount = 1`: `previous` y `next` deshabilitados; solo el número 1.
 - `page = 1`: `previous` deshabilitado. `page = pageCount`: `next` deshabilitado.
 - `totalItems = 0`: no se muestra la paginación; la tabla o el listado muestra su estado vacío.
-- Números de varias cifras: el item mide `dimension/size-9`; comprobar que caben números de 3 cifras.
+- Números de varias cifras: el item mide `size-8`; comprobar que caben números de 3 cifras.
 
 ## Referencias
 
-- Figma: `Pagination` node `142:31`, `Pagination Item` node `142:30`, página `🔗 Pagination` node `142:20`.
 - Código y Storybook: pendientes.
-- Menú de `page-size`: componente `Dropdown Menu` (node `121:205`, página `🔗 Input Field`) con `showSearch=false` y un `Contextual Menu/Item` por opción en el slot `options`.
+- Menú de `page-size`: componente `Dropdown Menu` (de `Input Field`) con `showSearch=false` y un `Contextual Menu/Item` por opción en el slot `options`.

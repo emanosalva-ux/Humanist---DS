@@ -2,7 +2,6 @@
 name: Contextual Menu
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=112-79
 storybook:
 last_synced: 2026-12-11
 sync: pending-code
@@ -12,7 +11,7 @@ sync: pending-code
 
 ## API / props
 
-Las props de las variantes salen de Figma. Las de datos y eventos son **propuestas**, pendientes de validar con el desarrollador.
+Las props de las variantes salen de Paper. Las de datos y eventos son **propuestas**, pendientes de validar con el desarrollador.
 
 ### ContextualMenu
 
@@ -36,9 +35,9 @@ Las props de las variantes salen de Figma. Las de datos y eventos son **propuest
 | `disabled` | boolean | — | `false` | Equivale a `state=disabled` |
 | `onSelect` | `() => void` | — | — | Al elegir la opción |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Contextual Menu` · slot `options` | `items` |
 | `Contextual Menu Item` · `type` | `type` |
@@ -81,16 +80,15 @@ Ver [Estilo](style.md#tokens).
 - Labels largos: hacen salto de línea, no se truncan.
 - Menú cerca del borde de la pantalla: se reposiciona (voltea o desplaza).
 
-## Por confirmar en Figma
+## Por confirmar en Paper
 
-1. `Contextual Menu` tiene en Figma un solo componente con slot, sin variantes, y la página no tiene descripción.
+1. `Contextual Menu` tiene en Paper un solo componente con slot, sin variantes, y la página no tiene descripción.
 2. Faltan `hover` y `disabled` para `heading`, `separator` y `scroll-*`; es coherente porque no son interactivos, confirmar que es intencional.
-3. En HIS EP-02 hay otro menú de fila (`4086:3466`, "Menú contextual/Fila") con "Editar" y "Desactivar", que contradice la regla de que Editar no va en el menú. Confirmar si es una versión anterior.
-4. El hotkey se repite ("⇧⌘A" en dos acciones distintas en `4086:3466`) y hay formatos mezclados. Se recoge en [Hotkeys](../../foundations/hotkeys.md), donde quedan por decidir el formato, el alcance y si los atajos existen.
+3. En HIS EP-02 hay otro menú de fila ("Menú contextual/Fila") con "Editar" y "Desactivar", que contradice la regla de que Editar no va en el menú. Confirmar si es una versión anterior.
+4. El hotkey se repite ("⇧⌘A" en dos acciones distintas de ese menú) y hay formatos mezclados. Se recoge en [Hotkeys](../../foundations/hotkeys.md), donde quedan por decidir el formato, el alcance y si los atajos existen.
 5. El menú de HIS EP-02 usa "Activar / Desactivar" como un solo label; definir si en producto se muestra solo el verbo posible.
 6. Se verificó el contraste desde los tokens exportados; ver [Accesibilidad](accessibility.md) (el `hotkey` no llega a 4,5:1).
 
 ## Referencias
 
-- Figma: `Contextual Menu` `112:79`, `Contextual Menu Item` `112:77` (página `112:21`); ejemplo en HIS EP-02 `4099:19194`.
 - Código y Storybook: pendientes.

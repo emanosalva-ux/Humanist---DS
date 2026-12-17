@@ -2,7 +2,6 @@
 name: Avatar
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=55-30
 storybook:
 last_synced: 2026-12-01
 sync: pending-code
@@ -33,9 +32,9 @@ Solo cuando lo envuelve un elemento interactivo: foco visible con el componente 
 
 ## Contraste y tamaño
 
-- Las iniciales usan el par fondo / contenido de acento (`accent/<color>-solid` + `accent/on-<color>`). Deben cumplir 4.5:1 en todos los colores, en modo claro y oscuro (pendiente de verificar, sobre todo `yellow` y `orange`).
+- Las iniciales usan el par fondo / contenido de acento (`bg-accent-<color>-solid` + `text-accent-on-<color>`). Deben cumplir 4.5:1 en todos los colores, en modo claro y oscuro (pendiente de verificar, sobre todo `yellow` y `orange`).
 - El color no transmite información: dos personas pueden compartir color.
-- Si el avatar es interactivo, su área (`dimension/size-11`, 40 px) supera el mínimo de 24 × 24 px.
+- Si el avatar es interactivo, su área (`size-10`, 40 px) supera el mínimo de 24 × 24 px.
 
 ## Movimiento reducido
 

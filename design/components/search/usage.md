@@ -2,7 +2,6 @@
 name: Search
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=153-21
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -56,8 +55,4 @@ Campo para buscar o filtrar contenido. Mientras el usuario escribe, muestra deba
 ## Relación con otros elementos
 
 - Comparte la base visual del campo de Input Field.
-- El menú es una instancia de `UDL/Dropdown Menu` (página Input Field), con `show search` desactivado.
-
-## Referencias
-
-- Figma: página `🔗 Search`, componente `Search` (node `153:21`).
+- El menú es una instancia de `UDL/Dropdown Menu` (de `Input Field`), con `show search` desactivado.

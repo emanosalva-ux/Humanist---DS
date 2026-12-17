@@ -2,7 +2,6 @@
 name: <Nombre del elemento>
 type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
-figma:
 storybook:
 last_synced:
 sync: up-to-date       # up-to-date | pending-docs | pending-code

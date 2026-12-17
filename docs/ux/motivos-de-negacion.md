@@ -1,7 +1,7 @@
 # Motivos de negación — Especificación UX
 
 - **Historia:** HU-P-16-HIS+ "Motivos de negación" (EPICA-02-HIS+ Módulo de parametrización / Generales). Eywa, proyecto 19, página 603.
-- **Figma:** archivo `HIS - EP-02 - Parametrización` (`J6cJAm9uSRzB8sSFOYkIao`). El índice `Ajustes · Gestión de citas` está en la página `--- Gestión de Citas ---` (nodo `4024:31365`). La página `↳ Motivos de negación` (`4024:34429`) está vacía.
+- **Paper:** [proyecto Humanist](https://app.paper.design/files/01MA2AWSY6C5P7DVYDMMKQEB3V), archivo `HIS - EP-02 - Parametrización`. El índice `Ajustes · Gestión de citas` está en la página `--- Gestión de Citas ---`. La página `↳ Motivos de negación` está vacía.
 - **Estado:** propuesta pendiente de aprobación. El copy definitivo lo redacta `ux-writer`.
 - **Fecha:** 2026-12-10 (actualizada con la HU-P-16).
 
@@ -13,7 +13,7 @@
 
 **Consumidores del catálogo:** los selectores de admisiones. Un motivo desactivado no aparece en ellos (RN-P-04). Según los criterios de Desactivación, tampoco aparece en los selectores de otros módulos.
 
-**Lo que ya existe en Figma:** el índice `Ajustes > Gestión de citas` (`UI Shell/Settings` + `Content/Settings`) con cuatro `Card/Link`: Consultorios, Días festivos, Causas de cancelación y **Motivos de negación** ("Gestiona los motivos para negar citas."). El template ya trae ocultos un `drawer` (con su overlay) y un `toast`. Esta especificación los usa para crear y editar. Todavía no hay ninguna pantalla interna de catálogo diseñada. Esta será la **primera pantalla de catálogo de Ajustes** y servirá de referencia para el resto de HU-P (misma estructura de modelo, permisos y RN-P-01 a RN-P-05).
+**Lo que ya existe en Paper:** el índice `Ajustes > Gestión de citas` (`UI Shell/Settings` + `Content/Settings`) con cuatro `Card/Link`: Consultorios, Días festivos, Causas de cancelación y **Motivos de negación** ("Gestiona los motivos para negar citas."). El template ya trae ocultos un `drawer` (con su overlay) y un `toast`. Esta especificación los usa para crear y editar. Todavía no hay ninguna pantalla interna de catálogo diseñada. Esta será la **primera pantalla de catálogo de Ajustes** y servirá de referencia para el resto de HU-P (misma estructura de modelo, permisos y RN-P-01 a RN-P-05).
 
 ## Historias de usuario consideradas
 
@@ -67,7 +67,7 @@
 | P-E | ¿Hay motivos precargados por norma que no se pueden editar ni desactivar? | No hay. Si los hay, se marcan y se quitan del menú |
 | P-F | ¿Se puede desactivar el último motivo activo? Si se desactiva, admisiones se queda sin opciones para un campo obligatorio | Se permite, con un aviso en la confirmación |
 | P-G | ¿Cómo ven los registros de admisión ya guardados un motivo que luego se desactivó? | Lo siguen mostrando en lectura, como en HU-HC-PARAM-01 |
-| P-H | **Contradicción de alcance:** la historia habla de "motivos de negación de **servicios**" en admisiones, y la `Card/Link` de Figma dice "Gestiona los motivos para negar **citas**" y está en "Gestión de citas". ¿Es un catálogo de citas, de servicios o de ambos? | Mantener la ubicación de Figma y revisar la descripción de la card con `ux-writer` cuando se resuelva |
+| P-H | **Contradicción de alcance:** la historia habla de "motivos de negación de **servicios**" en admisiones, y la `Card/Link` de Paper dice "Gestiona los motivos para negar **citas**" y está en "Gestión de citas". ¿Es un catálogo de citas, de servicios o de ambos? | Mantener la ubicación de Paper y revisar la descripción de la card con `ux-writer` cuando se resuelva |
 | P-I | Exportación: ¿exporta todo el catálogo o lo que se ve con la búsqueda y los filtros aplicados? ¿Qué columnas lleva (incluye auditoría: creado por y fechas)? | Exportar lo que se ve con los criterios aplicados, con Código, Nombre y Estado |
 | P-J | ¿Qué ve quien no tiene LST: la `Card/Link` se oculta en el índice o se muestra y la página dice "Sin permiso"? | Ocultar la card. Si entra por URL, estado "Sin permiso" |
 | P-K | ¿El listado muestra columnas de auditoría ("campos principales")? | Solo Código, Nombre y Estado. La auditoría se ve en el drawer de edición |
@@ -265,7 +265,7 @@ Las condiciones usan los nombres del glosario (`content.md` §10).
 
 | Pantalla | Elemento | Condición | Qué cambia | Fuente |
 |---|---|---|---|---|
-| Listado | Página | Siempre | Título, descripción, columnas, placeholder de la búsqueda, Nuevo, Exportar | HU-P-16; Figma |
+| Listado | Página | Siempre | Título, descripción, columnas, placeholder de la búsqueda, Nuevo, Exportar | HU-P-16; Paper |
 | Listado | Empty State | Lista vacía | "Sin registros" con el objeto "motivos de negación" | `content.md` §11 |
 | Listado | Tabla | Búsqueda sin resultados | Copy recurrente | `content.md` §11 |
 | Listado | Mensaje | Error de carga | Copy recurrente de fallo al cargar | `content.md` §11 |
@@ -306,7 +306,7 @@ Las condiciones usan los nombres del glosario (`content.md` §10).
 | `Table Criteria` (pattern, en borrador) | Orden y filtro por estado |
 | `ScrollBar` | Desplazamiento de la tabla o del drawer |
 
-### Existen en la librería de Figma pero sin documentar (`PENDIENTES.md`)
+### Existen en la librería de Paper pero sin documentar (`PENDIENTES.md`)
 
 | Elemento | Uso aquí |
 |---|---|
@@ -365,7 +365,7 @@ Norma: **WCAG 2.2 AA** (`design/foundations/accessibility.md`).
 
 ## Criterios de aceptación
 
-Cada criterio cita la parte de HU-P-16 de la que sale; [P-x] indica que depende de una pregunta abierta. Se verifican en Figma (`figma-designer`) y en Storybook o código (`storybook-dev`).
+Cada criterio cita la parte de HU-P-16 de la que sale; [P-x] indica que depende de una pregunta abierta. Se verifican en Paper (`paper-designer`) y en Storybook o código (`storybook-dev`).
 
 ### Navegación y listado (Consulta y listado)
 
@@ -380,7 +380,7 @@ Cada criterio cita la parte de HU-P-16 de la que sale; [P-x] indica que depende 
 
 ### Estados de la pantalla
 
-9. Existen en Figma estos estados: carga, vacío, sin resultados, error de carga, con datos (con inactivos), exportando y sin permiso.
+9. Existen en Paper estos estados: carga, vacío, sin resultados, error de carga, con datos (con inactivos), exportando y sin permiso.
 10. El estado vacío lleva título, descripción y **Nuevo** (si hay permiso), con el copy "Sin registros".
 11. En sin resultados se conservan la búsqueda y los chips, y "Limpiar todo" devuelve la tabla completa.
 12. El error de carga ofrece reintentar y no muestra códigos técnicos.

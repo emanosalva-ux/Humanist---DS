@@ -2,7 +2,6 @@
 name: Search
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=153-21
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -22,9 +21,9 @@ sync: pending-code
 | `results` | array | lista de resultados | `[]` | Se pinta en el slot `options` del menú. **Propuesta, pendiente de validar** |
 | `ariaLabel` | string | texto | — | Nombre accesible si no hay label visible. **Propuesta, pendiente de validar** |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Search` | `<Search>` |
 | `value` (texto) | `value` / `placeholder` |
@@ -51,7 +50,7 @@ sync: pending-code
 
 ## Tokens por parte
 
-Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `space/level-3` / `space/level-2`, gap `space/level-2`, `border/radius/sm`, `border/width/sm`; texto `body/sm/regular`; iconos `dimension/size-6`; separación campo–menú `space/level-1`; foco con effect style `focus/ring`.
+Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `px-3` / `py-2`, `gap-2`, `rounded-sm`, `border-sm`; texto `text-body-sm-regular`; iconos `size-4`; separación campo–menú `gap-1`; foco con effect style `shadow-focus-ring`.
 
 ## Comportamiento técnico
 
@@ -65,8 +64,9 @@ Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `space/
 
 - Sin resultados: no se abre el menú.
 - Pegado de texto: mismo comportamiento que escribir.
-- `disabled` con `value`: Figma no tiene esa combinación; se muestra el texto con `color/foreground/action/on-disabled` y sin botón de borrar.
+- `disabled` con `value`: Paper no tiene esa combinación; se muestra el texto con `text-action-on-disabled` y sin botón de borrar.
 
 ## Referencias
 
-- Figma: `Search` node `153:21`. Código y story: pendientes.
+- Código y story: pendientes.
+

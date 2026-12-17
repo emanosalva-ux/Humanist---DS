@@ -3,7 +3,7 @@
 Copy por pantalla del módulo. Reglas de escritura: [content.md](../foundations/content.md). Cómo se lee este archivo: [README](README.md).
 
 Historias de usuario: HU-P-16-HIS+ "Motivos de negación" (Eywa, proyecto 19, página 603)
-Figma: [HIS - EP-02 - Parametrización](https://www.figma.com/design/J6cJAm9uSRzB8sSFOYkIao), página `↳ Motivos de negación` (`4024:34429`). Solo se dibujan el camino feliz y los toasts de éxito; el resto de estados se documenta aquí.
+Paper: [HIS - EP-02 - Parametrización](https://app.paper.design/files/01MA2AWSY6C5P7DVYDMMKQEB3V), página `↳ Motivos de negación`. Solo se dibujan el camino feliz y los toasts de éxito; el resto de estados se documenta aquí.
 Especificación UX: [motivos-de-negacion.md](../../docs/ux/motivos-de-negacion.md) (preguntas abiertas P-A a P-K)
 
 Marcas de dependencia: `P-x` en la columna Regla indica que el texto depende de esa pregunta abierta de la especificación. Mientras no se resuelva, el texto sigue en `Propuesto`.

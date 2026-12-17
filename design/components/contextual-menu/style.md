@@ -2,7 +2,6 @@
 name: Contextual Menu
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=112-79
 storybook:
 last_synced: 2026-12-11
 sync: pending-code
@@ -12,24 +11,24 @@ sync: pending-code
 
 ## Anatomía
 
-### Contextual Menu (`112:79`)
+### Contextual Menu
 
-Contenedor vertical de ancho fijo `dimension/size-37` (240 px) y alto ajustado al contenido.
+Contenedor vertical de ancho fijo `w-60` (240 px) y alto ajustado al contenido.
 
 | Capa | Descripción | Tokens |
 |---|---|---|
-| Raíz | Contenedor del menú | Padding `space/level-2` · radio `border/radius/md` · relleno `color/background/raised` · borde `color/border/caption` de `border/width/sm` |
-| Raíz | Sombra | Dos sombras: `color/subtle` (blur `blur/2`, offset `offset/2`) y `color/default` (blur `blur/16`, spread `spread/-4`, offset `offset/8`) |
-| `options` (slot) | Lista de `Contextual Menu Item`. Gap `space/level-1` | — |
+| Raíz | Contenedor del menú | Padding `p-2` · radio `rounded-md` · relleno `bg-raised` · borde `border-caption` de `border-sm` |
+| Raíz | Sombra | `shadow-elevation-2`: dos sombras, `--shadow-subtle` (blur 2, offset 2) y `--shadow-default` (blur 16, spread -4, offset 8) |
+| `options` (slot) | Lista de `Contextual Menu Item`. Gap `gap-1` | — |
 
-### Contextual Menu Item (`112:77`)
+### Contextual Menu Item
 
 Fila horizontal, 240 px de ancho en la variante, alto ajustado. Hijos: `icon left`, `label`, `hotkey`, `icon right`.
 
 | Capa | Descripción | Tokens |
 |---|---|---|
-| Contenedor | Padding y gap `space/level-2` · radio `border/radius/sm` | — |
-| `icon left` / `icon right` | Iconos de 20 px | `dimension/size-7` |
+| Contenedor | Padding y `gap-2` · radio `rounded-sm` | — |
+| `icon left` / `icon right` | Iconos de 20 px | `size-5` |
 | `label` | Ocupa el espacio disponible | Tipografía `typography/size/sm`, `line-height/sm`, `weight/regular` |
 | `hotkey` | Atajo, alineado a la derecha | `typography/weight/medium` |
 
@@ -57,9 +56,9 @@ Una sola propiedad: el slot `options`.
 
 | `type` | `default` | `hover` | `disabled` |
 |---|---|---|---|
-| `option` | Sin relleno · texto `color/foreground/base` | Relleno `color/background/action/secondary-event` | Contenedor con `opacity/disabled` |
-| `destructive` | Texto `color/foreground/action/destructive` | Relleno `color/background/action/secondary-event` | Contenedor con `opacity/disabled` |
-| `heading` | Texto `color/foreground/heading`, `typography/weight/bold` | — | — |
+| `option` | Sin relleno · texto `text-default` | Relleno `bg-action-secondary-event` | Contenedor con `opacity-disabled` |
+| `destructive` | Texto `text-action-destructive` | Relleno `bg-action-secondary-event` | Contenedor con `opacity-disabled` |
+| `heading` | Texto `text-heading`, `typography/weight/bold` | — | — |
 | `separator` | `Divider` horizontal `sm` | — | — |
 | `scroll-up` / `scroll-down` | Icono | — | — |
 
@@ -67,25 +66,25 @@ Una sola propiedad: el slot `options`.
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| Menú | Relleno | `color/background/raised` |
-| Menú | Borde | `color/border/caption` · `border/width/sm` |
-| Menú | Radio / padding | `border/radius/md` · `space/level-2` |
-| Menú | Ancho | `dimension/size-37` |
-| Menú | Sombras | `color/subtle` + `blur/2` + `offset/2`; `color/default` + `blur/16` + `spread/-4` + `offset/8` |
-| Slot `options` | Gap | `space/level-1` |
-| Item | Padding / gap | `space/level-2` |
-| Item | Radio | `border/radius/sm` |
-| Item hover | Relleno | `color/background/action/secondary-event` |
-| Item disabled | Opacidad | `opacity/disabled` |
-| `label` `option` | Color | `color/foreground/base` |
-| `label` `destructive` | Color | `color/foreground/action/destructive` |
-| `label` `heading` | Color | `color/foreground/heading` |
-| `hotkey` | Color (`default` y `hover`) | `color/foreground/caption-2` |
-| `hotkey` | Color (`disabled`) | `color/foreground/secondary` |
-| `hotkey` `destructive` | Color | `color/foreground/action/destructive` |
-| Iconos | Tamaño | `dimension/size-7` |
-| `separator` | Padding vertical | `space/level-1` |
-| `scroll-*` | Padding | `space/level-1` vertical · `space/level-2` horizontal |
+| Menú | Relleno | `bg-raised` |
+| Menú | Borde | `border-caption` · `border-sm` |
+| Menú | Radio / padding | `rounded-md` · `p-2` |
+| Menú | Ancho | `w-60` |
+| Menú | Sombras | `shadow-elevation-2` (`--shadow-subtle` + blur 2 + offset 2; `--shadow-default` + blur 16 + spread -4 + offset 8) |
+| Slot `options` | Gap | `gap-1` |
+| Item | Padding / gap | `p-2` / `gap-2` |
+| Item | Radio | `rounded-sm` |
+| Item hover | Relleno | `bg-action-secondary-event` |
+| Item disabled | Opacidad | `opacity-disabled` |
+| `label` `option` | Color | `text-default` |
+| `label` `destructive` | Color | `text-action-destructive` |
+| `label` `heading` | Color | `text-heading` |
+| `hotkey` | Color (`default` y `hover`) | `text-caption-2` |
+| `hotkey` | Color (`disabled`) | `text-secondary` |
+| `hotkey` `destructive` | Color | `text-action-destructive` |
+| Iconos | Tamaño | `size-5` |
+| `separator` | Padding vertical | `py-1` |
+| `scroll-*` | Padding | `py-1` vertical · `px-2` horizontal |
 
 ## Motion y animaciones
 
@@ -94,7 +93,3 @@ Sin definir. Pendiente decidir si la apertura y el cierre del menú llevan trans
 ## Responsive
 
 Ancho fijo de 240 px. El comportamiento en móvil (por ejemplo, como hoja inferior) está pendiente.
-
-## Referencias
-
-- Figma: `Contextual Menu` `112:79`, `Contextual Menu Item` `112:77` (página `112:21`).
