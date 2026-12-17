@@ -83,12 +83,13 @@ Nombres que describen la pieza, en minúscula con guiones: `container`, `label`,
 
 ## 5. Variables (tokens)
 
-Formato general: `categoría/propiedad/rol/variante`.
+Formato general: la clase de Tailwind de la propiedad, más el rol y la variante (`bg-action-base-solid`, `text-feedback-error`, `border-accent-primary`).
 
-- **Sufijo `-event`** en variables semánticas: se refiere a cualquier evento de interacción (hover, focus, mouse enter, pressed…), hasta que se defina otra cosa. Ejemplo: `color/background/action/base-solid-event`.
-- **Espaciado:** `space/level-N`, donde `N` es el nivel ordinal de la escala (no el valor en px). Ejemplos: `space/level-1` = 4 px, `space/level-2` = 8 px, `space/level-7` = 32 px. Antes se llamaron `gap/size N`, `space/<paso>` y `space/size-N`.
+- **Sufijo `-event`** en variables semánticas: se refiere a cualquier evento de interacción (hover, focus, mouse enter, pressed…), hasta que se defina otra cosa. Ejemplo: `bg-action-base-solid-event`.
+- **Nombre de Paper = clase de Tailwind.** El token se nombra con la clase que se usa en código, según la propiedad: fondo `bg-page`, texto o icono `text-heading`, borde `border-base`, radio `rounded-md`, grosor de borde `border-sm`, trazo de icono `stroke-icon`, sombra `shadow-elevation-2`, anillo de foco `shadow-focus-ring`, opacidad `opacity-disabled`, duración `duration-level-3`, curva `ease-enter`, estilo de texto `text-body-sm-semibold` o `text-h1`. El color de texto por defecto es `text-default`.
+- **Espaciado y tamaño:** se nombran por valor, como Tailwind: `N` = px ÷ 4. Espaciado: `p-4` (padding de 16 px), `px-2`, `gap-2` (8 px), `space-y-1`, `m-4`. Tamaño: `w-10` / `h-10` / `size-6` (24 px), `w-px` (1 px), `w-0.5` (2 px). Antes usaban una escala ordinal (`space/level-N`, `dimension/size-N`). Ver [spacing.md](spacing.md).
 
-- **Escalas:** la tipografía usa tallas de camisa (`xsm · sm · md · lg · xlg · 2xlg…`). El resto de valores numéricos usa escala ordinal (`space/level-N`, `dimension/size-N`). Excepciones: `border/radius` y `border/width` usan tallas de camisa porque tienen pocas variantes, y los efectos usan el valor en px dentro de cada propiedad (`effects/shadow/blur/16`, `effects/shadow/offset/-4`; ver [elevation.md](elevation.md)).
+- **Escalas:** la tipografía usa tallas de camisa en sus estilos (`xsm · sm · md · lg · xlg · 2xlg…`). Espaciado y tamaño se nombran por valor (`N` = px ÷ 4). Los radios y los grosores de borde usan tallas de camisa (`rounded-sm`, `border-sm`) porque tienen pocas variantes. Las piezas de las sombras (blur, spread, offset) llevan el valor en px en el nombre (`--hs-shadow-blur-16`); son primitivos de código, no tokens de uso (ver [elevation.md](elevation.md)).
 - El resto de variables conserva sus nombres actuales por ahora.
 - Las variables solo se renombran. No se eliminan, y crear una nueva requiere aprobación.
 

@@ -67,12 +67,12 @@ En Paper los iconos vienen visibles por defecto; en código, por defecto no hay 
 
 | Parte | Tokens |
 |---|---|
-| Contenedor | gap `space/level-1`; padding `space/level-1` / `space/level-2` |
-| `filled` | fondo `color/background/accent/<color>`, texto `color/foreground/accent/<color>`, radio `border/radius/full` |
-| `outline` | borde `border/width/sm` + `color/border/secondary`, texto `color/foreground/caption-1`, radio `border/radius/sm` |
-| `BadgeFilter` | fondo `color/background/accent/gray`, borde `border/width/sm` + `color/border/base`, texto `body/sm/semibold` + `color/foreground/accent/gray`, radio `border/radius/full` |
-| Texto | `sm`: `body/xsm/semibold` · `md`: `body/sm/semibold` |
-| Iconos | `dimension/size-6` |
+| Contenedor | `gap-1`; padding `py-1` / `px-2` |
+| `filled` | fondo `bg-accent-<color>`, texto `text-accent-<color>`, radio `rounded-full` |
+| `outline` | borde `border-sm` + `border-secondary`, texto `text-caption-1`, radio `rounded-sm` |
+| `BadgeFilter` | fondo `bg-accent-gray`, borde `border-sm` + `border-base`, texto `text-body-sm-semibold` + `text-accent-gray`, radio `rounded-full` |
+| Texto | `sm`: `text-body-xsm-semibold` · `md`: `text-body-sm-semibold` |
+| Iconos | `size-4` |
 
 ## Comportamiento técnico
 

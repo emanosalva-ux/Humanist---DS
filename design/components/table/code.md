@@ -152,7 +152,7 @@ Ver [Estilo](style.md#tokens).
 ## Casos límite
 
 - Solo una `Table` por pantalla; dos o más en la misma vista no es un uso válido.
-- `columns.length` entre 3 y 12, contando todas las columnas (`select` y `actions` incluidas); fuera de ese rango es un error de configuración. Con 3 columnas el contenido usa 832 (`dimension/size-111`); con 4 o más, `fluid` (ver [Uso](usage.md#columnas-ancho-y-pantalla-de-detalle)).
+- `columns.length` entre 3 y 12, contando todas las columnas (`select` y `actions` incluidas); fuera de ese rango es un error de configuración. Con 3 columnas el contenido usa 832 (`w-208`); con 4 o más, `fluid` (ver [Uso](usage.md#columnas-ancho-y-pantalla-de-detalle)).
 - Si las columnas no caben, la tabla se desplaza en horizontal con `ScrollBar`; no se reducen ni se ocultan columnas para evitarlo.
 - Sin registros y con búsqueda activa: `no-results`, no `empty`.
 - `skeletonLoading=true` tiene prioridad sobre `state`: mientras carga se muestra el esqueleto y `state` (`empty`, `no-results`) se resuelve cuando llega la respuesta. Por eso Paper solo tiene el esqueleto de `default`.

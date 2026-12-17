@@ -41,8 +41,8 @@ Las opciones deshabilitadas se saltan.
 
 - El error no depende solo del color: se comunica con el texto de ayuda.
 - El área táctil incluye el texto de la opción, no solo el círculo.
-- El control mide `dimension/size-6`; con el texto el área de pulsación debe alcanzar el mínimo de `design/foundations/accessibility.md`.
-- Contraste de `color/border/accent/primary` sobre `color/background/page`: 8,23:1 en Light y 3,19:1 en Dark (mínimo 3:1 para elementos de interfaz), calculado desde los tokens exportados. El estado disabled con `opacity/disabled` está exento.
+- El control mide `size-4`; con el texto el área de pulsación debe alcanzar el mínimo de `design/foundations/accessibility.md`.
+- Contraste de `border-accent-primary` sobre `bg-page`: 8,23:1 en Light y 3,19:1 en Dark (mínimo 3:1 para elementos de interfaz), calculado desde los tokens exportados. El estado disabled con `opacity-disabled` está exento.
 
 ## Movimiento reducido
 

@@ -29,7 +29,7 @@ sync: pending-code
 
 - El foco real se queda en el campo; el resultado activo se indica con `aria-activedescendant`.
 - Tras borrar con el botón, el foco vuelve al campo.
-- Indicador de foco: effect style `focus/ring` y borde `color/border/action/primary-event`.
+- Indicador de foco: effect style `shadow-focus-ring` y borde `border-action-primary-event`.
 
 ## Lectores de pantalla (ARIA)
 
@@ -40,8 +40,8 @@ sync: pending-code
 
 ## Contraste y tamaño
 
-- Texto e iconos usan tokens `color/foreground/*` sobre `color/background/surface-1`; pendiente verificar 4.5:1 para `placeholder` y 3:1 para el borde `color/border/caption`.
-- El botón de borrar mide `dimension/size-6`; su área táctil debe ampliarse en código hasta el mínimo de la foundation de accesibilidad.
+- Texto e iconos usan tokens `text-*` sobre `bg-surface-1`; pendiente verificar 4.5:1 para `placeholder` y 3:1 para el borde `border-caption`.
+- El botón de borrar mide `size-4`; su área táctil debe ampliarse en código hasta el mínimo de la foundation de accesibilidad.
 
 ## Movimiento reducido
 

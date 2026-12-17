@@ -36,10 +36,10 @@ Calculado con los tokens exportados:
 
 | Texto | Fondo | Light | Dark |
 |---|---|---|---|
-| `title` (`color/foreground/heading`) | `color/background/surface-2` | 15,56:1 | 11,75:1 |
-| `title` | `color/background/page` | 16,87:1 | 15,55:1 |
-| `description` (`color/foreground/caption-1`) | `color/background/surface-2` | 6,63:1 | 4,75:1 |
-| `description` | `color/background/page` | 7,18:1 | 6,29:1 |
+| `title` (`text-heading`) | `bg-surface-2` | 15,56:1 | 11,75:1 |
+| `title` | `bg-page` | 16,87:1 | 15,55:1 |
+| `description` (`text-caption-1`) | `bg-surface-2` | 6,63:1 | 4,75:1 |
+| `description` | `bg-page` | 7,18:1 | 6,29:1 |
 
 Todos superan 4,5:1. El botón `lg` supera el mínimo de 24 × 24 px.
 

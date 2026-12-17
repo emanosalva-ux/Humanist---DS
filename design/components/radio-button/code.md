@@ -74,14 +74,14 @@ Se exporta `RadioButtonGroup` (público) y `RadioButtonItem` (hijo del slot). El
 
 | Parte | Tokens |
 |---|---|
-| Grupo | gap `space/level-2` |
-| Fila de etiqueta | gap `space/level-1`; texto `body/sm/bold` + `color/foreground/base`; "*" `body/sm/bold` + `color/foreground/accent/red`; `info` alto `dimension/size-6` |
-| Lista de opciones | gap `space/level-2` |
-| Helper | `body/xsm/medium` + `color/foreground/feedback/error` |
-| Opción | gap `space/level-2`; texto `body/sm/regular` + `color/foreground/base` (disabled: `color/foreground/action/disabled`) |
-| Control | `dimension/size-6`, `border/radius/full`, `border/width/sm`, fondo `color/background/page`, borde `color/border/accent/primary` |
-| Punto | `dimension/size-4`, `color/background/action/base-solid` |
-| Control disabled | `opacity/disabled` |
+| Grupo | `gap-2` |
+| Fila de etiqueta | `gap-1`; texto `text-body-sm-bold` + `text-default`; "*" `text-body-sm-bold` + `text-accent-red`; `info` alto `h-4` |
+| Lista de opciones | `gap-2` |
+| Helper | `text-body-xsm-medium` + `text-feedback-error` |
+| Opción | `gap-2`; texto `text-body-sm-regular` + `text-default` (disabled: `text-action-disabled`) |
+| Control | `size-4`, `rounded-full`, `border-sm`, fondo `bg-page`, borde `border-accent-primary` |
+| Punto | `size-2`, `bg-action-base-solid` |
+| Control disabled | `opacity-disabled` |
 
 ## Comportamiento técnico
 

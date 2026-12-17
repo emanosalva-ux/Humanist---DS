@@ -78,13 +78,13 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 
 | Parte | Tokens |
 |---|---|
-| Casilla | `dimension/size-6`, `border/radius/xsm` |
-| Casilla `false` | fondo `color/background/page`, borde `color/border/accent/primary` + `border/width/sm` |
-| Casilla `true` / `indeterminate` | fondo `color/background/action/base-solid`, sin borde |
-| Icono | `check` / `minus`, `dimension/size-5`, trazo `icon/base`, `color/foreground/action/on-base` |
-| Casilla disabled | `opacity/disabled` |
-| Opción | gap `space/level-2`; texto `body/sm/regular` + `color/foreground/base` (disabled: `color/foreground/action/disabled`) |
-| Grupo | gap `space/level-2`; fila de etiqueta gap `space/level-1`; `label` `body/sm/bold` + `color/foreground/base`; "*" `body/sm/bold` + `color/foreground/accent/red`; `info` `dimension/size-6`; `items` gap `space/level-2` |
+| Casilla | `size-4`, `rounded-xsm` |
+| Casilla `false` | fondo `bg-page`, borde `border-accent-primary` + `border-sm` |
+| Casilla `true` / `indeterminate` | fondo `bg-action-base-solid`, sin borde |
+| Icono | `check` / `minus`, `size-3`, trazo `stroke-icon`, `text-action-on-base` |
+| Casilla disabled | `opacity-disabled` |
+| Opción | `gap-2`; texto `text-body-sm-regular` + `text-default` (disabled: `text-action-disabled`) |
+| Grupo | `gap-2`; fila de etiqueta `gap-1`; `label` `text-body-sm-bold` + `text-default`; "*" `text-body-sm-bold` + `text-accent-red`; `info` `size-4`; `items` `gap-2` |
 
 ## Comportamiento técnico
 

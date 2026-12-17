@@ -29,7 +29,7 @@ Solo si es componente propio: `aria-controls` (id del contenedor), `aria-valueno
 
 ## Contraste y tamaño
 
-- El `thumb` es un indicador visual no textual: debe alcanzar 3:1 frente al fondo sobre el que se muestra (WCAG 1.4.11). Pendiente verificar con los valores de `color/background/action/secondary-small`.
+- El `thumb` es un indicador visual no textual: debe alcanzar 3:1 frente al fondo sobre el que se muestra (WCAG 1.4.11). Pendiente verificar con los valores de `bg-action-secondary-small`.
 - Como la barra solo aparece con el cursor encima, el contenido no debe depender de ella: el desplazamiento con rueda, teclado y táctil sigue disponible.
 
 ## Movimiento reducido

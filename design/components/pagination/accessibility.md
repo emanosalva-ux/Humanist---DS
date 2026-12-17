@@ -42,9 +42,9 @@ Los botones deshabilitados no reciben foco.
 
 ## Contraste y tamaño
 
-- Texto del item: `color/foreground/action/primary` sobre fondo de página, y `color/foreground/action/primary-event` sobre `color/background/action/primary-small-event`. Debe cumplir 4.5:1 (pendiente de verificar).
-- Summary: `color/foreground/secondary`, mínimo 4.5:1.
-- El área táctil del item (`dimension/size-9`) es menor que 44 px; revisar en móvil cuando se defina el responsive.
+- Texto del item: `text-action-primary` sobre fondo de página, y `text-action-primary-event` sobre `bg-action-primary-small-event`. Debe cumplir 4.5:1 (pendiente de verificar).
+- Summary: `text-secondary`, mínimo 4.5:1.
+- El área táctil del item (`size-8`) es menor que 44 px; revisar en móvil cuando se defina el responsive.
 
 ## Movimiento reducido
 

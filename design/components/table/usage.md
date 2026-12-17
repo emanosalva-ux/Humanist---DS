@@ -125,7 +125,7 @@ No van en la tabla, sino en el detalle: textos largos (observaciones, descripcio
 
 | Columnas visibles | Ancho de contenido |
 |---|---|
-| 3 | 832 (`dimension/size-111`). Pantallas tipo menú con listados que pueden seguir creciendo |
+| 3 | 832 (`w-208`). Pantallas tipo menú con listados que pueden seguir creciendo |
 | 4 o más | `fluid`, sin ancho máximo |
 
 Estos anchos los aplica la plantilla UI Shell; su documentación (`design/templates/ui-shell/`) está pendiente. Mientras tanto, la fuente es `design/foundations/spacing.md`.

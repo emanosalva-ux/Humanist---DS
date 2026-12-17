@@ -10,8 +10,8 @@ Los colores se organizan en dos niveles: **primitivos** (paleta cruda) y **semá
 ## Reglas de uso
 
 1. **Nunca uses primitivos directamente.** Usa siempre un token de `color`.
-2. **Elige el token por su función, no por su color.** Un texto de error usa `color/foreground/feedback/error`, no "rojo 700".
-3. **Respeta el par fondo/contenido.** Sobre un fondo `accent/<x>` o `*-solid`, el texto o icono es el `on-<x>` correspondiente.
+2. **Elige el token por su función, no por su color.** Un texto de error usa `text-feedback-error`, no "rojo 700".
+3. **Respeta el par fondo/contenido.** Sobre un fondo `bg-accent-<x>` o `*-solid`, el texto o icono es el `on-<x>` correspondiente.
 4. **Valida en Light y Dark.** Todo token semántico debe funcionar en los dos modos.
 5. Si un token no existe para tu caso, no lo inventes: propónlo para la librería (ver [naming.md](naming.md)).
 
@@ -21,11 +21,11 @@ Paleta: `primary` (marca), `neutral` (grises de la UI; además de la escala est�
 
 ### Vocabulario de grupos semánticos
 
-Se repite en `background`, `foreground` y `border`:
+Se repite en los fondos (`bg-`), los textos (`text-`) y los bordes (`border-`):
 
 | Grupo | Para qué sirve |
 |---|---|
-| *(raíz)* | Estructura neutra de la interfaz (page, surface, base, heading…) |
+| *(raíz)* | Estructura neutra de la interfaz (page, surface, default, heading…) |
 | `accent` | Color de categoría o etiquetado, sin significado de estado (badges, tags, avatares) |
 | `feedback` | Estados del sistema: `success`, `warning`, `error`, `info` |
 | `action` | Elementos interactivos: botones, links, controles |
@@ -37,47 +37,47 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 
 | Sufijo / prefijo | Significado | Ejemplo |
 |---|---|---|
-| `-solid` | Versión fuerte del fondo de acento | `background/accent/green-solid` |
-| `-alpha` | Versión con transparencia | `background/accent/gray-alpha` |
-| `-event` | Cualquier evento de interacción (hover, focus, pressed…) | `background/action/base-solid-event` |
-| `-active` | Serie seleccionada o destacada en gráficos | `chart/green-active` |
-| `on-<x>` | Contenido que va encima del fondo `<x>` | `foreground/accent/on-green` |
-| `-small` | Variante para componentes pequeños | `background/action/secondary-small` |
-| `-1`, `-2`… | Niveles jerárquicos dentro de un rol | `surface-1`, `caption-2`, `primary-3` |
+| `-solid` | Versión fuerte del fondo de acento | `bg-accent-green-solid` |
+| `-alpha` | Versión con transparencia | `bg-accent-gray-alpha` |
+| `-event` | Cualquier evento de interacción (hover, focus, pressed…) | `bg-action-base-solid-event` |
+| `-active` | Serie seleccionada o destacada en gráficos | `bg-chart-green-active` |
+| `on-<x>` | Contenido que va encima del fondo `<x>` | `text-accent-on-green` |
+| `-small` | Variante para componentes pequeños | `bg-action-secondary-small` |
+| `-1`, `-2`… | Niveles jerárquicos dentro de un rol | `bg-surface-1`, `text-caption-2`, `bg-chart-primary-3` |
 
-### `color/background/*`
-
-| Subgrupo | Uso |
-|---|---|
-| `page`, `page-2`, `surface-1`, `surface-2`, `raised`, `disabled`, `overlay` | `page` = lienzo; `page-2` = solo para el fondo del frame del UI Shell; `surface-1/2` = capas de contenido; `raised` = elementos elevados (modales, menús); `overlay` = velo detrás de modales y drawers; `disabled` = controles deshabilitados |
-| `accent/<color>` · `-solid` · `-alpha` | Fondos de categoría: suave, fuerte o translúcido |
-| `feedback/<estado>` | Fondo suave de alertas, toasts y banners: `success`, `warning`, `error`, `info` |
-| `feedback/<estado>-solid` | Fondo fuerte del estado: `success-solid`, `warning-solid`, `error-solid`, `info-solid` |
-| `action/*` | Botones y controles. `base-solid` (CTA principal) y `base-solid-event`; `primary-event` y `primary-small-event`; `secondary-event`, `secondary-small` y `secondary-small-event`; `destructive` y `destructive-event`. Los botones `primary` y `secondary` no tienen fondo en reposo: solo existe su token `-event` |
-
-**Modo Dark:** las superficies se invierten. En Dark, `page` usa `neutral/850`, `surface-1` usa `neutral/800` y `surface-2` usa `neutral/750`.
-
-### `color/foreground/*` (textos e iconos comparten token)
+### Fondos: `bg-*`
 
 | Subgrupo | Uso |
 |---|---|
-| raíz | Jerarquía de lectura: `heading` > `base` > `secondary` > `caption-1` > `caption-2`; además `placeholder` |
-| `feedback/<estado>` | Mensajes de estado sobre fondo neutro: `success`, `warning`, `error`, `info` |
-| `feedback/on-<estado>` | Texto sobre el fondo **sólido** del estado (`background/feedback/<estado>-solid`) |
-| `accent/<color>` · `accent/on-<color>` | Texto de categoría · texto sobre fondo de acento sólido (`on-primary`, `on-green`…) |
-| `action/*` | `on-base`, `base`, `primary`, `primary-event`, `link`, `destructive`, `disabled` (texto de controles deshabilitados) y `on-disabled` (texto sobre `background/disabled`) |
-| `on-color/*` | `base`, `secondary`, `caption` sobre fondos oscuros o de marca |
+| `bg-page`, `bg-page-2`, `bg-surface-1`, `bg-surface-2`, `bg-raised`, `bg-disabled`, `bg-overlay` | `bg-page` = lienzo; `bg-page-2` = solo para el fondo del frame del UI Shell; `bg-surface-1` / `bg-surface-2` = capas de contenido; `bg-raised` = elementos elevados (modales, menús); `bg-overlay` = velo detrás de modales y drawers; `bg-disabled` = controles deshabilitados |
+| `bg-accent-<color>` · `-solid` · `-alpha` | Fondos de categoría: suave, fuerte o translúcido |
+| `bg-feedback-<estado>` | Fondo suave de alertas, toasts y banners: `success`, `warning`, `error`, `info` |
+| `bg-feedback-<estado>-solid` | Fondo fuerte del estado: `success-solid`, `warning-solid`, `error-solid`, `info-solid` |
+| `bg-action-*` | Botones y controles. `base-solid` (CTA principal) y `base-solid-event`; `primary-event` y `primary-small-event`; `secondary-event`, `secondary-small` y `secondary-small-event`; `destructive` y `destructive-event`. Los botones `primary` y `secondary` no tienen fondo en reposo: solo existe su token `-event` |
 
-### `color/border/*`
+**Modo Dark:** las superficies se invierten. En Dark, `bg-page` usa `neutral/850`, `bg-surface-1` usa `neutral/800` y `bg-surface-2` usa `neutral/750`.
+
+### Textos e iconos: `text-*` (comparten token)
 
 | Subgrupo | Uso |
 |---|---|
-| raíz | `base` (divisores y contornos), `secondary` (más contraste), `caption` (sutil), `on-color` |
-| `accent/<color>` | Contorno de elementos de categoría |
-| `feedback/<estado>` | Inputs con error, alertas con borde |
-| `action/*` | Bordes de controles en reposo y en `-event` |
+| raíz | Jerarquía de lectura: `heading` > `default` > `secondary` > `caption-1` > `caption-2`; además `placeholder` |
+| `text-feedback-<estado>` | Mensajes de estado sobre fondo neutro: `success`, `warning`, `error`, `info` |
+| `text-feedback-on-<estado>` | Texto sobre el fondo **sólido** del estado (`bg-feedback-<estado>-solid`) |
+| `text-accent-<color>` · `text-accent-on-<color>` | Texto de categoría · texto sobre fondo de acento sólido (`on-primary`, `on-green`…) |
+| `text-action-*` | `on-base`, `base`, `primary`, `primary-event`, `link`, `destructive`, `disabled` (texto de controles deshabilitados) y `on-disabled` (texto sobre `bg-disabled`) |
+| `text-on-color-*` | `base`, `secondary`, `caption` sobre fondos oscuros o de marca |
 
-### `color/chart/*`
+### Bordes: `border-*`
+
+| Subgrupo | Uso |
+|---|---|
+| raíz | `border-base` (divisores y contornos), `secondary` (más contraste), `caption` (sutil), `on-color` |
+| `border-accent-<color>` | Contorno de elementos de categoría |
+| `border-feedback-<estado>` | Inputs con error, alertas con borde |
+| `border-action-*` | Bordes de controles en reposo y en `-event` |
+
+### Gráficos: `bg-chart-*`, `fill-chart-*`, `stroke-chart-*`
 
 - `<color>`: serie en reposo. `<color>-active`: serie resaltada.
 - `primary-1 … primary-6`: escala secuencial de marca (de claro a oscuro).
@@ -86,7 +86,7 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 ### `opacity`
 
 - Primitivos `opacity/<nn>`, en pasos de 5 y siempre con dos dígitos (`05`, `10`…).
-- Semántico `opacity/disabled`: opacidad única para atenuar un elemento completo deshabilitado.
+- Semántico `opacity-disabled`: opacidad única para atenuar un elemento completo deshabilitado.
 
 ## Tokens relacionados
 
@@ -94,7 +94,7 @@ Fuente: `tokens/color/`. En Paper se importan desde `build/tokens/paper-tokens.j
 
 ## Do / Don't
 
-- ✅ `color/foreground/feedback/error` para un mensaje de error.
+- ✅ `text-feedback-error` para un mensaje de error.
 - ❌ `color/rose/700` directamente en un componente.
-- ✅ Texto `color/foreground/accent/on-green` sobre `color/background/accent/green-solid`.
+- ✅ Texto `text-accent-on-green` sobre `bg-accent-green-solid`.
 - ❌ Reutilizar tokens de `background` o `feedback` en gráficos.

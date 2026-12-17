@@ -20,7 +20,7 @@ Línea fina que separa contenido dentro de una misma superficie: grupos de accio
 - Cuando el espacio por sí solo no basta para que se entienda la agrupación.
 
 **No usar:**
-- Entre cada elemento de una lista: es ruido visual. Usar espacio (`space/*`).
+- Entre cada elemento de una lista: es ruido visual. Usar espacio (`p-*`, `gap-*`).
 - Para dar forma a un contenedor: para eso están el borde y el fondo del propio componente.
 - Como separador entre grupos de páginas de Paper: eso es un `Divider` de documentación (`-`), no este componente.
 

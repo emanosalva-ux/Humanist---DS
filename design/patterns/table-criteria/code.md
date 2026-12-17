@@ -51,9 +51,9 @@ En `TableToolbar`: `filterable` y `sortable` (boolean, por defecto `true`) muest
 
 | Parte | Tokens |
 |---|---|
-| Contenedor | gap `space/level-2`; padding 16 px arriba, 4 px abajo |
-| Fila | gap `space/level-2`, `overflow-x: auto`, sin salto de línea |
-| Divisor | `color/border/base`, `border/width/sm`, 20 px de alto |
+| Contenedor | `gap-2`; padding 16 px arriba, 4 px abajo |
+| Fila | `gap-2`, `overflow-x: auto`, sin salto de línea |
+| Divisor | `border-base`, `border-sm`, 20 px de alto |
 
 ## Comportamiento técnico
 

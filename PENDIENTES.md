@@ -62,13 +62,18 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 
 ### Tokens
 
+- [ ] Contraste: 47 pares texto/fondo por debajo de 4.5:1 (`tokens/CONTRASTE.md`, se regenera con `npm run tokens`). Lo más grave: `text-feedback-*` no cambia en Dark (error, info y success quedan en 2–3:1 sobre las superficies y su fondo); `text-placeholder` (2,2–2,5:1 en Light, 1,6–2,2:1 en Dark); `text-feedback-warning` y `-success` sobre fondos claros; y los `text-*-on-*` sobre los `*-solid` verde, naranja y rojo (3,1–4,1:1).
 - [ ] Tablet: definir sus valores de tipografía (el breakpoint ya existe: `screen-tablet`, 820 px). Hoy, entre 820 y 1279 px se usan los de Desktop.
 - [ ] Tipografía Mobile (`breakpoints/mobile.json`): confirmar los pesos 450/550/650/750.
 - [ ] Letter-spacing de `text.body-lg-*`: −0,04 % (−0,0004em) es casi nulo; confirmar si debía ser −0,4 %.
 - [ ] `shadow.focus-ring`: el desenfoque de 2 px no está enlazado a `effects.shadow.blur.2`.
-- [ ] Actualizar en `DESIGN.md` y `design/` los nombres de tokens antiguos (`color/background/*`, `color/foreground/*`, `space/level-N`, `dimension/size-N`, `border/radius/*`…) a los nuevos (`bg.*`, `text.*`, `level-N`, `size-N`, `rounded.*`). Equivalencias en `tokens/MAPEO-TAILWIND.md`.
-- [ ] Importar en Paper `build/tokens/paper-tokens.json` y retirar los tokens con el esquema anterior (pendiente de aviso).
-- [ ] Definir cómo recibe la aplicación `theme.css` (copiarlo o publicar un paquete).
+- [ ] Revisar los prefijos que eligió la migración de nombres donde la propiedad era ambigua: `scrollbar/` (`size-N` donde quizá es ancho o alto), `button/style.md`, `search/style.md` y `code.md`, `contextual-menu/style.md`, `empty-state/style.md`, `table/style.md` y `badge/code.md`.
+- [ ] `design/foundations/typography.md`: sigue citando las variables `typography/*` y la «colección `breakpoints`» con términos de Figma; pasarlas a los primitivos `--hs-font-*` y a `screen-*`.
+- [ ] Importar en Paper `build/tokens/paper-tokens.json` con `/sync-paper` y retirar los tokens con el esquema anterior (pendiente de aviso).
+- [ ] Paper: crear componentes de texto y de superficie (`Text/H1`, `Surface/Elevation 2`…) que lleven los tokens correctos, para no armar a mano los estilos de texto (4 tokens) ni las sombras (pendiente de aviso).
+- [ ] Publicar la primera versión del paquete `@greenapps-group/ds-humanist` (token de GitLab con permiso `api`; pasos en `tokens/README.md`).
+- [ ] En la app: lint de clases (`eslint-plugin-better-tailwindcss`) que prohíba clases desconocidas y valores arbitrarios (`p-[13px]`, `p-px`, `duration-200`): el tema no puede impedirlos.
+- [ ] `--*: initial` retira `animate-spin`, `font-mono` y `blur-*`. Añadirlos como tokens cuando un componente los necesite (p. ej., la carga de Table).
 
 ### Storybook
 
@@ -77,7 +82,7 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 - [ ] Comprobar la primera publicación de Storybook en GitLab Pages (Deploy › Pages: dirección y quién tiene acceso) y rellenar `storybook:` en los metadatos de cada elemento con su enlace.
 - [ ] Decidir si `design/copy/` y `docs/ux/` (documentación de producto, no del sistema) entran en Storybook. Hoy quedan fuera, igual que `_element-template/`.
 
-### Paper sustituye a Paper
+### Paper sustituye a Figma
 
 - [ ] Si el recordatorio de revisión de los lunes (citado en `DESIGN.md`) es una rutina en la nube que lanzaba `/sync-figma`, actualizarla o retirarla: el comando ya no existe.
 
@@ -165,6 +170,7 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 
 ## Resuelto
 
+- 2026-12-17 · Puntos débiles del tema de tokens corregidos: fuente por defecto (Manrope con respaldo), duración y curva por defecto de `transition`, sombras con color precalculado (sin `color-mix`), sin `static` (el CSS solo lleva lo usado), Dark según el sistema, validación de referencias, `npm run tokens:check` y revisión de contraste. Escalas por valor y recortadas, `text-default`, `text-h1`/`text-h2` y retirado el peso 900. Cerrados: nombres antiguos en `design/` (migrados), cómo recibe la app `theme.css` (paquete npm en GitLab).
 - 2026-12-17 · Paper sustituye a Figma: retirados `/sync-figma` y `figma-reader`; `figma-designer` pasa a `paper-designer`. Agentes, skills, `DESIGN.md`, `CLAUDE.md` y la documentación hablan de Paper y enlazan su proyecto. Cerrados «Figma deja de ser fuente de verdad» y la revisión de `/sync-figma` y `/design-feature`.
 - 2026-12-17 · Tokens reestructurados con los grupos de Tailwind 4: el repositorio pasa a ser la única fuente de verdad, Paper sustituye a Figma y Style Dictionary se reemplaza por `tokens/build.mjs`. Cerrados por quedar sin efecto: peso de `heading/.XXL` (estilos con punto retirados), nombres con espacio de Figma, comando de importación desde Figma y avisos de `npm audit` de Style Dictionary.
 - 2026-12-17 · Exportadas a `tokens/` el resto de categorías de Figma: escala, espaciado, medidas, bordes, motion, sombras (piezas y effect styles), breakpoints y tipografía (variables y text styles). `build.mjs` genera sus variables y clases de Tailwind y desactiva las escalas por defecto.

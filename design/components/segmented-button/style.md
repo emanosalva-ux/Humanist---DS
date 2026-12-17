@@ -38,8 +38,8 @@ No tiene hover ni disabled.
 
 | Estado | Fondo | Texto e icono | Sombra |
 |---|---|---|---|
-| No seleccionado (`selected=false`) | Ninguno (se ve el fondo del contenedor) | `color/foreground/secondary` | — |
-| Seleccionado (`selected=true`) | `color/background/page` | `color/foreground/base` | Effect style `elevation/1` |
+| No seleccionado (`selected=false`) | Ninguno (se ve el fondo del contenedor) | `text-secondary` | — |
+| Seleccionado (`selected=true`) | `bg-page` | `text-default` | Effect style `shadow-elevation-1` |
 
 Foco: no está definido en Paper (ver accessibility.md).
 
@@ -49,21 +49,21 @@ Foco: no está definido en Paper (ver accessibility.md).
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| Contenedor | Fondo | `color/background/surface-2` |
-| Contenedor | Padding (4 lados) | `space/level-1` |
-| Contenedor | Radio | `border/radius/md` |
-| Slot `items` | Separación entre items | `space/level-1` |
-| Item | Padding horizontal | `space/level-4` |
-| Item | Padding vertical | `space/level-1` |
-| Item | Separación icono–texto | `space/level-1` |
-| Item | Radio | `border/radius/sm` |
-| Item seleccionado | Fondo | `color/background/page` |
-| Item seleccionado | Sombra | `elevation/1` (variables `effects/shadow/color/subtle`, `effects/shadow/blur/2`, `effects/shadow/offset/2`) |
-| `icon` | Tamaño | `dimension/size-7` |
-| `icon` | Color | Hereda el del texto: `color/foreground/secondary` / `color/foreground/base` |
-| `label` | Tipografía | Text style `body/sm/semibold` |
-| `label` | Color (no seleccionado) | `color/foreground/secondary` |
-| `label` | Color (seleccionado) | `color/foreground/base` |
+| Contenedor | Fondo | `bg-surface-2` |
+| Contenedor | Padding (4 lados) | `p-1` |
+| Contenedor | Radio | `rounded-md` |
+| Slot `items` | Separación entre items | `gap-1` |
+| Item | Padding horizontal | `px-4` |
+| Item | Padding vertical | `py-1` |
+| Item | Separación icono–texto | `gap-1` |
+| Item | Radio | `rounded-sm` |
+| Item seleccionado | Fondo | `bg-page` |
+| Item seleccionado | Sombra | `shadow-elevation-1` (color de sombra `--shadow-subtle`, `--hs-shadow-blur-2`, `--hs-shadow-offset-2`) |
+| `icon` | Tamaño | `size-5` |
+| `icon` | Color | Hereda el del texto: `text-secondary` / `text-default` |
+| `label` | Tipografía | Text style `text-body-sm-semibold` |
+| `label` | Color (no seleccionado) | `text-secondary` |
+| `label` | Color (seleccionado) | `text-default` |
 
 ## Motion y animaciones
 

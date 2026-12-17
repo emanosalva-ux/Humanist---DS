@@ -50,7 +50,7 @@ sync: pending-code
 
 ## Tokens por parte
 
-Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `space/level-3` / `space/level-2`, gap `space/level-2`, `border/radius/sm`, `border/width/sm`; texto `body/sm/regular`; iconos `dimension/size-6`; separación campo–menú `space/level-1`; foco con effect style `focus/ring`.
+Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `px-3` / `py-2`, `gap-2`, `rounded-sm`, `border-sm`; texto `text-body-sm-regular`; iconos `size-4`; separación campo–menú `gap-1`; foco con effect style `shadow-focus-ring`.
 
 ## Comportamiento técnico
 
@@ -64,7 +64,7 @@ Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `space/
 
 - Sin resultados: no se abre el menú.
 - Pegado de texto: mismo comportamiento que escribir.
-- `disabled` con `value`: Paper no tiene esa combinación; se muestra el texto con `color/foreground/action/on-disabled` y sin botón de borrar.
+- `disabled` con `value`: Paper no tiene esa combinación; se muestra el texto con `text-action-on-disabled` y sin botón de borrar.
 
 ## Referencias
 

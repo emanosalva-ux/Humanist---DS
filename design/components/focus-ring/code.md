@@ -15,7 +15,7 @@ En código no se exporta un componente `FocusRing` que envuelva a otros. El anil
 
 | Parámetro | Tipo | Valores | Por defecto | Descripción |
 |---|---|---|---|---|
-| `radius` | token | `xsm`, `sm`, `md`, `lg`, `xlg`, `full` | `xsm` | Radio del anillo (`border/radius/*`): radio del elemento + 4 px |
+| `radius` | token | `xsm`, `sm`, `md`, `lg`, `xlg`, `full` | `xsm` | Radio del anillo (`rounded-*`): radio del elemento + 4 px |
 
 ## Correspondencia Paper ↔ código
 
@@ -23,7 +23,7 @@ En código no se exporta un componente `FocusRing` que envuelva a otros. El anil
 |---|---|
 | `Focus Ring` | Estilo `:focus-visible` del elemento |
 | `content` | El propio elemento interactivo |
-| `radius=4` / `8` / `12` / `16` / `20` / `full` | `border/radius/xsm` / `sm` / `md` / `lg` / `xlg` / `full` (radio del elemento + 4 px) |
+| `radius=4` / `8` / `12` / `16` / `20` / `full` | `rounded-xsm` / `sm` / `md` / `lg` / `xlg` / `full` (radio del elemento + 4 px) |
 | Capa `ring` | `outline` del elemento |
 
 ## Eventos
@@ -48,8 +48,8 @@ No tiene eventos.
 
 | Parte | Tokens |
 |---|---|
-| Borde | `color/border/action/primary-event`, `border/width/sm` |
-| Radio | `border/radius/xsm` · `sm` · `md` · `lg` · `xlg` · `full` |
+| Borde | `border-action-primary-event`, `border-sm` |
+| Radio | `rounded-xsm` · `sm` · `md` · `lg` · `xlg` · `full` |
 | Separación | 4 px fijos, sin token a propósito |
 
 ## Comportamiento técnico
@@ -63,7 +63,7 @@ No tiene eventos.
 
 - Elementos de borde a borde (celdas de tabla, items de menú a todo el ancho): el anillo puede quedar recortado por el contenedor. Revisar que se vea completo.
 - Elementos circulares: `radius=full` en Paper; en código, `outline` sigue el círculo.
-- Componentes con estado `focus` propio (`Search`, `_Input Field Control`, `_Field Dropdown`, `_Text Area Field`): no aplican este anillo; usan su propio estilo de foco (effect style `focus/ring` y borde `color/border/action/primary-event`).
+- Componentes con estado `focus` propio (`Search`, `_Input Field Control`, `_Field Dropdown`, `_Text Area Field`): no aplican este anillo; usan su propio estilo de foco (effect style `shadow-focus-ring` y borde `border-action-primary-event`).
 
 ## Por confirmar en Paper
 
