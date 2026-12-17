@@ -10,7 +10,7 @@ Los colores se organizan en dos niveles: **primitivos** (paleta cruda) y **semá
 ## Reglas de uso
 
 1. **Nunca uses primitivos directamente.** Usa siempre un token de `color`.
-2. **Elige el token por su función, no por su color.** Un texto de error usa `color/text-icon/feedback/error`, no "rojo 700".
+2. **Elige el token por su función, no por su color.** Un texto de error usa `color/foreground/feedback/error`, no "rojo 700".
 3. **Respeta el par fondo/contenido.** Sobre un fondo `accent/<x>` o `*-solid`, el texto o icono es el `on-<x>` correspondiente.
 4. **Valida en Light y Dark.** Todo token semántico debe funcionar en los dos modos.
 5. Si un token no existe para tu caso, no lo inventes: propónlo para la librería (ver [naming.md](naming.md)).
@@ -21,7 +21,7 @@ Paleta: `primary` (marca), `neutral` (grises de la UI; además de la escala est�
 
 ### Vocabulario de grupos semánticos
 
-Se repite en `background`, `text-icon` y `border`:
+Se repite en `background`, `foreground` y `border`:
 
 | Grupo | Para qué sirve |
 |---|---|
@@ -41,7 +41,7 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 | `-alpha` | Versión con transparencia | `background/accent/gray-alpha` |
 | `-event` | Cualquier evento de interacción (hover, focus, pressed…) | `background/action/base-solid-event` |
 | `-active` | Serie seleccionada o destacada en gráficos | `chart/green-active` |
-| `on-<x>` | Contenido que va encima del fondo `<x>` | `text-icon/accent/on-green` |
+| `on-<x>` | Contenido que va encima del fondo `<x>` | `foreground/accent/on-green` |
 | `-small` | Variante para componentes pequeños | `background/action/secondary-small` |
 | `-1`, `-2`… | Niveles jerárquicos dentro de un rol | `surface-1`, `caption-2`, `primary-3` |
 
@@ -57,7 +57,7 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 
 **Modo Dark:** las superficies se invierten. En Dark, `page` usa `neutral/850`, `surface-1` usa `neutral/800` y `surface-2` usa `neutral/750`.
 
-### `color/text-icon/*` (textos e iconos comparten token)
+### `color/foreground/*` (textos e iconos comparten token)
 
 | Subgrupo | Uso |
 |---|---|
@@ -94,7 +94,7 @@ Variables de Figma: colecciones `.primitives` (`color/*`, `opacity/*`), `color` 
 
 ## Do / Don't
 
-- ✅ `color/text-icon/feedback/error` para un mensaje de error.
+- ✅ `color/foreground/feedback/error` para un mensaje de error.
 - ❌ `color/rose/700` directamente en un componente.
-- ✅ Texto `color/text-icon/accent/on-green` sobre `color/background/accent/green-solid`.
+- ✅ Texto `color/foreground/accent/on-green` sobre `color/background/accent/green-solid`.
 - ❌ Reutilizar tokens de `background` o `feedback` en gráficos.

@@ -50,8 +50,8 @@ Fila horizontal, gap `space/level-3` (12 px):
 
 | Capa | Descripción | Tokens |
 |---|---|---|
-| `title` | Título del listado | Manrope Bold 20 · `color/text-icon/heading` · estilo de texto |
-| `records` | Chip con icono `files` y el número de registros: `Badge` `filled` `gray` `md` | Relleno `color/background/accent/gray` · radio `border/radius/full` · padding `space/level-1` y `space/level-2` · texto Manrope SemiBold 14 `color/text-icon/accent/gray` |
+| `title` | Título del listado | Manrope Bold 20 · `color/foreground/heading` · estilo de texto |
+| `records` | Chip con icono `files` y el número de registros: `Badge` `filled` `gray` `md` | Relleno `color/background/accent/gray` · radio `border/radius/full` · padding `space/level-1` y `space/level-2` · texto Manrope SemiBold 14 `color/foreground/accent/gray` |
 
 ### Table Column (`169:359`)
 
@@ -59,7 +59,7 @@ Columna vertical sin padding ni gap; ajustada al contenido. Se compone de encabe
 
 ### _Table Cell (`169:215`)
 
-Fila horizontal, padding horizontal 16 px, gap `space/level-1` (4 px) por defecto o `space/level-2` (8 px) en `primary`, `text`, `actions`, `number` y `progress`. `empty` lleva padding 12 / 16. Texto `color/text-icon/secondary`.
+Fila horizontal, padding horizontal 16 px, gap `space/level-1` (4 px) por defecto o `space/level-2` (8 px) en `primary`, `text`, `actions`, `number` y `progress`. `empty` lleva padding 12 / 16. Texto `color/foreground/secondary`.
 
 Contenido de cada `type`:
 
@@ -85,7 +85,7 @@ Fila horizontal sin gap, padding horizontal 8 px:
 
 | `type` | Padding vertical | Texto |
 |---|---|---|
-| `header` | 12 px | Copy/sm/semibold · `color/text-icon/caption-1` |
+| `header` | 12 px | Copy/sm/semibold · `color/foreground/caption-1` |
 | `body` | 16 px | Copy/md/regular |
 | `badge` | 0 | Contiene un badge |
 
@@ -174,20 +174,20 @@ Sin variantes. Una propiedad: el slot `rows`.
 | Toolbar `search` | Relleno | `color/background/surface-1` |
 | Toolbar `search` | Borde | `color/border/caption` (grosor 1 px sin variable) |
 | Toolbar `search` | Radio | `border/radius/sm` |
-| Toolbar `search` | Texto | `color/text-icon/placeholder` |
+| Toolbar `search` | Texto | `color/foreground/placeholder` |
 | Toolbar `tools` | Padding del botón | `space/level-2` |
-| Botón primario | Relleno / texto | `color/background/action/base-solid` · `color/text-icon/action/on-base` |
-| Botón terciario | Texto | `color/text-icon/action/base` |
-| Title | Texto | `color/text-icon/heading` |
+| Botón primario | Relleno / texto | `color/background/action/base-solid` · `color/foreground/action/on-base` |
+| Botón terciario | Texto | `color/foreground/action/base` |
+| Title | Texto | `color/foreground/heading` |
 | Title | Gap | `space/level-3` |
-| Chip `records` | Relleno / texto / radio | `color/background/accent/gray` · `color/text-icon/accent/gray` · `border/radius/full` |
-| `_Table Cell` | Texto | `color/text-icon/secondary` |
+| Chip `records` | Relleno / texto / radio | `color/background/accent/gray` · `color/foreground/accent/gray` · `border/radius/full` |
+| `_Table Cell` | Texto | `color/foreground/secondary` |
 | `_Table Cell` | Gap | `space/level-1` / `space/level-2` |
 | Celdas de `Table Column` | Relleno / borde | `color/background/page` · `color/border/base` |
 | Celdas de `Table Column` | Radio | `border/radius/xsm` |
 | Celdas de `Table Column` | Borde de acento (en algún estado) | `color/border/accent/primary` |
 | Table Info Cell | Borde inferior (`divider=true`) | `color/border/base` |
-| Table Info Cell `header` | Texto | `color/text-icon/caption-1` |
+| Table Info Cell `header` | Texto | `color/foreground/caption-1` |
 
 ## Motion y animaciones
 

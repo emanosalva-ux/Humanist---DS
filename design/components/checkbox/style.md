@@ -58,16 +58,16 @@ No hay estados de hover ni pressed. El foco no es un estado del componente: se d
 | Variante | Fondo | Borde | Icono |
 |---|---|---|---|
 | `checked=false` | `color/background/page` | `color/border/accent/primary`, `border/width/sm` | — |
-| `checked=true` | `color/background/action/base-solid` | Sin borde | `check` · `color/text-icon/action/on-base` |
-| `checked=indeterminate` | `color/background/action/base-solid` | Sin borde | `minus` · `color/text-icon/action/on-base` |
+| `checked=true` | `color/background/action/base-solid` | Sin borde | `check` · `color/foreground/action/on-base` |
+| `checked=indeterminate` | `color/background/action/base-solid` | Sin borde | `minus` · `color/foreground/action/on-base` |
 | `state=disabled` | Igual que su variante | Igual | Igual; toda la casilla con `opacity/disabled` |
 
 **Opción**
 
 | Estado | Texto | Casilla |
 |---|---|---|
-| `default` | `color/text-icon/base` | `state=default` |
-| `disabled` | `color/text-icon/action/disabled` | `state=disabled` |
+| `default` | `color/foreground/base` | `state=default` |
+| `disabled` | `color/foreground/action/disabled` | `state=disabled` |
 
 ## Tokens
 
@@ -77,14 +77,14 @@ No hay estados de hover ni pressed. El foco no es un estado del componente: se d
 | Casilla | Radio | `border/radius/xsm` |
 | Casilla `false` | Fondo / borde | `color/background/page` · `color/border/accent/primary` · `border/width/sm` |
 | Casilla `true` / `indeterminate` | Fondo | `color/background/action/base-solid` |
-| Casilla · `icon` | Tamaño / trazo / color | `dimension/size-5` · `icon/base` · `color/text-icon/action/on-base` |
+| Casilla · `icon` | Tamaño / trazo / color | `dimension/size-5` · `icon/base` · `color/foreground/action/on-base` |
 | Casilla disabled | Opacidad | `opacity/disabled` |
 | Opción | Gap | `space/level-2` |
-| Opción · `label` | Estilo / color | `body/sm/regular` · `color/text-icon/base` · disabled: `color/text-icon/action/disabled` |
+| Opción · `label` | Estilo / color | `body/sm/regular` · `color/foreground/base` · disabled: `color/foreground/action/disabled` |
 | Grupo | Gap vertical | `space/level-2` |
 | Grupo · fila de etiqueta | Gap | `space/level-1` |
-| Grupo · `label` | Estilo / color | `body/sm/bold` · `color/text-icon/base` |
-| Grupo · `mandatory` | Estilo / color | `body/sm/bold` · `color/text-icon/accent/red` |
+| Grupo · `label` | Estilo / color | `body/sm/bold` · `color/foreground/base` |
+| Grupo · `mandatory` | Estilo / color | `body/sm/bold` · `color/foreground/accent/red` |
 | Grupo · `info` | Tamaño | `dimension/size-6` |
 | Grupo · `items` | Gap | `space/level-2` |
 

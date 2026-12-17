@@ -65,7 +65,7 @@ Ver tabla de `style.md` (sección Tokens y Estados). Resumen: contenedor `space/
 
 - Sin resultados: no se abre el menú.
 - Pegado de texto: mismo comportamiento que escribir.
-- `disabled` con `value`: Figma no tiene esa combinación; se muestra el texto con `color/text-icon/action/on-disabled` y sin botón de borrar.
+- `disabled` con `value`: Figma no tiene esa combinación; se muestra el texto con `color/foreground/action/on-disabled` y sin botón de borrar.
 
 ## Referencias
 

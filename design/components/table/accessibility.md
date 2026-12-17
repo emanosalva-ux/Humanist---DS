@@ -48,7 +48,7 @@ El contenedor con desbordamiento horizontal debe recibir foco (`tabindex="0"`) p
 
 ## Contraste y tamaño
 
-- Texto de celdas (`color/text-icon/secondary`) y cabeceras de la tabla informativa (`color/text-icon/caption-1`): mínimo 4,5:1 sobre `color/background/page`. Pendiente verificar.
+- Texto de celdas (`color/foreground/secondary`) y cabeceras de la tabla informativa (`color/foreground/caption-1`): mínimo 4,5:1 sobre `color/background/page`. Pendiente verificar.
 - Borde de `search` (`color/border/caption`) y placeholder: ya en pendientes de [Search](../search/accessibility.md).
 - Líneas entre filas (`color/border/base`) son decorativas; ver [Divider](../divider/accessibility.md).
 - Botones de la toolbar de 36 × 36 px: cumplen el mínimo de 24 × 24 px.

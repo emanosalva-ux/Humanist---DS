@@ -82,10 +82,10 @@ Se exportan `Checkbox` (casilla sola), `CheckboxItem` (casilla + texto) y `Check
 | Casilla | `dimension/size-6`, `border/radius/xsm` |
 | Casilla `false` | fondo `color/background/page`, borde `color/border/accent/primary` + `border/width/sm` |
 | Casilla `true` / `indeterminate` | fondo `color/background/action/base-solid`, sin borde |
-| Icono | `check` / `minus`, `dimension/size-5`, trazo `icon/base`, `color/text-icon/action/on-base` |
+| Icono | `check` / `minus`, `dimension/size-5`, trazo `icon/base`, `color/foreground/action/on-base` |
 | Casilla disabled | `opacity/disabled` |
-| Opción | gap `space/level-2`; texto `body/sm/regular` + `color/text-icon/base` (disabled: `color/text-icon/action/disabled`) |
-| Grupo | gap `space/level-2`; fila de etiqueta gap `space/level-1`; `label` `body/sm/bold` + `color/text-icon/base`; "*" `body/sm/bold` + `color/text-icon/accent/red`; `info` `dimension/size-6`; `items` gap `space/level-2` |
+| Opción | gap `space/level-2`; texto `body/sm/regular` + `color/foreground/base` (disabled: `color/foreground/action/disabled`) |
+| Grupo | gap `space/level-2`; fila de etiqueta gap `space/level-1`; `label` `body/sm/bold` + `color/foreground/base`; "*" `body/sm/bold` + `color/foreground/accent/red`; `info` `dimension/size-6`; `items` gap `space/level-2` |
 
 ## Comportamiento técnico
 

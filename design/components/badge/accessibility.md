@@ -36,8 +36,8 @@ sync: pending-code
 
 ## Contraste y tamaño
 
-- Texto sobre fondo de acento (`accent/<color>` + `text-icon/accent/<color>`): mínimo 4.5:1 en todos los colores, en modo claro y oscuro. Pendiente verificar, sobre todo `yellow` y `orange`.
-- `outline`: `color/text-icon/caption-1` sin fondo, mínimo 4.5:1 sobre el fondo donde se coloque.
+- Texto sobre fondo de acento (`accent/<color>` + `foreground/accent/<color>`): mínimo 4.5:1 en todos los colores, en modo claro y oscuro. Pendiente verificar, sobre todo `yellow` y `orange`.
+- `outline`: `color/foreground/caption-1` sin fondo, mínimo 4.5:1 sobre el fondo donde se coloque.
 - El estado no se comunica solo con el color: siempre hay texto.
 - La `x` de `Badge Filter` mide `dimension/size-6` (16 px), por debajo del mínimo de 24 × 24 px. El área de pulsación debe ampliarse hasta 24 px sin cambiar el tamaño visual.
 

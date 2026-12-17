@@ -57,9 +57,9 @@ Una sola propiedad: el slot `options`.
 
 | `type` | `default` | `hover` | `disabled` |
 |---|---|---|---|
-| `option` | Sin relleno · texto `color/text-icon/base` | Relleno `color/background/action/secondary-event` | Contenedor con `opacity/disabled` |
-| `destructive` | Texto `color/text-icon/action/destructive` | Relleno `color/background/action/secondary-event` | Contenedor con `opacity/disabled` |
-| `heading` | Texto `color/text-icon/heading`, `typography/weight/bold` | — | — |
+| `option` | Sin relleno · texto `color/foreground/base` | Relleno `color/background/action/secondary-event` | Contenedor con `opacity/disabled` |
+| `destructive` | Texto `color/foreground/action/destructive` | Relleno `color/background/action/secondary-event` | Contenedor con `opacity/disabled` |
+| `heading` | Texto `color/foreground/heading`, `typography/weight/bold` | — | — |
 | `separator` | `Divider` horizontal `sm` | — | — |
 | `scroll-up` / `scroll-down` | Icono | — | — |
 
@@ -77,12 +77,12 @@ Una sola propiedad: el slot `options`.
 | Item | Radio | `border/radius/sm` |
 | Item hover | Relleno | `color/background/action/secondary-event` |
 | Item disabled | Opacidad | `opacity/disabled` |
-| `label` `option` | Color | `color/text-icon/base` |
-| `label` `destructive` | Color | `color/text-icon/action/destructive` |
-| `label` `heading` | Color | `color/text-icon/heading` |
-| `hotkey` | Color (`default` y `hover`) | `color/text-icon/caption-2` |
-| `hotkey` | Color (`disabled`) | `color/text-icon/secondary` |
-| `hotkey` `destructive` | Color | `color/text-icon/action/destructive` |
+| `label` `option` | Color | `color/foreground/base` |
+| `label` `destructive` | Color | `color/foreground/action/destructive` |
+| `label` `heading` | Color | `color/foreground/heading` |
+| `hotkey` | Color (`default` y `hover`) | `color/foreground/caption-2` |
+| `hotkey` | Color (`disabled`) | `color/foreground/secondary` |
+| `hotkey` `destructive` | Color | `color/foreground/action/destructive` |
 | Iconos | Tamaño | `dimension/size-7` |
 | `separator` | Padding vertical | `space/level-1` |
 | `scroll-*` | Padding | `space/level-1` vertical · `space/level-2` horizontal |

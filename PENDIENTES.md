@@ -8,7 +8,7 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 
 | Qué | Documentado | Total |
 |---|---|---|
-| Componentes (una carpeta por página de Figma) | 13 | 38 |
+| Componentes (una carpeta por página de Figma) | 14 | 38 |
 | Patterns `Content/…` | 0 | 8 |
 | Table Criteria (pattern) | Parcial | 1 |
 | Template UI Shell | 0 | 1 |
@@ -17,17 +17,13 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 
 ## Abierto
 
-### Diseño y accesibilidad
-
-- [ ] **Anillo de foco en Dark (todo el sistema):** `color/border/action/primary-event` sobre `color/background/page` da 1,89:1; el mínimo es 3:1. En Light cumple (8,23:1).
-
 ### Contraste por verificar
 
 - [ ] Avatar: iniciales sobre fondos de acento, sobre todo `yellow` y `orange`.
 - [ ] Badge: texto sobre fondos de acento, sobre todo `yellow` y `orange`.
 - [ ] Button: borde de `secondary` (`color/border/base`), mínimo 3:1.
 - [ ] Pagination: texto de los items.
-- [ ] Contextual Menu: `hotkey` (`color/text-icon/caption-2`) sobre `raised` da 4,43:1 en Light y 3,67:1 en Dark (3,03:1 con hover); mínimo 4,5:1.
+- [ ] Contextual Menu: `hotkey` (`color/foreground/caption-2`) sobre `raised` da 4,43:1 en Light y 3,67:1 en Dark (3,03:1 con hover); mínimo 4,5:1.
 - [ ] Table: texto de celdas (`secondary`) y cabecera informativa (`caption-1`) sobre `color/background/page`, mínimo 4,5:1.
 - [ ] ScrollBar: `thumb` (`color/background/action/secondary-small`), mínimo 3:1.
 - [ ] Search: `placeholder` (4,5:1) y borde `color/border/caption` (3:1) sobre `color/background/surface-1`.
@@ -35,6 +31,7 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 ### Decisiones por tomar
 
 - [ ] Checkbox: resolver los puntos de «Por confirmar en Figma» de `design/components/checkbox/code.md` (estado de error del grupo, nombre de capa `Frame 1`, texto sin salto de línea).
+- [ ] Focus Ring: decidir si se quitan de los preferidos de `content` los elementos con foco propio (`Search`, `_Input Field Control`, `_Field Dropdown`, `_Text Area Field`).
 - [ ] ScrollBar: cómo se ve la esquina cuando se cruzan las dos barras.
 - [ ] ScrollBar: si la barra y el color del `thumb` llevan transición.
 - [ ] Search: validar las propuestas de `placeholder`, `results`, `ariaLabel` y los eventos.
@@ -65,7 +62,11 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 
 ### Tokens
 
-- [ ] Exportar el resto de categorías: espaciado, tipografía, radios, sombras (effect styles), iconografía, breakpoints y motion. Hoy solo están color y opacidad.
+- [ ] `heading/.XXL`: tiene enlazado `typography/weight/black` (900), pero Manrope no llega a 900 y el estilo se ve en Bold (700). Exportado como `bold`; decidir el peso y corregir Figma.
+- [ ] Modo Mobile de `breakpoints`: pesos 450/550/650/750, todos los `screen-*` a 393 px y sin media query definida (hoy se activa con `data-viewport="mobile"`). Confirmar valores y cuándo se aplica.
+- [ ] Letter-spacing de `body/lg/*`: −0,04 % (−0,0004em) es casi nulo; confirmar si debía ser −0,4 %.
+- [ ] Nombres en Figma: `typography/paragraph-spacing/size N` lleva espacio y `body/md/semibold Underline` / `body/sm/Medium Underline` mezclan mayúsculas (ver `naming.md`).
+- [ ] `focus/ring`: el desenfoque de 2 px no está enlazado a `blur/2`.
 - [ ] Crear un comando para repetir la importación desde Figma.
 - [ ] Definir cómo recibe la aplicación `theme.css` (copiarlo o publicar un paquete).
 - [ ] Revisar las 4 vulnerabilidades moderadas que reporta `npm audit` en dependencias de Style Dictionary.
@@ -98,7 +99,7 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 | ⬜ | File Upload | File Upload, Dropzone, Uploaded File | |
 | ⬜ | Filter and Sort | Filter and Sort, Filter Row | |
 | ⬜ | Filter Button | Filter Button, Filter Button Group, Filter Bar | |
-| ⬜ | Focus Ring | Focus Ring | |
+| ✅ | Focus Ring | Focus Ring | |
 | ⬜ | Form | General Actions Form, Accordion Form, Accordion Form Group, Form Record, Form Record Group | |
 | ⬜ | Header | Nav Bar/Default, Nav Bar/Settings, Heading, Heading Profile, Heading/Icon, Focus Bar | |
 | ⬜ | Input Field | Input Field, Inline Options Field, Dropdown Select, Dropdown Menu, Date Input, Text Area, Input OTP | |
@@ -154,6 +155,10 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 
 ## Resuelto
 
+- 2026-12-17 · Exportadas a `tokens/` el resto de categorías de Figma: escala, espaciado, medidas, bordes, motion, sombras (piezas y effect styles), breakpoints y tipografía (variables y text styles). `build.mjs` genera sus variables y clases de Tailwind y desactiva las escalas por defecto.
+- 2026-12-17 · Tokens de color sincronizados con Figma: `color/text-icon` renombrado a `color/foreground` en `tokens/`, CSS generado y documentación.
+- 2026-12-16 · Focus Ring: contraste en Dark comprobado visualmente y aceptado; los elementos con foco propio no usan Focus Ring; los 4 px de separación van sin token a propósito; añadidas en Figma las variantes `radius=20` (`border/radius/xlg`) y `radius=full` (`border/radius/full`).
+- 2026-12-16 · Focus Ring documentado (4 archivos). Regla de variante: radio del elemento + 4 px, para que el anillo quede concéntrico; se corrigieron Button (`radius=12`), Avatar, Pagination, Segmented Button y la fundación de accesibilidad.
 - 2026-12-16 · Table: reglas de columnas (mínimo 3, máximo 12, elegidas por importancia), pantalla de detalle derivada, ancho de contenido según columnas y scroll horizontal. Una sola `Table` por pantalla. `ux-architect` lee estas reglas cuando la pantalla tiene tabla.
 - 2026-12-16 · Table: documentados los tipos de columna y de celda (para qué sirve cada uno y cuántos puede haber por tabla), `showCopy`, la regla de acciones por columna, que la columna `select` es única y empieza desmarcada, y el enlace a Checkbox en la anatomía de `_Table Cell`. Quedan por confirmar el icono de orden de `header-number` y la confirmación al copiar.
 - 2026-12-16 · Checkbox documentado (4 archivos). Table ya enlaza a Checkbox en la columna `select`.

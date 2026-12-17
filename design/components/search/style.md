@@ -28,11 +28,11 @@ Tres propiedades de variante en Figma: `state` = `default` (por defecto) · `foc
 
 | Estado | Fondo | Borde | Texto `value` | `icon-search` | `icon-clear` | Efecto |
 |---|---|---|---|---|---|---|
-| `state=default, filled=false, open=false` | `color/background/surface-1` | `color/border/caption` | `color/text-icon/placeholder` | `color/text-icon/placeholder` | oculto | — |
-| `state=default, filled=true, open=false` | `color/background/surface-1` | `color/border/caption` | `color/text-icon/base` | `color/text-icon/secondary` | `color/text-icon/secondary` | — |
-| `state=focus, filled=false, open=false` | `color/background/surface-1` | `color/border/action/primary-event` | `color/text-icon/placeholder` | `color/text-icon/secondary` | `color/text-icon/secondary` | effect style `focus/ring` |
-| `state=focus, filled=true, open=true` | igual que focus | igual que focus | `color/text-icon/base` | `color/text-icon/secondary` | `color/text-icon/secondary` | `focus/ring` + menú debajo |
-| `state=disabled, filled=false, open=false` | `color/background/disabled` | `color/border/caption` | `color/text-icon/action/on-disabled` | `color/text-icon/action/on-disabled` | oculto | — |
+| `state=default, filled=false, open=false` | `color/background/surface-1` | `color/border/caption` | `color/foreground/placeholder` | `color/foreground/placeholder` | oculto | — |
+| `state=default, filled=true, open=false` | `color/background/surface-1` | `color/border/caption` | `color/foreground/base` | `color/foreground/secondary` | `color/foreground/secondary` | — |
+| `state=focus, filled=false, open=false` | `color/background/surface-1` | `color/border/action/primary-event` | `color/foreground/placeholder` | `color/foreground/secondary` | `color/foreground/secondary` | effect style `focus/ring` |
+| `state=focus, filled=true, open=true` | igual que focus | igual que focus | `color/foreground/base` | `color/foreground/secondary` | `color/foreground/secondary` | `focus/ring` + menú debajo |
+| `state=disabled, filled=false, open=false` | `color/background/disabled` | `color/border/caption` | `color/foreground/action/on-disabled` | `color/foreground/action/on-disabled` | oculto | — |
 
 ## Tokens
 

@@ -1,0 +1,756 @@
+{
+  "scale": {
+    "0": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "25": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "50": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "100": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "150": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "200": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "250": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "300": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "400": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "450": {
+      "$type": "dimension",
+      "$value": "36px"
+    },
+    "500": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "550": {
+      "$type": "dimension",
+      "$value": "44px"
+    },
+    "600": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "700": {
+      "$type": "dimension",
+      "$value": "56px"
+    },
+    "800": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "900": {
+      "$type": "dimension",
+      "$value": "72px"
+    },
+    "1000": {
+      "$type": "dimension",
+      "$value": "80px"
+    },
+    "1100": {
+      "$type": "dimension",
+      "$value": "88px"
+    },
+    "1200": {
+      "$type": "dimension",
+      "$value": "96px"
+    },
+    "1300": {
+      "$type": "dimension",
+      "$value": "104px"
+    },
+    "1400": {
+      "$type": "dimension",
+      "$value": "112px"
+    },
+    "1500": {
+      "$type": "dimension",
+      "$value": "120px"
+    },
+    "1600": {
+      "$type": "dimension",
+      "$value": "128px"
+    },
+    "1700": {
+      "$type": "dimension",
+      "$value": "136px"
+    },
+    "1800": {
+      "$type": "dimension",
+      "$value": "144px"
+    },
+    "1900": {
+      "$type": "dimension",
+      "$value": "152px"
+    },
+    "2000": {
+      "$type": "dimension",
+      "$value": "160px"
+    },
+    "2100": {
+      "$type": "dimension",
+      "$value": "168px"
+    },
+    "2200": {
+      "$type": "dimension",
+      "$value": "176px"
+    },
+    "2300": {
+      "$type": "dimension",
+      "$value": "184px"
+    },
+    "2400": {
+      "$type": "dimension",
+      "$value": "192px"
+    },
+    "2500": {
+      "$type": "dimension",
+      "$value": "200px"
+    },
+    "2600": {
+      "$type": "dimension",
+      "$value": "208px"
+    },
+    "2700": {
+      "$type": "dimension",
+      "$value": "216px"
+    },
+    "2800": {
+      "$type": "dimension",
+      "$value": "224px"
+    },
+    "2900": {
+      "$type": "dimension",
+      "$value": "232px"
+    },
+    "3000": {
+      "$type": "dimension",
+      "$value": "240px"
+    },
+    "3100": {
+      "$type": "dimension",
+      "$value": "248px"
+    },
+    "3200": {
+      "$type": "dimension",
+      "$value": "256px"
+    },
+    "3300": {
+      "$type": "dimension",
+      "$value": "264px"
+    },
+    "3400": {
+      "$type": "dimension",
+      "$value": "272px"
+    },
+    "3500": {
+      "$type": "dimension",
+      "$value": "280px"
+    },
+    "3600": {
+      "$type": "dimension",
+      "$value": "288px"
+    },
+    "3700": {
+      "$type": "dimension",
+      "$value": "296px"
+    },
+    "3800": {
+      "$type": "dimension",
+      "$value": "304px"
+    },
+    "3900": {
+      "$type": "dimension",
+      "$value": "312px"
+    },
+    "4000": {
+      "$type": "dimension",
+      "$value": "320px"
+    },
+    "4100": {
+      "$type": "dimension",
+      "$value": "328px"
+    },
+    "4200": {
+      "$type": "dimension",
+      "$value": "336px"
+    },
+    "4300": {
+      "$type": "dimension",
+      "$value": "344px"
+    },
+    "4400": {
+      "$type": "dimension",
+      "$value": "352px"
+    },
+    "4500": {
+      "$type": "dimension",
+      "$value": "360px"
+    },
+    "4600": {
+      "$type": "dimension",
+      "$value": "368px"
+    },
+    "4700": {
+      "$type": "dimension",
+      "$value": "376px"
+    },
+    "4800": {
+      "$type": "dimension",
+      "$value": "384px"
+    },
+    "4900": {
+      "$type": "dimension",
+      "$value": "392px"
+    },
+    "5000": {
+      "$type": "dimension",
+      "$value": "400px"
+    },
+    "5100": {
+      "$type": "dimension",
+      "$value": "408px"
+    },
+    "5200": {
+      "$type": "dimension",
+      "$value": "416px"
+    },
+    "5300": {
+      "$type": "dimension",
+      "$value": "424px"
+    },
+    "5400": {
+      "$type": "dimension",
+      "$value": "432px"
+    },
+    "5500": {
+      "$type": "dimension",
+      "$value": "440px"
+    },
+    "5600": {
+      "$type": "dimension",
+      "$value": "448px"
+    },
+    "5700": {
+      "$type": "dimension",
+      "$value": "456px"
+    },
+    "5800": {
+      "$type": "dimension",
+      "$value": "464px"
+    },
+    "5900": {
+      "$type": "dimension",
+      "$value": "472px"
+    },
+    "6000": {
+      "$type": "dimension",
+      "$value": "480px"
+    },
+    "6100": {
+      "$type": "dimension",
+      "$value": "488px"
+    },
+    "6200": {
+      "$type": "dimension",
+      "$value": "496px"
+    },
+    "6300": {
+      "$type": "dimension",
+      "$value": "504px"
+    },
+    "6400": {
+      "$type": "dimension",
+      "$value": "512px"
+    },
+    "6500": {
+      "$type": "dimension",
+      "$value": "520px"
+    },
+    "6600": {
+      "$type": "dimension",
+      "$value": "528px"
+    },
+    "6700": {
+      "$type": "dimension",
+      "$value": "536px"
+    },
+    "6800": {
+      "$type": "dimension",
+      "$value": "544px"
+    },
+    "6900": {
+      "$type": "dimension",
+      "$value": "552px"
+    },
+    "7000": {
+      "$type": "dimension",
+      "$value": "560px"
+    },
+    "7100": {
+      "$type": "dimension",
+      "$value": "568px"
+    },
+    "7200": {
+      "$type": "dimension",
+      "$value": "576px"
+    },
+    "7300": {
+      "$type": "dimension",
+      "$value": "584px"
+    },
+    "7400": {
+      "$type": "dimension",
+      "$value": "592px"
+    },
+    "7500": {
+      "$type": "dimension",
+      "$value": "600px"
+    },
+    "7600": {
+      "$type": "dimension",
+      "$value": "608px"
+    },
+    "7700": {
+      "$type": "dimension",
+      "$value": "616px"
+    },
+    "7800": {
+      "$type": "dimension",
+      "$value": "624px"
+    },
+    "7900": {
+      "$type": "dimension",
+      "$value": "632px"
+    },
+    "8000": {
+      "$type": "dimension",
+      "$value": "640px"
+    },
+    "8100": {
+      "$type": "dimension",
+      "$value": "648px"
+    },
+    "8200": {
+      "$type": "dimension",
+      "$value": "656px"
+    },
+    "8300": {
+      "$type": "dimension",
+      "$value": "664px"
+    },
+    "8400": {
+      "$type": "dimension",
+      "$value": "672px"
+    },
+    "8500": {
+      "$type": "dimension",
+      "$value": "680px"
+    },
+    "8600": {
+      "$type": "dimension",
+      "$value": "688px"
+    },
+    "8700": {
+      "$type": "dimension",
+      "$value": "696px"
+    },
+    "8800": {
+      "$type": "dimension",
+      "$value": "704px"
+    },
+    "8900": {
+      "$type": "dimension",
+      "$value": "712px"
+    },
+    "9000": {
+      "$type": "dimension",
+      "$value": "720px"
+    },
+    "9100": {
+      "$type": "dimension",
+      "$value": "728px"
+    },
+    "9200": {
+      "$type": "dimension",
+      "$value": "736px"
+    },
+    "9300": {
+      "$type": "dimension",
+      "$value": "744px"
+    },
+    "9400": {
+      "$type": "dimension",
+      "$value": "752px"
+    },
+    "9500": {
+      "$type": "dimension",
+      "$value": "760px"
+    },
+    "9600": {
+      "$type": "dimension",
+      "$value": "768px"
+    },
+    "9700": {
+      "$type": "dimension",
+      "$value": "776px"
+    },
+    "9800": {
+      "$type": "dimension",
+      "$value": "784px"
+    },
+    "9900": {
+      "$type": "dimension",
+      "$value": "792px"
+    },
+    "10000": {
+      "$type": "dimension",
+      "$value": "800px"
+    },
+    "10100": {
+      "$type": "dimension",
+      "$value": "808px"
+    },
+    "10200": {
+      "$type": "dimension",
+      "$value": "816px"
+    },
+    "10300": {
+      "$type": "dimension",
+      "$value": "824px"
+    },
+    "10400": {
+      "$type": "dimension",
+      "$value": "832px"
+    },
+    "10500": {
+      "$type": "dimension",
+      "$value": "840px"
+    },
+    "10600": {
+      "$type": "dimension",
+      "$value": "848px"
+    },
+    "10700": {
+      "$type": "dimension",
+      "$value": "856px"
+    },
+    "10800": {
+      "$type": "dimension",
+      "$value": "864px"
+    },
+    "10900": {
+      "$type": "dimension",
+      "$value": "872px"
+    },
+    "11000": {
+      "$type": "dimension",
+      "$value": "880px"
+    },
+    "11100": {
+      "$type": "dimension",
+      "$value": "888px"
+    },
+    "11200": {
+      "$type": "dimension",
+      "$value": "896px"
+    },
+    "11300": {
+      "$type": "dimension",
+      "$value": "904px"
+    },
+    "11400": {
+      "$type": "dimension",
+      "$value": "912px"
+    },
+    "11500": {
+      "$type": "dimension",
+      "$value": "920px"
+    },
+    "11600": {
+      "$type": "dimension",
+      "$value": "928px"
+    },
+    "11700": {
+      "$type": "dimension",
+      "$value": "936px"
+    },
+    "11800": {
+      "$type": "dimension",
+      "$value": "944px"
+    },
+    "11900": {
+      "$type": "dimension",
+      "$value": "952px"
+    },
+    "12000": {
+      "$type": "dimension",
+      "$value": "960px"
+    },
+    "12100": {
+      "$type": "dimension",
+      "$value": "968px"
+    },
+    "12200": {
+      "$type": "dimension",
+      "$value": "976px"
+    },
+    "12300": {
+      "$type": "dimension",
+      "$value": "984px"
+    },
+    "12400": {
+      "$type": "dimension",
+      "$value": "992px"
+    },
+    "12500": {
+      "$type": "dimension",
+      "$value": "1000px"
+    },
+    "12600": {
+      "$type": "dimension",
+      "$value": "1008px"
+    },
+    "12700": {
+      "$type": "dimension",
+      "$value": "1016px"
+    },
+    "12800": {
+      "$type": "dimension",
+      "$value": "1024px"
+    },
+    "12900": {
+      "$type": "dimension",
+      "$value": "1032px"
+    },
+    "13000": {
+      "$type": "dimension",
+      "$value": "1040px"
+    },
+    "13100": {
+      "$type": "dimension",
+      "$value": "1048px"
+    },
+    "13200": {
+      "$type": "dimension",
+      "$value": "1056px"
+    },
+    "13300": {
+      "$type": "dimension",
+      "$value": "1064px"
+    },
+    "13400": {
+      "$type": "dimension",
+      "$value": "1072px"
+    },
+    "13500": {
+      "$type": "dimension",
+      "$value": "1080px"
+    },
+    "13600": {
+      "$type": "dimension",
+      "$value": "1088px"
+    },
+    "13700": {
+      "$type": "dimension",
+      "$value": "1096px"
+    },
+    "13800": {
+      "$type": "dimension",
+      "$value": "1104px"
+    },
+    "13900": {
+      "$type": "dimension",
+      "$value": "1112px"
+    },
+    "14000": {
+      "$type": "dimension",
+      "$value": "1120px"
+    },
+    "14100": {
+      "$type": "dimension",
+      "$value": "1128px"
+    },
+    "14200": {
+      "$type": "dimension",
+      "$value": "1136px"
+    },
+    "14300": {
+      "$type": "dimension",
+      "$value": "1144px"
+    },
+    "14400": {
+      "$type": "dimension",
+      "$value": "1152px"
+    },
+    "14500": {
+      "$type": "dimension",
+      "$value": "1160px"
+    },
+    "14600": {
+      "$type": "dimension",
+      "$value": "1168px"
+    },
+    "14700": {
+      "$type": "dimension",
+      "$value": "1176px"
+    },
+    "14800": {
+      "$type": "dimension",
+      "$value": "1184px"
+    },
+    "14900": {
+      "$type": "dimension",
+      "$value": "1192px"
+    },
+    "15000": {
+      "$type": "dimension",
+      "$value": "1200px"
+    },
+    "15100": {
+      "$type": "dimension",
+      "$value": "1208px"
+    },
+    "15200": {
+      "$type": "dimension",
+      "$value": "1216px"
+    },
+    "15300": {
+      "$type": "dimension",
+      "$value": "1224px"
+    },
+    "15400": {
+      "$type": "dimension",
+      "$value": "1232px"
+    },
+    "15500": {
+      "$type": "dimension",
+      "$value": "1240px"
+    },
+    "15600": {
+      "$type": "dimension",
+      "$value": "1248px"
+    },
+    "15700": {
+      "$type": "dimension",
+      "$value": "1256px"
+    },
+    "15800": {
+      "$type": "dimension",
+      "$value": "1264px"
+    },
+    "15900": {
+      "$type": "dimension",
+      "$value": "1272px"
+    },
+    "16000": {
+      "$type": "dimension",
+      "$value": "1280px"
+    },
+    "16100": {
+      "$type": "dimension",
+      "$value": "1288px"
+    },
+    "16200": {
+      "$type": "dimension",
+      "$value": "1296px"
+    },
+    "16300": {
+      "$type": "dimension",
+      "$value": "1304px"
+    },
+    "16400": {
+      "$type": "dimension",
+      "$value": "1312px"
+    },
+    "16500": {
+      "$type": "dimension",
+      "$value": "1320px"
+    },
+    "16600": {
+      "$type": "dimension",
+      "$value": "1328px"
+    },
+    "16700": {
+      "$type": "dimension",
+      "$value": "1336px"
+    },
+    "16800": {
+      "$type": "dimension",
+      "$value": "1344px"
+    },
+    "16900": {
+      "$type": "dimension",
+      "$value": "1352px"
+    },
+    "17000": {
+      "$type": "dimension",
+      "$value": "1360px"
+    },
+    "17100": {
+      "$type": "dimension",
+      "$value": "1368px"
+    },
+    "17200": {
+      "$type": "dimension",
+      "$value": "1376px"
+    },
+    "17300": {
+      "$type": "dimension",
+      "$value": "1384px"
+    },
+    "17400": {
+      "$type": "dimension",
+      "$value": "1392px"
+    },
+    "17500": {
+      "$type": "dimension",
+      "$value": "1400px"
+    },
+    "17600": {
+      "$type": "dimension",
+      "$value": "1408px"
+    },
+    "17700": {
+      "$type": "dimension",
+      "$value": "1416px"
+    },
+    "17800": {
+      "$type": "dimension",
+      "$value": "1424px"
+    },
+    "17900": {
+      "$type": "dimension",
+      "$value": "1432px"
+    },
+    "18000": {
+      "$type": "dimension",
+      "$value": "1440px"
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "9999px"
+    }
+  }
+}

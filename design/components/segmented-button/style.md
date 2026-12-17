@@ -39,8 +39,8 @@ No tiene hover ni disabled.
 
 | Estado | Fondo | Texto e icono | Sombra |
 |---|---|---|---|
-| No seleccionado (`selected=false`) | Ninguno (se ve el fondo del contenedor) | `color/text-icon/secondary` | — |
-| Seleccionado (`selected=true`) | `color/background/page` | `color/text-icon/base` | Effect style `elevation/1` |
+| No seleccionado (`selected=false`) | Ninguno (se ve el fondo del contenedor) | `color/foreground/secondary` | — |
+| Seleccionado (`selected=true`) | `color/background/page` | `color/foreground/base` | Effect style `elevation/1` |
 
 Foco: no está definido en Figma (ver accessibility.md).
 
@@ -61,10 +61,10 @@ Foco: no está definido en Figma (ver accessibility.md).
 | Item seleccionado | Fondo | `color/background/page` |
 | Item seleccionado | Sombra | `elevation/1` (variables `effects/shadow/color/subtle`, `effects/shadow/blur/2`, `effects/shadow/offset/2`) |
 | `icon` | Tamaño | `dimension/size-7` |
-| `icon` | Color | Hereda el del texto: `color/text-icon/secondary` / `color/text-icon/base` |
+| `icon` | Color | Hereda el del texto: `color/foreground/secondary` / `color/foreground/base` |
 | `label` | Tipografía | Text style `body/sm/semibold` |
-| `label` | Color (no seleccionado) | `color/text-icon/secondary` |
-| `label` | Color (seleccionado) | `color/text-icon/base` |
+| `label` | Color (no seleccionado) | `color/foreground/secondary` |
+| `label` | Color (seleccionado) | `color/foreground/base` |
 
 ## Motion y animaciones
 

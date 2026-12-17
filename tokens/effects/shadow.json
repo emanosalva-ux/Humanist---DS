@@ -1,0 +1,76 @@
+{
+  "effects": {
+    "shadow": {
+      "blur": {
+        "2": {
+          "$type": "dimension",
+          "$value": "2px"
+        },
+        "8": {
+          "$type": "dimension",
+          "$value": "8px"
+        },
+        "16": {
+          "$type": "dimension",
+          "$value": "16px"
+        },
+        "32": {
+          "$type": "dimension",
+          "$value": "32px"
+        },
+        "48": {
+          "$type": "dimension",
+          "$value": "48px"
+        }
+      },
+      "spread": {
+        "2": {
+          "$type": "dimension",
+          "$value": "2px"
+        },
+        "-2": {
+          "$type": "dimension",
+          "$value": "-2px"
+        },
+        "-4": {
+          "$type": "dimension",
+          "$value": "-4px"
+        },
+        "-8": {
+          "$type": "dimension",
+          "$value": "-8px"
+        }
+      },
+      "offset": {
+        "2": {
+          "$type": "dimension",
+          "$value": "2px"
+        },
+        "4": {
+          "$type": "dimension",
+          "$value": "4px"
+        },
+        "8": {
+          "$type": "dimension",
+          "$value": "8px"
+        },
+        "12": {
+          "$type": "dimension",
+          "$value": "12px"
+        },
+        "24": {
+          "$type": "dimension",
+          "$value": "24px"
+        },
+        "-4": {
+          "$type": "dimension",
+          "$value": "-4px"
+        },
+        "-16": {
+          "$type": "dimension",
+          "$value": "-16px"
+        }
+      }
+    }
+  }
+}

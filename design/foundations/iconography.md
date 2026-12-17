@@ -10,13 +10,13 @@ Los iconos son de **[Lucide](https://lucide.dev)** (repositorio: [github.com/luc
 ## Reglas de uso
 
 - **Trazo:** todos los iconos usan el grosor `icon/base`.
-- **Color:** iconos y textos comparten tokens (`color/text-icon/*`). Un icono junto a un texto usa el mismo token que el texto, salvo que el componente indique otro.
+- **Color:** iconos y textos comparten tokens (`color/foreground/*`). Un icono junto a un texto usa el mismo token que el texto, salvo que el componente indique otro.
 - **Tamaño:** se fija con `dimension/size-N`. El más habitual es `dimension/size-6` (16px); en algunos componentes se usa `dimension/size-7` (20px).
 - En los componentes, los iconos intercambiables se exponen con una propiedad de intercambio de instancia, normalmente junto a un booleano `show…` (ver [naming.md](naming.md)).
 
 ## Tokens relacionados
 
-Variables de Figma: colecciones `border` (`icon/base`), `color` (`color/text-icon/*`) y `dimension`. Pendiente de exportar a `tokens/`.
+Variables de Figma: colecciones `border` (`icon/base`), `color` (`color/foreground/*`) y `dimension`. Exportadas en `tokens/` (`shape/border.json` → `border.icon.base`, `color/`, `size/dimension.json`).
 
 ## Do / Don't
 

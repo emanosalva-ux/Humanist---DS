@@ -28,7 +28,7 @@ Referencia en Figma: frame `Frame 37` (node `803:22404`), instancia `Sidebar`.
 
 ## Tokens relacionados
 
-Colección `motion` (un solo modo, `Default`). Las variables no tienen ámbito (scope) en Figma porque no se aplican a capas; se usan en prototipos y en código (`var(--motion-duration-level-4)`).
+Colección `motion` (un solo modo, `Default`). Las variables no tienen ámbito (scope) en Figma porque no se aplican a capas; se usan en prototipos y en código (`var(--hs-motion-duration-level-4)`; las curvas también como clases `ease-enter` y `ease-exit`).
 
 | Token | Valor | Uso |
 |---|---|---|
@@ -42,6 +42,6 @@ Colección `motion` (un solo modo, `Default`). Las variables no tienen ámbito (
 
 Las curvas se guardan como texto (`string`): Figma no tiene un tipo de variable para curvas.
 
-Pendiente de exportar a `tokens/`.
+Exportadas en `tokens/motion/motion.json`.
 
 ## Do / Don't

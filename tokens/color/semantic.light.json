@@ -194,7 +194,7 @@
         "$value": "{color.neutral.75}"
       }
     },
-    "text-icon": {
+    "foreground": {
       "heading": {
         "$type": "color",
         "$value": "{color.neutral.900}"
