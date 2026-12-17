@@ -1,0 +1,13 @@
+{/* Página propia (no se genera desde un .md): la tabla se construye leyendo tokens/ con TokenRelations. */}
+import { Meta } from '@storybook/addon-docs/blocks';
+import { TokenRelations } from '../blocks/TokenRelations.jsx';
+
+<Meta title="Tokens/Relaciones entre tokens" />
+
+# Relaciones entre tokens
+
+De qué está hecho cada token: su cadena de referencias hasta el valor final (token → primitivo → valor). En los grupos con dos modos se ven lado a lado; las filas marcadas a la izquierda son las que cambian. Busca un primitivo (por ejemplo `neutral.50` o `scale.100`) para ver qué tokens lo usan.
+
+Se lee de los JSON de `tokens/` cada vez que se abre la página, así que siempre está al día. Para la clase de Tailwind y la variable CSS de cada token, ver [Mapeo a Tailwind](?path=/docs/tokens-mapeo-a-tailwind--docs).
+
+<TokenRelations />
