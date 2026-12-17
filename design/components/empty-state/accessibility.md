@@ -2,7 +2,6 @@
 name: Empty State
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=87-53
 storybook:
 last_synced: 2026-12-11
 sync: pending-code

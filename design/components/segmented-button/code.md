@@ -2,7 +2,6 @@
 name: Segmented Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=73-32
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -31,11 +30,11 @@ sync: pending-code
 | `icon` | icono | iconos del sistema | `folder-closed` | Icono (depende de `showIcon`) |
 | `selected` | `boolean` | `true`, `false` | `false` | Si el item está seleccionado |
 
-No hay estados de interacción en Figma: el item solo tiene la variante `selected`.
+No hay estados de interacción en Paper: el item solo tiene la variante `selected`.
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Segmented Button` | `SegmentedButton` |
 | `Segmented Button Item` | `SegmentedButtonItem` (interno) |
@@ -74,7 +73,7 @@ No hay estados de interacción en Figma: el item solo tiene la variante `selecte
 <!-- Responsive, texto largo, truncado, carga, errores -->
 
 - Ancho: el contenedor abraza su contenido (hug) y cada segmento se ajusta a su texto e icono. No existe opción de ancho igual para todos.
-- Texto largo: no se trunca; el item crece con su etiqueta (en Figma el truncado está desactivado).
+- Texto largo: no se trunca; el item crece con su etiqueta (en Paper el truncado está desactivado).
 - Roving tabindex y navegación con flechas (ver accessibility.md).
 - Foco visible: anillo del componente Focus Ring con `:focus-visible` (ver `design/foundations/accessibility.md`).
 
@@ -86,7 +85,6 @@ No hay estados de interacción en Figma: el item solo tiene la variante `selecte
 
 ## Referencias
 
-<!-- Ruta del código, story de Storybook, frame de Figma -->
+<!-- Ruta del código y story de Storybook -->
 
-- Figma: contenedor `73:32`, item `73:31`.
 - Código y Storybook: pendientes.

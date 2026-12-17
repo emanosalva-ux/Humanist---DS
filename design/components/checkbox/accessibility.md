@@ -2,7 +2,6 @@
 name: Checkbox
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=108-20
 storybook:
 last_synced: 2026-12-16
 sync: pending-code
@@ -37,7 +36,7 @@ Las casillas deshabilitadas se saltan.
 - Opción deshabilitada: `disabled` nativo o `aria-disabled="true"`.
 - El icono `check` / `minus` es decorativo (`aria-hidden="true"`): el estado lo comunica `checked` o `aria-checked`.
 - El icono `info` necesita nombre accesible si es interactivo; si es decorativo, `aria-hidden="true"`.
-- Error de validación: el grupo no tiene estado de error en Figma. Si se añade, usar `aria-invalid="true"` y enlazar el texto de ayuda con `aria-describedby`, como en Radio Button.
+- Error de validación: el grupo no tiene estado de error en Paper. Si se añade, usar `aria-invalid="true"` y enlazar el texto de ayuda con `aria-describedby`, como en Radio Button.
 
 ## Contraste y tamaño
 

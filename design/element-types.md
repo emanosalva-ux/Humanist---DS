@@ -24,7 +24,7 @@ Responde en orden; el primer "sí" indica el tipo.
 
 Entra en `design/components/` si cumple **todas**:
 
-- Es un componente público de la librería de Figma (no empieza por `_` ni por `.`).
+- Es un componente público de la librería de Paper (no empieza por `_` ni por `.`).
 - Tiene API propia: propiedades, variantes o estados que se documentan.
 - Se usa, o se va a usar, en más de una pantalla o funcionalidad.
 - Tiene (o tendrá) equivalente 1:1 en código.
@@ -47,7 +47,7 @@ Ejemplo: el menú contextual de registros usa `Contextual Menu`, pero las reglas
 
 #### Patterns de contenido (`Content/…`)
 
-Cada uno es un tipo de página (listado, detalle, dashboard, formulario…) que se inserta en el slot `content area` de un template. En Figma viven en la página `🧩 Patterns` como la familia `Content/`; en código, `Content/List` → `<ContentList>`.
+Cada uno es un tipo de página (listado, detalle, dashboard, formulario…) que se inserta en el slot `content area` de un template. Forman la familia `Content/`; en código, `Content/List` → `<ContentList>`.
 
 - Definen la disposición de los bloques, el ancho de contenido y los estados de la página (vacío, carga, error).
 - Indican en qué templates se pueden usar (por ejemplo, `Content/Form` solo va en `UI Shell/Focus`).
@@ -73,13 +73,13 @@ Entra en `design/templates/` si:
 - Envuelve a las páginas y no cambia de una pantalla a otra salvo por su configuración (sidebar expandido o colapsado, ancho de contenido…).
 - Define la navegación global, las barras fijas y el área de contenido donde se insertan los patterns.
 
-Normalmente hay pocos templates. En Humanist: `UI Shell/App`, `UI Shell/Focus` y `UI Shell/Settings`, documentados juntos en `design/templates/ui-shell/`. En Figma viven en la página `🖥️ UI Shell`.
+Normalmente hay pocos templates. En Humanist: `UI Shell/App`, `UI Shell/Focus` y `UI Shell/Settings`, documentados juntos en `design/templates/ui-shell/`.
 
 ## Qué no entra en `design/`
 
-- Pantallas concretas de una épica: van en los archivos de diseño (ver [figma-projects.md](figma-projects.md)).
+- Pantallas concretas de una épica: van en los archivos de diseño (ver [paper-projects.md](paper-projects.md)).
 - Componentes de un solo uso, salvo que se decida incorporarlos al sistema. Esa decisión se registra en `design/decisions/`.
-- Páginas de trabajo de Figma (`.DS`, `.Sandbox`) y elementos que empiezan por `.`.
+- Páginas de trabajo de Paper (`.DS`, `.Sandbox`) y elementos que empiezan por `.`.
 
 ## Antes de crear un elemento nuevo
 

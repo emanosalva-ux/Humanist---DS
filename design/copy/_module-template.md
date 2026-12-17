@@ -3,7 +3,7 @@
 Copy por pantalla del módulo. Reglas de escritura: [content.md](../foundations/content.md). Cómo se lee este archivo: [README](README.md).
 
 Historias de usuario: <IDs o enlace a Eywa>
-Figma: <enlace>
+Paper: <enlace>
 
 ## <Nombre de la pantalla>
 

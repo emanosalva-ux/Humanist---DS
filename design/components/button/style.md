@@ -2,7 +2,6 @@
 name: Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=45-313
 storybook:
 last_synced: 2026-12-02
 sync: pending-code
@@ -91,5 +90,4 @@ Sin animaciones definidas: el cambio a `hover` es inmediato.
 
 ## Referencias
 
-- Figma: Button `45:313`, Icon Button `45:458`, Split Button `45:506`.
 - `design/foundations/color.md`, `typography.md`, `shape.md`, `spacing.md`.

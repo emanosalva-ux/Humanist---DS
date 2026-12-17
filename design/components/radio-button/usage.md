@@ -2,7 +2,6 @@
 name: Radio Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=150-72
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -16,7 +15,7 @@ Permite elegir **una sola opción** dentro de un grupo de opciones excluyentes. 
 
 El componente se compone de tres piezas:
 
-| Pieza | Nombre actual en Figma | Rol |
+| Pieza | Nombre actual en Paper | Rol |
 |---|---|---|
 | Grupo | `Radio Button Group` | Componente que se usa en los diseños: etiqueta, opciones y mensaje de error |
 | Opción | `Radio Button Item` | Una opción (control + texto). Solo se coloca dentro del slot `items` del grupo |
@@ -67,5 +66,4 @@ El componente se compone de tres piezas:
 
 ## Referencias
 
-- Figma: página `🔗 Radio Button` (node `150:31`); grupo `150:72`, opción `150:45`, control `150:38`.
 - Documentación anterior: `DS - HUMANIST/components/radio-button.md`.

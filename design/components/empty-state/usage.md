@@ -2,7 +2,6 @@
 name: Empty State
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=87-53
 storybook:
 last_synced: 2026-12-11
 sync: pending-code
@@ -64,7 +63,3 @@ Estático: no tiene hover, foco ni estados propios. El botón tiene los estados 
 
 - [Table](../table/usage.md): lo usa en `empty` (sin acción) y en `no-results` (con "Limpiar filtros"), siempre con `background=false`.
 - [Button](../button/usage.md): la acción.
-
-## Referencias
-
-- Figma: página `🔗 Empty State` (node `87:20`), component set `87:53`.

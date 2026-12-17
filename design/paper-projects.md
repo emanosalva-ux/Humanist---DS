@@ -1,17 +1,19 @@
-# Estructura de proyectos en Figma
+# Estructura de proyectos en Paper
 
-Guía para diseñadores, desarrolladores y agentes de IA sobre cómo están organizados los proyectos en Figma, para saber navegarlos e interpretarlos.
+Guía para diseñadores, desarrolladores y agentes de IA sobre cómo están organizados los proyectos en Paper, para saber navegarlos e interpretarlos.
+
+Proyecto: https://app.paper.design/files/01MA2AWSY6C5P7DVYDMMKQEB3V
 
 ## 1. Carpeta del proyecto
 
-Cada proyecto tiene una carpeta en Figma con el **nombre del proyecto y su versión**.
+Cada proyecto tiene una carpeta en Paper con el **nombre del proyecto y su versión**.
 
 ## 2. Tipos de archivo
 
 | Tipo | Formato del nombre | Ejemplo | Contenido |
 |---|---|---|---|
 | Diseño | `Nombre proyecto - EP-00 - Nombre Épica` | `HIS - EP-02 - Parametrización` | Pantallas de una épica. Un archivo por épica |
-| Sistema de diseño | `Nombre - DS` | `Humanist - DS` | Tokens, estilos y componentes |
+| Sistema de diseño | `Nombre - DS` | `Humanist - DS` | Componentes y tokens importados de `build/tokens/paper-tokens.json` |
 | Docs / spec | `Doc / Nombre` | — | Documentación y especificaciones |
 
 La carpeta siempre incluye un **archivo de plantilla** (`HIS - EP-00 - Nombre Épica (PLANTILLA)`), base para crear un archivo de diseño nuevo.
@@ -42,7 +44,7 @@ Orden de la plantilla:
 
 - **Separación entre pantallas:** siempre 200px.
 - **Flujo:** la pantalla consecuente va a la **derecha** de la anterior.
-- **Sin frames contenedores:** las pantallas, menús, toasts y notas son hijos directos de la sección o de la página; no se encierran en frames de agrupación.
+- **Sin contenedores de agrupación:** las pantallas, menús, toasts y notas son artboards propios de la página; no se encierran en otros contenedores.
 - **Secciones:** el flujo principal va en su propia sección; los **estados de error** en otra; los **demás estados** en otra aparte.
 - **Menús contextuales** de tablas o tarjetas: se arman aparte y se ubican **a un lado de la primera pantalla** a la que pertenecen.
   - Va **solo** (la pieza del menú, sin duplicar la pantalla con el menú abierto).

@@ -2,7 +2,6 @@
 name: Pagination
 type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=142-31
 storybook:
 last_synced: 2026-11-30
 sync: pending-code     # up-to-date | pending-docs | pending-code

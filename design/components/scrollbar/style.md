@@ -2,7 +2,6 @@
 name: ScrollBar
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=152-49
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -14,7 +13,7 @@ sync: pending-code
 
 Auto layout en el eje de la orientación. Grosor `dimension/size-5`, separación entre partes `space/level-1`.
 
-| Capa (Figma) | Descripción | Medida |
+| Capa (Paper) | Descripción | Medida |
 |---|---|---|
 | `arrow-start` (arriba o izquierda) / `arrow-end` (abajo o derecha) | Flecha con un `triangle` dentro | `dimension/size-5` × `dimension/size-5` |
 | `track` | Ocupa el espacio entre las flechas. Sin relleno | Llena el largo disponible |
@@ -46,7 +45,7 @@ No hay estado `disabled`: si no hay desbordamiento, la barra no se muestra.
 | `triangle` | Relleno | `color/background/action/secondary-small-event` |
 | `thumb` | Grosor | `dimension/size-4` |
 | `thumb` | Radio | `border/radius/full` |
-| `thumb` | Largo mínimo (`minHeight` en vertical, `minWidth` en horizontal; ambos vinculados en Figma) | `dimension/size-8` |
+| `thumb` | Largo mínimo (`minHeight` en vertical, `minWidth` en horizontal; ambos vinculados en Paper) | `dimension/size-8` |
 | `thumb` | Relleno `default` | `color/background/action/secondary-small` |
 | `thumb` | Relleno `hover` | `color/background/action/secondary-small-event` |
 | Flechas (comportamiento) | Paso de desplazamiento | `dimension/size-9` |
@@ -59,7 +58,3 @@ Sin definir. Pendiente decidir si la aparición/desaparición de la barra y el c
 
 - Desktop: este componente.
 - Mobile: barra nativa del sistema.
-
-## Referencias
-
-- Figma: component set `152:49`.

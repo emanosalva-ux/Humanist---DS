@@ -2,7 +2,6 @@
 name: Avatar
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=55-30
 storybook:
 last_synced: 2026-12-01
 sync: pending-code
@@ -14,7 +13,7 @@ sync: pending-code
 
 Representa a una persona con sus iniciales dentro de un círculo de color. Ayuda a reconocer de un vistazo quién es el responsable, el autor o el participante de algo.
 
-| Pieza | Nombre en Figma | Rol |
+| Pieza | Nombre en Paper | Rol |
 |---|---|---|
 | Avatar | `Avatar` | Una persona |
 | Grupo | `Avatar Group` | Varias personas, superpuestas en una fila |
@@ -64,5 +63,4 @@ Representa a una persona con sus iniciales dentro de un círculo de color. Ayuda
 
 ## Referencias
 
-- Figma: página `🔗 Avatar` (node `55:20`); avatar `55:30`, grupo `137:24`.
 - `design/foundations/color.md` (colores de acento).

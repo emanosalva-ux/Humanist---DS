@@ -2,7 +2,6 @@
 name: Pagination
 type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=142-31
 storybook:
 last_synced: 2026-11-30
 sync: pending-code     # up-to-date | pending-docs | pending-code
@@ -33,9 +32,9 @@ Componente `PaginationItem` (se exporta para poder insertarlo en el slot `pages`
 | `selected` | boolean | `true`, `false` | `false` | Página actual. |
 | `number` | number | — | 1 | Número de página. |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | Componente `Pagination` | `<Pagination>` |
 | Componente `Pagination Item` (publicado, va en el slot `pages`) | `PaginationItem` |
@@ -94,6 +93,5 @@ Componente `PaginationItem` (se exporta para poder insertarlo en el slot `pages`
 
 ## Referencias
 
-- Figma: `Pagination` node `142:31`, `Pagination Item` node `142:30`, página `🔗 Pagination` node `142:20`.
 - Código y Storybook: pendientes.
-- Menú de `page-size`: componente `Dropdown Menu` (node `121:205`, página `🔗 Input Field`) con `showSearch=false` y un `Contextual Menu/Item` por opción en el slot `options`.
+- Menú de `page-size`: componente `Dropdown Menu` (de `Input Field`) con `showSearch=false` y un `Contextual Menu/Item` por opción en el slot `options`.

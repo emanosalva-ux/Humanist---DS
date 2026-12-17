@@ -2,7 +2,6 @@
 name: Contextual Menu
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=112-79
 storybook:
 last_synced: 2026-12-11
 sync: pending-code
@@ -12,7 +11,7 @@ sync: pending-code
 
 ## Propósito
 
-Lista flotante de acciones que se abre desde un botón (por ejemplo, el `ellipsis` de una fila) y se aplica al elemento sobre el que se abrió. Esta carpeta documenta la página `🔗 Contextual Menu` de Figma: `Contextual Menu` (el contenedor) y `Contextual Menu Item` (cada fila del menú).
+Lista flotante de acciones que se abre desde un botón (por ejemplo, el `ellipsis` de una fila) y se aplica al elemento sobre el que se abrió. Esta carpeta documenta `Contextual Menu` (el contenedor) y `Contextual Menu Item` (cada fila del menú).
 
 ## Cuándo usar / Cuándo no usar
 
@@ -45,7 +44,7 @@ Lista flotante de acciones que se abre desde un botón (por ejemplo, el `ellipsi
 ## Contenido y microcopy
 
 - **Label:** verbo en infinitivo + objeto si hace falta ("Exportar", "Ir al registro de seguridad"). Sin puntuación final.
-- **Opciones de dos estados** (activar / desactivar): el label cambia según el estado actual del registro y muestra solo la acción posible. En Figma el ejemplo muestra "Activar / Desactivar" como texto de diseño.
+- **Opciones de dos estados** (activar / desactivar): el label cambia según el estado actual del registro y muestra solo la acción posible. En Paper el ejemplo muestra "Activar / Desactivar" como texto de diseño.
 - **Hotkey:** atajo en texto, alineado a la derecha. Formato y registro en [Hotkeys](../../foundations/hotkeys.md).
 
 Los textos de cada pantalla van en `design/copy/`.
@@ -58,7 +57,7 @@ En una `Table`, la columna de acciones (`_Table Cell` con `type=actions`) funcio
 - **Detalle** también es un botón de la columna (icono `eye`).
 - El menú se abre con el botón `ellipsis` (`options`).
 - **O el botón, o las tres opciones:** la columna muestra el botón (`showButton`) o muestra las otras tres (`showDetail`, `showEdit`, `showOptions`), nunca ambos.
-- **Set de opciones más repetido** (referencia en HIS EP-02, página `↳ Motivos de negación`, node `4099:19194`):
+- **Set de opciones más repetido** (referencia en HIS EP-02, Motivos de negación):
 
 | # | Elemento | Notas |
 |---|---|---|
@@ -80,7 +79,3 @@ Cada tabla puede variar su set de opciones según el módulo; el contenido concr
 
 - [Table](../table/usage.md): la columna de acciones lo abre desde el `Icon Button` `ellipsis` de [Button](../button/usage.md).
 - [Divider](../divider/usage.md): el `separator` incluye un `Divider` horizontal `sm`.
-
-## Referencias
-
-- Figma: página `🔗 Contextual Menu` (node `112:21`); `Contextual Menu` `112:79`, `Contextual Menu Item` `112:77`. En HIS EP-02, instancia `4099:19194`.

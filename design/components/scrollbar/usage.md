@@ -2,7 +2,6 @@
 name: ScrollBar
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=152-49
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -52,7 +51,3 @@ No tiene texto.
 ## Relación con otros elementos
 
 Se usa dentro de tablas, menús y paneles. No tiene dependencias de otros componentes.
-
-## Referencias
-
-- Figma: página `🔗 ScrollBar` (node `152:20`), component set `152:49`.

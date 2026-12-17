@@ -13,7 +13,7 @@ Las sombras se construyen con piezas (variables) que se combinan en **effect sty
 
 ### Variables: `effects/shadow/<propiedad>/<valor>`
 
-- **Propiedad**: `blur`, `spread`, `offset` o `color`. Se usa `offset` (como en Figma y CSS) tanto para el eje X como para el Y.
+- **Propiedad**: `blur`, `spread`, `offset` o `color`. Se usa `offset` (como en CSS) tanto para el eje X como para el Y.
 - **Valor**: en `blur`, `spread` y `offset`, el nombre es el valor en px, incluidos los negativos (`offset/-16`). Ves el valor sin abrir la variable, y los valores nuevos se añaden sin reordenar nada.
 - **Color**: por intensidad, `subtle` < `default` < `strong`, y por rol (`focus`).
 
@@ -64,7 +64,7 @@ La elevación también se expresa con el fondo: `color/background/page` y `surfa
 
 ## Tokens relacionados
 
-Variables de Figma: colección `effects` (`effects/shadow/*`). Effect styles: `elevation/*`, `focus/*`. Exportadas en `tokens/effects/` (`shadow.json`, `elevation.json`); clases `shadow-elevation-<nivel>` y `shadow-focus-ring`.
+Fuente: `tokens/effects/` (`shadow.json`, `elevation.json`); clases `shadow-elevation-<nivel>` y `shadow-focus-ring`. En Paper se importan desde `build/tokens/paper-tokens.json`.
 
 ## Do / Don't
 

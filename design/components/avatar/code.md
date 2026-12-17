@@ -2,7 +2,6 @@
 name: Avatar
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=55-30
 storybook:
 last_synced: 2026-12-01
 sync: pending-code
@@ -31,9 +30,9 @@ Se exportan `Avatar` y `AvatarGroup`.
 | `children` | node | Solo `Avatar` | — | Avatares (slot `avatars`) |
 | `label` | string | — | — | Nombre accesible de la lista |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Avatar` | `Avatar` |
 | `Avatar Group` | `AvatarGroup` |
@@ -74,5 +73,4 @@ Ninguno. Si el avatar es interactivo, el evento es del botón o enlace que lo en
 
 ## Referencias
 
-- Figma: avatar `55:30`, grupo `137:24` (página `55:20`).
 - Código y Storybook: pendientes.

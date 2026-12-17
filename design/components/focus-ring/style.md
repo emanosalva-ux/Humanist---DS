@@ -2,7 +2,6 @@
 name: Focus Ring
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=824-2860
 storybook:
 last_synced: 2026-12-16
 sync: pending-code
@@ -53,7 +52,3 @@ Sin animaciones: el anillo aparece y desaparece sin transición.
 ## Responsive
 
 El anillo se estira con el contenido en cualquier ancho. No cambia con el tamaño de pantalla.
-
-## Referencias
-
-- Figma: `Focus Ring` `824:2893`; variantes `radius=4` `824:2861`, `radius=8` `824:2869`, `radius=12` `824:2877`, `radius=16` `824:2885`, `radius=20` `1013:42`, `radius=full` `1013:50`.

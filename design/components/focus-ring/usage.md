@@ -2,7 +2,6 @@
 name: Focus Ring
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=824-2860
 storybook:
 last_synced: 2026-12-16
 sync: pending-code
@@ -24,7 +23,7 @@ En el sistema, **los componentes no dibujan su propio estado de foco**: en dise�
 
 **No usar** cuando:
 - El elemento no es interactivo (un texto, un `Avatar` suelto, un `Badge` sin `x`).
-- El componente ya tiene su propio estado `focus` en Figma: `Search`, `_Input Field Control`, `_Field Dropdown` y `_Text Area Field`. Los elementos interactivos con foco propio no usan Focus Ring; se muestra su variante `state=focus`.
+- El componente ya tiene su propio estado `focus` en Paper: `Search`, `_Input Field Control`, `_Field Dropdown` y `_Text Area Field`. Los elementos interactivos con foco propio no usan Focus Ring; se muestra su variante `state=focus`.
 - Se quiere marcar una selección, un hover o un elemento activo: el foco solo indica dónde está el teclado.
 
 ## Casos de uso
@@ -75,7 +74,3 @@ Elementos que admite `content` (valores preferidos del intercambio de instancia)
 - **Filtros:** `Filter Button`.
 
 La regla general de foco visible está en [design/foundations/accessibility.md](../../foundations/accessibility.md#2-foco-visible).
-
-## Referencias
-
-- Figma: página `🔗 Focus Ring` (`824:2860`); `Focus Ring` `824:2893`.

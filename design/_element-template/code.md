@@ -2,7 +2,6 @@
 name: <Nombre del elemento>
 type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
-figma:
 storybook:
 last_synced:
 sync: up-to-date       # up-to-date | pending-docs | pending-code
@@ -15,9 +14,9 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 | Prop | Tipo | Valores | Por defecto | Descripción |
 |---|---|---|---|---|
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 
 ## Eventos
@@ -36,4 +35,4 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 
 ## Referencias
 
-<!-- Ruta del código, story de Storybook, frame de Figma -->
+<!-- Ruta del código y story de Storybook -->

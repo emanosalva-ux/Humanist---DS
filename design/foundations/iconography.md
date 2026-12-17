@@ -16,7 +16,7 @@ Los iconos son de **[Lucide](https://lucide.dev)** (repositorio: [github.com/luc
 
 ## Tokens relacionados
 
-Variables de Figma: colecciones `border` (`icon/base`), `color` (`color/foreground/*`) y `dimension`. Exportadas en `tokens/` (`shape/border.json` → `border.icon.base`, `color/`, `size/dimension.json`).
+Fuente: `tokens/` (`shape/border.json` → `border.icon.base`, `color/`, `size/dimension.json`). En Paper se importan desde `build/tokens/paper-tokens.json`.
 
 ## Do / Don't
 

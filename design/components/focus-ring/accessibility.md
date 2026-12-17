@@ -2,7 +2,6 @@
 name: Focus Ring
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=824-2860
 storybook:
 last_synced: 2026-12-16
 sync: pending-code

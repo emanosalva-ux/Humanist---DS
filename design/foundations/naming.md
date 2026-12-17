@@ -1,11 +1,11 @@
 # Nomenclatura
 
-Convención de nombres del design system Humanist en Figma y en código. Regla principal: **el nombre en Figma es el mismo que en código.**
+Convención de nombres del design system Humanist en Paper y en código. Regla principal: **el nombre en Paper es el mismo que en código.**
 
-## 1. Páginas de Figma
+## 1. Páginas de Paper
 
 - En inglés, con mayúscula inicial en cada palabra: `🔗 Notification Menu`, `👋 Welcome`, `🎨 Foundations`.
-- Secciones separadas con `---`. El orden de las páginas lo decide el equipo de diseño según cómo trabaja en Figma y no tiene que coincidir con la estructura de `design/`. Por ejemplo, `🧩 Patterns` y `🖥️ UI Shell` van antes que los componentes.
+- Secciones separadas con `---`. El orden de las páginas lo decide el equipo de diseño según cómo trabaja en Paper y no tiene que coincidir con la estructura de `design/`. Por ejemplo, `🧩 Patterns` y `🖥️ UI Shell` van antes que los componentes.
 - Páginas de trabajo o documentación interna empiezan por punto: `.DS`, `.Sandbox`.
 
 ## 2. Componentes
@@ -19,7 +19,7 @@ Convención de nombres del design system Humanist en Figma y en código. Regla p
 
 - El tipo (componente, pattern, template) lo indica la página y la documentación, **no** un prefijo en el nombre. No se usan `CMP/`, `UDL/`, etc.
 - **Excepción:** las piezas que se insertan en un slot desde otros archivos (por ejemplo `Pagination Item`, `Radio Button Item`, `Segmented Button Item`) no llevan `_`, porque tienen que seguir publicadas para poder usarse.
-- Las piezas internas empiezan por `_` para que Figma no las publique en la librería. Se documentan en la anatomía (`style.md`) del componente al que pertenecen.
+- Las piezas internas empiezan por `_` para que Paper no las publique en la librería. Se documentan en la anatomía (`style.md`) del componente al que pertenecen.
 - Cada nombre es único en toda la librería. Nada de nombres genéricos (`Row`, `Field`) sin contexto.
 - En código: todos los segmentos unidos en PascalCase, sin espacios ni barras (`Icon Button` → `IconButton`, `Card/KPI Status` → `CardKpiStatus`).
 
@@ -92,7 +92,7 @@ Formato general: `categoría/propiedad/rol/variante`.
 - El resto de variables conserva sus nombres actuales por ahora.
 - Las variables solo se renombran. No se eliminan, y crear una nueva requiere aprobación.
 
-## 6. Cambios en Figma: cómo aplicarlos
+## 6. Cambios en Paper: cómo aplicarlos
 
 1. Renombrar componentes, propiedades y variables no rompe las instancias.
 2. Separar una propiedad en varias (por ejemplo `state`) obliga a rehacer variantes. Después hay que revisar las instancias en los archivos que usan la librería y dejarlas como estaban.

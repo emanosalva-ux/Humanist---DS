@@ -2,7 +2,6 @@
 name: Badge
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=57-131
 storybook:
 last_synced: 2026-12-01
 sync: pending-code
@@ -33,9 +32,9 @@ Se exportan `Badge` y `BadgeFilter`.
 | `icon` | icono | Lucide | `list-filter` | Icono izquierdo |
 | `onRemove` | función | — | — | Quita el filtro |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Badge` | `Badge` |
 | `Badge Filter` | `BadgeFilter` |
@@ -48,7 +47,7 @@ Se exportan `Badge` y `BadgeFilter`.
 | Badge Filter · `showIconLeft` + `↳ iconLeft` | `icon` |
 | Badge Filter · `showIconRight` + `↳ iconRight` | `onRemove` |
 
-En Figma los iconos vienen visibles por defecto; en código, por defecto no hay iconos.
+En Paper los iconos vienen visibles por defecto; en código, por defecto no hay iconos.
 
 ## Eventos
 
@@ -83,10 +82,9 @@ En Figma los iconos vienen visibles por defecto; en código, por defecto no hay 
 
 ## Casos límite
 
-- Texto muy largo: no se trunca en Figma; evitarlo con el contenido.
+- Texto muy largo: no se trunca en Paper; evitarlo con el contenido.
 - `color` con `type="outline"`: error de tipos.
 
 ## Referencias
 
-- Figma: badge `57:131`, filtro `273:5025` (página `57:20`).
 - Código y Storybook: pendientes.

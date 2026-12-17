@@ -1,55 +1,53 @@
 {
-  "border": {
-    "radius": {
-      "xsm": {
-        "$type": "dimension",
-        "$value": "{scale.50}"
-      },
-      "sm": {
-        "$type": "dimension",
-        "$value": "{scale.100}"
-      },
-      "md": {
-        "$type": "dimension",
-        "$value": "{scale.150}"
-      },
-      "lg": {
-        "$type": "dimension",
-        "$value": "{scale.200}"
-      },
-      "xlg": {
-        "$type": "dimension",
-        "$value": "{scale.250}"
-      },
-      "full": {
-        "$type": "dimension",
-        "$value": "{scale.full}"
-      }
+  "rounded": {
+    "xsm": {
+      "$type": "dimension",
+      "$value": "{scale.50}"
     },
-    "width": {
-      "sm": {
-        "$type": "dimension",
-        "$value": "{scale.0}"
-      },
-      "md": {
-        "$type": "dimension",
-        "$value": "{scale.25}"
-      },
-      "lg": {
-        "$type": "dimension",
-        "$value": "{scale.50}"
-      },
-      "xlg": {
-        "$type": "dimension",
-        "$value": "{scale.100}"
-      }
+    "sm": {
+      "$type": "dimension",
+      "$value": "{scale.100}"
     },
+    "md": {
+      "$type": "dimension",
+      "$value": "{scale.150}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{scale.200}"
+    },
+    "xlg": {
+      "$type": "dimension",
+      "$value": "{scale.250}"
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "{scale.full}"
+    }
+  },
+  "border-width": {
+    "sm": {
+      "$type": "dimension",
+      "$value": "{scale.0}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{scale.25}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{scale.50}"
+    },
+    "xlg": {
+      "$type": "dimension",
+      "$value": "{scale.100}"
+    }
+  },
+  "stroke-width": {
     "icon": {
-      "base": {
-        "$type": "dimension",
-        "$value": "1.5px",
-        "$description": "Grosor del trazo de los iconos."
-      }
+      "$type": "dimension",
+      "$value": "1.5px",
+      "$description": "Grosor del trazo de los iconos."
     }
   }
 }

@@ -2,7 +2,6 @@
 name: Pagination
 type: component        # component | pattern | template
 status: draft          # draft | beta | stable | deprecated
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=142-31
 storybook:
 last_synced: 2026-11-30
 sync: pending-code     # up-to-date | pending-docs | pending-code
@@ -12,7 +11,7 @@ sync: pending-code     # up-to-date | pending-docs | pending-code
 
 ## Anatomía
 
-Contenedor horizontal con las partes repartidas a los extremos (`space-between`) y centradas en vertical. En Figma tiene un ancho fijo de 840 px de muestra; en uso ocupa el ancho de la tabla o listado.
+Contenedor horizontal con las partes repartidas a los extremos (`space-between`) y centradas en vertical. En Paper tiene un ancho fijo de 840 px de muestra; en uso ocupa el ancho de la tabla o listado.
 
 | Parte (capa) | Contenido |
 |---|---|
@@ -23,7 +22,7 @@ Contenedor horizontal con las partes repartidas a los extremos (`space-between`)
 | `pages` (slot) | Instancias `item` del componente `Pagination Item`. |
 | `next` | Instancia de `Button` (type=tertiary, size=md), "Siguiente", icono derecho (chevron derecha). |
 
-**Pieza `Pagination Item`** (node `142:30`, publicada porque se inserta en el slot `pages`): cuadrado centrado con una capa `number` (texto) o una capa `icon` (instancia del icono `ellipsis`).
+**Pieza `Pagination Item`** (publicada porque se inserta en el slot `pages`): cuadrado centrado con una capa `number` (texto) o una capa `icon` (instancia del icono `ellipsis`).
 
 ## Variantes
 
@@ -49,7 +48,7 @@ Combinaciones existentes: `page`·`default`·`false`, `page`·`hover`·`false`, 
 | `page` · `default` · `selected=true` | `color/background/action/primary-small-event` | `color/foreground/action/primary-event` |
 | `ellipsis` · `default` | sin fondo | icono `ellipsis` |
 
-No existen en Figma: `pressed` y `disabled` del item. El foco no es un estado del item: se dibuja con el componente **Focus Ring** (ver `design/foundations/accessibility.md`). Los estados de `previous`, `next` y `page-size` (incluido `disabled`) son los del `Button`.
+No existen en Paper: `pressed` y `disabled` del item. El foco no es un estado del item: se dibuja con el componente **Focus Ring** (ver `design/foundations/accessibility.md`). Los estados de `previous`, `next` y `page-size` (incluido `disabled`) son los del `Button`.
 
 ## Tokens
 
@@ -76,5 +75,4 @@ Por debajo de `screen-md` se oculta el `summary` (y con él el selector `page-si
 
 ## Referencias
 
-- Figma: `Pagination` node `142:31`; `Pagination Item` node `142:30`.
 - `design/foundations/spacing.md`, `typography.md`, `color.md`, `shape.md`.

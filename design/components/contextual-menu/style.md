@@ -2,7 +2,6 @@
 name: Contextual Menu
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=112-79
 storybook:
 last_synced: 2026-12-11
 sync: pending-code
@@ -12,7 +11,7 @@ sync: pending-code
 
 ## Anatomía
 
-### Contextual Menu (`112:79`)
+### Contextual Menu
 
 Contenedor vertical de ancho fijo `dimension/size-37` (240 px) y alto ajustado al contenido.
 
@@ -22,7 +21,7 @@ Contenedor vertical de ancho fijo `dimension/size-37` (240 px) y alto ajustado a
 | Raíz | Sombra | Dos sombras: `color/subtle` (blur `blur/2`, offset `offset/2`) y `color/default` (blur `blur/16`, spread `spread/-4`, offset `offset/8`) |
 | `options` (slot) | Lista de `Contextual Menu Item`. Gap `space/level-1` | — |
 
-### Contextual Menu Item (`112:77`)
+### Contextual Menu Item
 
 Fila horizontal, 240 px de ancho en la variante, alto ajustado. Hijos: `icon left`, `label`, `hotkey`, `icon right`.
 
@@ -94,7 +93,3 @@ Sin definir. Pendiente decidir si la apertura y el cierre del menú llevan trans
 ## Responsive
 
 Ancho fijo de 240 px. El comportamiento en móvil (por ejemplo, como hoja inferior) está pendiente.
-
-## Referencias
-
-- Figma: `Contextual Menu` `112:79`, `Contextual Menu Item` `112:77` (página `112:21`).

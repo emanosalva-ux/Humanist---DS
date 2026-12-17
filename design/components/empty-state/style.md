@@ -2,7 +2,6 @@
 name: Empty State
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=87-53
 storybook:
 last_synced: 2026-12-11
 sync: pending-code
@@ -14,7 +13,7 @@ sync: pending-code
 
 Auto layout vertical, centrado en ambos ejes, ancho fijo y alto ajustado al contenido (ancho de referencia 820 px).
 
-| Capa (Figma) | Descripción | Tokens |
+| Capa (Paper) | Descripción | Tokens |
 |---|---|---|
 | Contenedor | Padding 40 px · gap 24 px | `space/level-9` · `space/level-6` |
 | `texts` | Agrupa título y descripción. Gap 8 px | `space/level-2` |
@@ -22,7 +21,7 @@ Auto layout vertical, centrado en ambos ejes, ancho fijo y alto ajustado al cont
 | `description` | Descripción | Estilo `body/sm/regular` · `color/foreground/caption-1` |
 | `action` | Instancia de `Button` `primary` `lg` | Ver [Button](../button/style.md). Visible con `showAction` |
 
-El set no incluye ilustración (ver «Por confirmar» en [Código](code.md#por-confirmar-en-figma)).
+El set no incluye ilustración (ver «Por confirmar» en [Código](code.md#por-confirmar-en-paper)).
 
 ## Variantes
 
@@ -66,7 +65,3 @@ Sin animaciones.
 ## Responsive
 
 La tipografía cambia por modo (Desktop o Mobile) con las variables de `typography/*`. El ancho se adapta al contenedor. El comportamiento por breakpoint (padding, tamaño del botón) está pendiente.
-
-## Referencias
-
-- Figma: component set `87:53` (página `87:20`).

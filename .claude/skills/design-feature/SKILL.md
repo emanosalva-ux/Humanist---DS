@@ -1,7 +1,7 @@
 ---
 name: design-feature
-description: Diseña una funcionalidad de principio a fin encadenando los agentes ux-architect, ds-architect y figma-designer, con pausas para que el usuario apruebe cada paso. Se ejecuta con /design-feature <funcionalidad o historia de Eywa> [url del archivo de Figma de destino].
-argument-hint: "<funcionalidad o historia de Eywa> [url de Figma]"
+description: Diseña una funcionalidad de principio a fin encadenando los agentes ux-architect, ds-architect y paper-designer, con pausas para que el usuario apruebe cada paso. Se ejecuta con /design-feature <funcionalidad o historia de Eywa> [url del archivo de Paper de destino].
+argument-hint: "<funcionalidad o historia de Eywa> [url de Paper]"
 disable-model-invocation: true
 metadata:
   author: "practicanteux (GreenApps)"
@@ -28,8 +28,8 @@ Tú lanzas los agentes en orden y le pasas a cada uno lo que hizo el anterior.
 - Si el argumento no deja claro qué funcionalidad diseñar, pregunta antes de empezar.
 - **Comprueba el tamaño.** Si es un cambio pequeño (un ajuste en una pantalla existente, un texto, un estado más, un componente que ya existe en otro sitio), no encadenes los agentes: propón al usuario hacerlo directamente en la conversación y espera su respuesta. Sigue con este flujo solo si lo pide o si son pantallas o flujos nuevos.
 - **Salta lo que ya existe.** Si ya hay especificación UX en `docs/ux/`, no lances `ux-architect`: muéstrala en la pausa 1. Si no falta nada del sistema, sáltate el paso 2.
-- Identifica el archivo de Figma de destino. Si no viene en el argumento, pregúntalo antes del paso 3. Puede ser cualquier archivo que use la librería; la librería Humanist no se modifica en este paso.
-- Comprueba que el MCP de Figma está disponible. Si no lo está, pide al usuario que lo autorice con `/mcp`.
+- Identifica el archivo de Paper de destino. Si no viene en el argumento, usa el proyecto de Paper del design system (https://app.paper.design/files/01MA2AWSY6C5P7DVYDMMKQEB3V) o pregúntalo antes del paso 3. Puede ser cualquier archivo que use la librería; la librería Humanist no se modifica en este paso.
+- Comprueba que el MCP de Paper está disponible. Si no lo está, pide al usuario que lo autorice con `/mcp`.
 
 ## 1. UX: `ux-architect`
 
@@ -52,30 +52,30 @@ Pregunta si aprueba la especificación. Si pide cambios, retoma el mismo `ux-arc
 
 Si la especificación no necesita nada nuevo del sistema, sáltate este paso y dilo.
 
-1. **Propuesta.** Lanza `ds-architect` con la especificación aprobada y la lista de lo que falta. Pídele **solo la propuesta**: reutilizar, ampliar o crear, con el antes y el después de cada cambio en documentación, tokens y librería de Figma. No debe aplicar nada.
+1. **Propuesta.** Lanza `ds-architect` con la especificación aprobada y la lista de lo que falta. Pídele **solo la propuesta**: reutilizar, ampliar o crear, con el antes y el después de cada cambio en documentación, tokens y librería de Paper. No debe aplicar nada.
 
 ⏸ **Pausa 2.** Muestra la propuesta. El usuario puede aprobar todo, una parte o nada.
 
 2. **Aplicación.** Si aprobó algo, retoma el mismo `ds-architect` con `SendMessage` y la lista exacta de cambios aprobados para que los aplique. Lo que no se aprobó queda como hueco anotado para el diseño.
 
-## 3. Diseño en Figma: `figma-designer`
+## 3. Diseño en Paper: `paper-designer`
 
-Lanza `figma-designer` con:
+Lanza `paper-designer` con:
 
 - la especificación aprobada;
 - los cambios aplicados por `ds-architect` y los huecos pendientes;
-- el archivo de Figma de destino;
+- el archivo de Paper de destino;
 - la lista de archivos que debe leer: las foundations visuales que afectan y la doc de los componentes que usará la especificación.
 
-Debe diseñar todas las pantallas **solo en su estado normal, más el toast de éxito** de las acciones que lo tengan; el resto de estados (vacío, carga, error, sin resultados, permisos, validaciones) no se dibujan: se documentan en `design/copy/`. Incluye en su lista de archivos `design/copy/README.md` y `design/figma-projects.md`. Menús contextuales a un lado de su pantalla (una vez por sección, sin variantes), una sola pantalla con toast, y una nota con la referencia al repositorio en cada página de Figma. Usará componentes y variables del sistema, siguiendo `design/foundations/naming.md`. Antes de entregar, debe pasar `design:accessibility-review` y `design:design-critique`.
+Debe diseñar todas las pantallas **solo en su estado normal, más el toast de éxito** de las acciones que lo tengan; el resto de estados (vacío, carga, error, sin resultados, permisos, validaciones) no se dibujan: se documentan en `design/copy/`. Incluye en su lista de archivos `design/copy/README.md` y `design/paper-projects.md`. Menús contextuales a un lado de su pantalla (una vez por sección, sin variantes), una sola pantalla con toast, y una nota con la referencia al repositorio en cada página de Paper. Usará componentes y variables del sistema, siguiendo `design/foundations/naming.md`. Antes de entregar, debe pasar `design:accessibility-review` y `design:design-critique`.
 
 ⏸ **Pausa 3.** Muestra:
 
-- los enlaces a los frames;
+- las páginas y artboards creados;
 - el resultado de la revisión de accesibilidad y de la crítica;
 - los huecos detectados.
 
-Pregunta si aprueba el diseño. Si pide cambios, retoma el mismo `figma-designer` con `SendMessage` y sus comentarios.
+Pregunta si aprueba el diseño. Si pide cambios, retoma el mismo `paper-designer` con `SendMessage` y sus comentarios.
 
 ## 4. Cierre
 
@@ -83,7 +83,7 @@ Resume:
 
 - la especificación (ruta del archivo);
 - los cambios en el sistema de diseño;
-- los enlaces a Figma;
+- las páginas de Paper creadas y el enlace al archivo;
 - los huecos pendientes;
 - las notas para `storybook-dev`.
 
@@ -102,4 +102,4 @@ git push -u origin HEAD -o merge_request.create -o merge_request.target=<base> -
 
 Nunca hagas push directamente a `main` ni a `<base>`.
 
-La implementación en código no forma parte de este comando. Se hace después con `/sync-figma` y `storybook-dev`.
+La implementación en código no forma parte de este comando. Se hace después con `storybook-dev`.

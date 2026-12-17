@@ -2,7 +2,6 @@
 name: Table Criteria
 type: pattern
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=212-430
 storybook:
 last_synced: 2026-12-02
 sync: pending-docs
@@ -12,7 +11,7 @@ sync: pending-docs
 
 ## Anatomía
 
-`_Table Criteria` (node `212:430`): auto layout vertical, gap `space/level-2` (8 px), padding superior 16 px e inferior 4 px (vinculados a variables), sin padding lateral. Alto ajustado al contenido; ancho fijo, el de la tabla.
+`_Table Criteria`: auto layout vertical, gap `space/level-2` (8 px), padding superior 16 px e inferior 4 px (vinculados a variables), sin padding lateral. Alto ajustado al contenido; ancho fijo, el de la tabla.
 
 Dentro, una fila horizontal con gap `space/level-2`, en este orden:
 
@@ -24,7 +23,7 @@ Dentro, una fila horizontal con gap `space/level-2`, en este orden:
 | 4 | `clear` | `Button` `type=tertiary`, `size=sm`, sin iconos, label "Limpiar todo" | `showClear` (por defecto `true`) |
 | 5 | `ScrollBar` | `ScrollBar` `orientation=horizontal`, para cuando los chips no caben | `showScroll` (por defecto `false`) |
 
-En `Table Toolbar` (node `212:405`), dentro del grupo `tools` (gap `space/level-1`):
+En `Table Toolbar`, dentro del grupo `tools` (gap `space/level-1`):
 
 | Capa | Qué es | Visible |
 |---|---|---|
@@ -50,7 +49,7 @@ Los estados de interacción de cada pieza son los de `Badge Filter` y `Button`.
 | Parte | Propiedad | Token |
 |---|---|---|
 | Contenedor | Gap | `space/level-2` |
-| Contenedor | Padding superior / inferior | 16 px / 4 px (vinculados en Figma) |
+| Contenedor | Padding superior / inferior | 16 px / 4 px (vinculados en Paper) |
 | Fila de chips | Gap | `space/level-2` |
 | Divisor | Color / grosor | `color/border/base` · `border/width/sm` |
 | Chips | — | Ver [Badge Filter](../../components/badge/style.md#tokens) |
@@ -58,7 +57,7 @@ Los estados de interacción de cada pieza son los de `Badge Filter` y `Button`.
 
 ## Motion y animaciones
 
-Sin animaciones en Figma. Los chips aparecen y desaparecen sin transición.
+Sin animaciones en Paper. Los chips aparecen y desaparecen sin transición.
 
 ## Responsive
 
@@ -66,5 +65,4 @@ La fila no hace salto de línea: si los chips no caben, se desplaza en horizonta
 
 ## Referencias
 
-- Figma: `_Table Criteria` `212:430`, `Table Toolbar` `212:405`, `Table` `669:4424`, `Badge Filter` `273:5025`.
 - Pendiente de decidir: el `sort chip` lleva la `x` visible, pero siempre hay un orden. Opciones: ocultarla, o que quitar el orden vuelva al orden por defecto.

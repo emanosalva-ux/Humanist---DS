@@ -1,0 +1,27 @@
+{
+  "screen-mobile": {
+    "$type": "dimension",
+    "$value": "402px",
+    "$description": "Ancho de referencia de Mobile. Extremo inferior: no genera variante; por debajo de screen-tablet se usa max-screen-tablet:."
+  },
+  "screen-tablet": {
+    "$type": "dimension",
+    "$value": "820px",
+    "$description": "Breakpoint. screen-tablet: desde 820 px; max-screen-tablet: por debajo (Mobile)."
+  },
+  "screen-small": {
+    "$type": "dimension",
+    "$value": "1280px",
+    "$description": "Breakpoint. screen-small: desde 1280 px; max-screen-small: por debajo (Tablet y Mobile)."
+  },
+  "screen-standard": {
+    "$type": "dimension",
+    "$value": "1440px",
+    "$description": "Ancho de diseño base (desktop-first). screen-standard: desde 1440 px; max-screen-standard: por debajo."
+  },
+  "screen-large": {
+    "$type": "dimension",
+    "$value": "1920px",
+    "$description": "Breakpoint. screen-large: desde 1920 px."
+  }
+}
