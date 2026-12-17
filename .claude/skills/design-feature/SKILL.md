@@ -89,13 +89,17 @@ Resume:
 
 Si hay archivos nuevos o modificados en el repositorio, **pide autorización** antes de hacer commit. Con su autorización, súbelos en una rama nueva con un merge request:
 
+Parte de la rama base que indica `CLAUDE.md` (sección «Rama base»), `<base>` abajo:
+
 ```
+git switch <base>
+git pull --ff-only
 git switch -c diseno/<funcionalidad>
 git add <archivos>
 git commit -m "Diseño: <funcionalidad>"
-git push -u origin HEAD -o merge_request.create -o merge_request.target=main -o "merge_request.title=Diseño: <funcionalidad>"
+git push -u origin HEAD -o merge_request.create -o merge_request.target=<base> -o "merge_request.title=Diseño: <funcionalidad>"
 ```
 
-Nunca hagas push directamente a `main`.
+Nunca hagas push directamente a `main` ni a `<base>`.
 
 La implementación en código no forma parte de este comando. Se hace después con `/sync-figma` y `storybook-dev`.
