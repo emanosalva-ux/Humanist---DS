@@ -71,7 +71,7 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 - [ ] `design/foundations/typography.md`: sigue citando las variables `typography/*` y la «colección `breakpoints`» con términos de Figma; pasarlas a los primitivos `--hs-font-*` y a `screen-*`.
 - [ ] Importar en Paper `build/tokens/paper-tokens.json` con `/sync-paper` y retirar los tokens con el esquema anterior (pendiente de aviso).
 - [ ] Paper: crear componentes de texto y de superficie (`Text/H1`, `Surface/Elevation 2`…) que lleven los tokens correctos, para no armar a mano los estilos de texto (4 tokens) ni las sombras (pendiente de aviso).
-- [ ] Publicar la primera versión del paquete `@greenapps-group/ds-humanist` (token de GitLab con permiso `api`; pasos en `tokens/README.md`).
+- [ ] Publicar la primera versión del paquete `@emanosalva-ux/ds-humanist` en GitHub Packages (token de GitHub con permiso `write:packages`; pasos en `tokens/README.md`).
 - [ ] En la app: lint de clases (`eslint-plugin-better-tailwindcss`) que prohíba clases desconocidas y valores arbitrarios (`p-[13px]`, `p-px`, `duration-200`): el tema no puede impedirlos.
 - [ ] `--*: initial` retira `animate-spin`, `font-mono` y `blur-*`. Añadirlos como tokens cuando un componente los necesite (p. ej., la carga de Table).
 
@@ -79,8 +79,14 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 
 - [ ] Empezar los componentes en React (a la espera de aviso). Antes, decidir TypeScript: Storybook avisa de que TypeScript 7 no trae la API que usa para leer las props; hay que añadir `typescript@^6`.
 - [ ] Cargar `build/tokens/theme.css` (Tailwind 4) en el preview cuando haya componentes.
-- [ ] Comprobar la primera publicación de Storybook en GitLab Pages (Deploy › Pages: dirección y quién tiene acceso) y rellenar `storybook:` en los metadatos de cada elemento con su enlace.
+- [ ] Activar GitHub Pages en el repositorio (Settings › Pages › Source: GitHub Actions; con el repositorio privado hace falta GitHub Pro o una organización de pago), comprobar la primera publicación y rellenar `storybook:` en los metadatos de cada elemento con su enlace.
 - [ ] Decidir si `design/copy/` y `docs/ux/` (documentación de producto, no del sistema) entran en Storybook. Hoy quedan fuera, igual que `_element-template/`.
+
+### Migración a GitHub
+
+- [ ] En GitHub (Settings › General), poner `v2` como rama por defecto: hoy es `main`, y los pull requests y el clon apuntarían ahí.
+- [ ] Notas de Paper que enlazan a archivos en GitLab: cambiar el enlace a GitHub (`design/paper-projects.md` §5).
+- [ ] Si el recordatorio de los lunes u otra rutina en la nube usa el repositorio de GitLab, cambiarla al de GitHub.
 
 ### Paper sustituye a Figma
 
@@ -170,6 +176,7 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 
 ## Resuelto
 
+- 2026-12-17 · El repositorio pasa de GitLab a GitHub (`emanosalva-ux/Humanist---DS`, privado) con `main`, `v2` y `v1.0.0`; GitLab queda como estaba, sin más cambios. Storybook se publica con GitHub Actions, el paquete npm va a GitHub Packages y las skills, el agente `paper-designer` y la documentación hablan de pull requests y enlazan a GitHub.
 - 2026-12-17 · Puntos débiles del tema de tokens corregidos: fuente por defecto (Manrope con respaldo), duración y curva por defecto de `transition`, sombras con color precalculado (sin `color-mix`), sin `static` (el CSS solo lleva lo usado), Dark según el sistema, validación de referencias, `npm run tokens:check` y revisión de contraste. Escalas por valor y recortadas, `text-default`, `text-h1`/`text-h2` y retirado el peso 900. Cerrados: nombres antiguos en `design/` (migrados), cómo recibe la app `theme.css` (paquete npm en GitLab).
 - 2026-12-17 · Paper sustituye a Figma: retirados `/sync-figma` y `figma-reader`; `figma-designer` pasa a `paper-designer`. Agentes, skills, `DESIGN.md`, `CLAUDE.md` y la documentación hablan de Paper y enlazan su proyecto. Cerrados «Figma deja de ser fuente de verdad» y la revisión de `/sync-figma` y `/design-feature`.
 - 2026-12-17 · Tokens reestructurados con los grupos de Tailwind 4: el repositorio pasa a ser la única fuente de verdad, Paper sustituye a Figma y Style Dictionary se reemplaza por `tokens/build.mjs`. Cerrados por quedar sin efecto: peso de `heading/.XXL` (estilos con punto retirados), nombres con espacio de Figma, comando de importación desde Figma y avisos de `npm audit` de Style Dictionary.

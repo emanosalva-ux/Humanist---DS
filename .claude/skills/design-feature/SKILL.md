@@ -42,7 +42,7 @@ Lanza `ux-architect` con la funcionalidad. Debe:
 ⏸ **Pausa 1.** Muestra al usuario:
 
 - las historias consideradas;
-- los flujos y las pantallas, **con sus diagramas**: copia en el mensaje los bloques Mermaid de «Flujos de usuario» tal cual, uno por flujo, y enlaza el archivo en la sección del flujo (ruta clicable `docs/ux/<funcionalidad>.md:<línea>`). Si el archivo ya está en `main`, añade además la URL de GitLab con el ancla `#flujos-de-usuario`, donde GitLab dibuja los diagramas. No dibujes whiteboard salvo que el usuario lo pida;
+- los flujos y las pantallas, **con sus diagramas**: copia en el mensaje los bloques Mermaid de «Flujos de usuario» tal cual, uno por flujo, y enlaza el archivo en la sección del flujo (ruta clicable `docs/ux/<funcionalidad>.md:<línea>`). Si el archivo ya está en `main`, añade además la URL de GitHub (`https://github.com/emanosalva-ux/Humanist---DS/blob/main/docs/ux/<funcionalidad>.md#flujos-de-usuario`), donde GitHub dibuja los diagramas. No dibujes whiteboard salvo que el usuario lo pida;
 - los supuestos y las preguntas abiertas;
 - la lista de lo que falta en el sistema.
 
@@ -87,7 +87,7 @@ Resume:
 - los huecos pendientes;
 - las notas para `storybook-dev`.
 
-Si hay archivos nuevos o modificados en el repositorio, **pide autorización** antes de hacer commit. Con su autorización, súbelos en una rama nueva con un merge request:
+Si hay archivos nuevos o modificados en el repositorio, **pide autorización** antes de hacer commit. Con su autorización, súbelos en una rama nueva con un pull request:
 
 Parte de la rama base que indica `CLAUDE.md` (sección «Rama base»), `<base>` abajo:
 
@@ -97,8 +97,10 @@ git pull --ff-only
 git switch -c diseno/<funcionalidad>
 git add <archivos>
 git commit -m "Diseño: <funcionalidad>"
-git push -u origin HEAD -o merge_request.create -o merge_request.target=<base> -o "merge_request.title=Diseño: <funcionalidad>"
+git push -u origin HEAD
 ```
+
+Devuelve el enlace para abrir el pull request hacia `<base>`, con el título «Diseño: <funcionalidad>»: `https://github.com/emanosalva-ux/Humanist---DS/compare/<base>...diseno/<funcionalidad>?expand=1`.
 
 Nunca hagas push directamente a `main` ni a `<base>`.
 

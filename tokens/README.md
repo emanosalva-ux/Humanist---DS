@@ -65,7 +65,7 @@ npm run tokens:check
 
 ```css
 @import "tailwindcss";
-@import "@greenapps-group/ds-humanist/theme.css";
+@import "@emanosalva-ux/ds-humanist/theme.css";
 ```
 
 Impórtalo sin `layer(...)`: los bloques `:root` tienen que quedar fuera de capas.
@@ -106,13 +106,13 @@ Tailwind genera siempre los valores arbitrarios (`p-[13px]`, `bg-[#fff]`) y algu
 
 ## Distribución
 
-El tema se publica como paquete npm `@greenapps-group/ds-humanist` en el registro de paquetes del proyecto de GitLab. Solo incluye `build/tokens/`.
+El tema se publica como paquete npm `@emanosalva-ux/ds-humanist` en GitHub Packages, ligado al repositorio. GitHub exige que el ámbito del paquete (`@emanosalva-ux`) sea el dueño del repositorio. Solo incluye `build/tokens/`.
 
-- **Publicar** (cuando se etiqueta una versión): sube `version` en `package.json` y ejecuta `npm publish`. `prepublishOnly` ejecuta `tokens:check` antes. Hace falta un token de GitLab con permiso `api` en `~/.npmrc`:
+- **Publicar** (cuando se etiqueta una versión): sube `version` en `package.json` y ejecuta `npm publish`. `prepublishOnly` ejecuta `tokens:check` antes. Hace falta un token clásico de GitHub con permiso `write:packages` en `~/.npmrc`:
   ```
-  //gitlab.com/api/v4/projects/greenapps-group%2Fds-humanist/packages/npm/:_authToken=<token>
+  //npm.pkg.github.com/:_authToken=<token>
   ```
-- **Instalar en la app:** en su `.npmrc`, `@greenapps-group:registry=https://gitlab.com/api/v4/projects/greenapps-group%2Fds-humanist/packages/npm/` (y el mismo `_authToken` si el proyecto es privado). Después, `npm install @greenapps-group/ds-humanist` e importa `@greenapps-group/ds-humanist/theme.css`.
+- **Instalar en la app:** en su `.npmrc`, `@emanosalva-ux:registry=https://npm.pkg.github.com` y un `_authToken` con permiso `read:packages` (el repositorio es privado). Después, `npm install @emanosalva-ux/ds-humanist` e importa `@emanosalva-ux/ds-humanist/theme.css`.
 
 ## Paper
 
