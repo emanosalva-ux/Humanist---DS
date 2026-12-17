@@ -38,7 +38,7 @@ sync: pending-code
 
 ## Estados
 
-Sin estados: el avatar no es interactivo. Si lo envuelve un elemento interactivo, el foco se dibuja con el componente **Focus Ring** (variante `radius=16` o la más cercana al círculo; ver `design/foundations/accessibility.md`).
+Sin estados: el avatar no es interactivo. Si lo envuelve un elemento interactivo, el foco se dibuja con el componente **Focus Ring** (variante `radius=full`; ver [Focus Ring](../focus-ring/usage.md)).
 
 ## Tokens
 
@@ -48,11 +48,11 @@ Sin estados: el avatar no es interactivo. Si lo envuelve un elemento interactivo
 | Contenedor | Radio | `border/radius/full` |
 | Contenedor | Fondo | `color/background/accent/<color>-solid` |
 | `initials` | Estilo | `body/xsm/bold` |
-| `initials` | Color | `color/text-icon/accent/on-<color>` |
+| `initials` | Color | `color/foreground/accent/on-<color>` |
 | Avatar del grupo | Borde | `color/border/on-color` · `border/width/md` |
 | Grupo · `avatars` | Superposición | −12 px (excepción documentada en `design/foundations/spacing.md`) |
 
-`<color>` es el valor de la propiedad `color`: por ejemplo, `color=green` usa `color/background/accent/green-solid` y `color/text-icon/accent/on-green`.
+`<color>` es el valor de la propiedad `color`: por ejemplo, `color=green` usa `color/background/accent/green-solid` y `color/foreground/accent/on-green`.
 
 ## Motion y animaciones
 

@@ -1,0 +1,333 @@
+{
+  "text": {
+    "heading": {
+      "xxl": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.family}",
+          "fontWeight": "{typography.weight.bold}",
+          "fontSize": "{typography.size.5xlg}",
+          "lineHeight": "{typography.line-height.5xlg}",
+          "letterSpacing": "-0.01em"
+        },
+        "$extensions": {
+          "co.humanist.figma": {
+            "name": "heading/.XXL"
+          }
+        }
+      },
+      "xl": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.family}",
+          "fontWeight": "{typography.weight.extrabold}",
+          "fontSize": "{typography.size.4xlg}",
+          "lineHeight": "{typography.line-height.4xlg}",
+          "letterSpacing": "-0.008em"
+        },
+        "$extensions": {
+          "co.humanist.figma": {
+            "name": "heading/.XL"
+          }
+        }
+      },
+      "lg": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.family}",
+          "fontWeight": "{typography.weight.bold}",
+          "fontSize": "{typography.size.3xlg}",
+          "lineHeight": "{typography.line-height.3xlg}",
+          "letterSpacing": "-0.007em"
+        },
+        "$extensions": {
+          "co.humanist.figma": {
+            "name": "heading/.LG"
+          }
+        }
+      },
+      "h1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.family}",
+          "fontWeight": "{typography.weight.bold}",
+          "fontSize": "{typography.size.xlg}",
+          "lineHeight": "{typography.line-height.xlg}",
+          "letterSpacing": "-0.0063em"
+        },
+        "$extensions": {
+          "co.humanist.figma": {
+            "name": "heading/H1"
+          }
+        }
+      },
+      "h2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.family}",
+          "fontWeight": "{typography.weight.bold}",
+          "fontSize": "{typography.size.lg}",
+          "lineHeight": "{typography.line-height.lg}",
+          "letterSpacing": "-0.0052em"
+        },
+        "$extensions": {
+          "co.humanist.figma": {
+            "name": "heading/H2"
+          }
+        }
+      }
+    },
+    "body": {
+      "lg": {
+        "regular": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.regular}",
+            "fontSize": "{typography.size.lg}",
+            "lineHeight": "{typography.line-height.lg}",
+            "letterSpacing": "-0.0004em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/lg/regular",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 4}"
+            }
+          }
+        },
+        "semibold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.semibold}",
+            "fontSize": "{typography.size.lg}",
+            "lineHeight": "{typography.line-height.lg}",
+            "letterSpacing": "-0.0004em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/lg/semibold",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 4}"
+            }
+          }
+        },
+        "bold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.bold}",
+            "fontSize": "{typography.size.lg}",
+            "lineHeight": "{typography.line-height.lg}",
+            "letterSpacing": "-0.0004em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/lg/bold",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 4}"
+            }
+          }
+        }
+      },
+      "md": {
+        "regular": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.regular}",
+            "fontSize": "{typography.size.md}",
+            "lineHeight": "{typography.line-height.md}",
+            "letterSpacing": "0.007em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/md/regular",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 3}"
+            }
+          }
+        },
+        "semibold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.semibold}",
+            "fontSize": "{typography.size.md}",
+            "lineHeight": "{typography.line-height.md}",
+            "letterSpacing": "0.007em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/md/semibold",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 3}"
+            }
+          }
+        },
+        "semibold-underline": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.semibold}",
+            "fontSize": "{typography.size.md}",
+            "lineHeight": "{typography.line-height.md}",
+            "letterSpacing": "0.007em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/md/semibold Underline",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 3}",
+              "textDecoration": "underline"
+            }
+          }
+        },
+        "bold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.bold}",
+            "fontSize": "{typography.size.md}",
+            "lineHeight": "{typography.line-height.md}",
+            "letterSpacing": "0.007em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/md/bold",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 3}"
+            }
+          }
+        }
+      },
+      "sm": {
+        "regular": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.regular}",
+            "fontSize": "{typography.size.sm}",
+            "lineHeight": "{typography.line-height.sm}",
+            "letterSpacing": "0.0155em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/sm/regular",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 2}"
+            }
+          }
+        },
+        "medium": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.medium}",
+            "fontSize": "{typography.size.sm}",
+            "lineHeight": "{typography.line-height.sm}",
+            "letterSpacing": "0.0155em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/sm/medium",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 2}"
+            }
+          }
+        },
+        "medium-underline": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.medium}",
+            "fontSize": "{typography.size.sm}",
+            "lineHeight": "{typography.line-height.sm}",
+            "letterSpacing": "0.0155em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/sm/Medium Underline",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 2}",
+              "textDecoration": "underline"
+            }
+          }
+        },
+        "semibold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.semibold}",
+            "fontSize": "{typography.size.sm}",
+            "lineHeight": "{typography.line-height.sm}",
+            "letterSpacing": "0.0155em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/sm/semibold",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 2}"
+            }
+          }
+        },
+        "bold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.bold}",
+            "fontSize": "{typography.size.sm}",
+            "lineHeight": "{typography.line-height.sm}",
+            "letterSpacing": "0.0155em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/sm/bold",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 2}"
+            }
+          }
+        }
+      },
+      "xsm": {
+        "medium": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.medium}",
+            "fontSize": "{typography.size.xsm}",
+            "lineHeight": "{typography.line-height.xsm}",
+            "letterSpacing": "0.02em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/xsm/medium",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 1}"
+            }
+          }
+        },
+        "semibold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.semibold}",
+            "fontSize": "{typography.size.xsm}",
+            "lineHeight": "{typography.line-height.xsm}",
+            "letterSpacing": "0.02em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/xsm/semibold",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 1}"
+            }
+          }
+        },
+        "bold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{typography.family}",
+            "fontWeight": "{typography.weight.bold}",
+            "fontSize": "{typography.size.xsm}",
+            "lineHeight": "{typography.line-height.xsm}",
+            "letterSpacing": "0.02em"
+          },
+          "$extensions": {
+            "co.humanist.figma": {
+              "name": "body/xsm/bold",
+              "paragraphSpacing": "{typography.paragraph-spacing.size 1}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

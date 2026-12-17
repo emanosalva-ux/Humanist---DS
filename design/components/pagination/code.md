@@ -64,13 +64,13 @@ Componente `PaginationItem` (se exporta para poder insertarlo en el slot `pages`
 | Parte | Tokens |
 |---|---|
 | Contenedor | `justify-content: space-between`, alineado al centro |
-| `summary` | gap `space/level-2`; texto `body/sm/regular`, `color/text-icon/secondary` |
+| `summary` | gap `space/level-2`; texto `body/sm/regular`, `color/foreground/secondary` |
 | `navigation` | gap `space/level-2` |
 | Lista de items | gap `space/level-1` |
 | Item | tamaño `dimension/size-9`, radio `border/radius/sm`, texto `body/sm/semibold` |
-| Item default | texto `color/text-icon/action/primary` |
-| Item hover | fondo `color/background/action/secondary-event`, texto `color/text-icon/action/primary` |
-| Item selected | fondo `color/background/action/primary-small-event`, texto `color/text-icon/action/primary-event` |
+| Item default | texto `color/foreground/action/primary` |
+| Item hover | fondo `color/background/action/secondary-event`, texto `color/foreground/action/primary` |
+| Item selected | fondo `color/background/action/primary-small-event`, texto `color/foreground/action/primary-event` |
 | Ellipsis | icono `ellipsis`, alto `dimension/size-6` |
 | Botones | tokens de `Button` |
 

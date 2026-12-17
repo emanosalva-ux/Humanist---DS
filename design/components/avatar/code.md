@@ -56,7 +56,7 @@ Ninguno. Si el avatar es interactivo, el evento es del botón o enlace que lo en
 | Parte | Tokens |
 |---|---|
 | Avatar | `dimension/size-11`, `border/radius/full`, fondo `color/background/accent/<color>-solid` |
-| Iniciales | `body/xsm/bold` + `color/text-icon/accent/on-<color>` |
+| Iniciales | `body/xsm/bold` + `color/foreground/accent/on-<color>` |
 | Avatar en grupo | `dimension/size-10`; borde `border/width/md` + `color/border/on-color` |
 | Grupo | separación −12 px (excepción documentada en `design/foundations/spacing.md`) |
 

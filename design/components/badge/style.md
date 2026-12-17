@@ -52,9 +52,9 @@ Iconos por defecto: Badge `face-slightly-smiling` (de ejemplo) y `x`; Badge Filt
 |---|---|---|
 | Contenedor | Fondo | `color/background/accent/<color>` |
 | Contenedor | Radio | `border/radius/full` |
-| `label` | Color | `color/text-icon/accent/<color>` |
+| `label` | Color | `color/foreground/accent/<color>` |
 
-`<color>` es el valor de `color`: por ejemplo, `color=green` usa `color/background/accent/green` y `color/text-icon/accent/green`.
+`<color>` es el valor de `color`: por ejemplo, `color=green` usa `color/background/accent/green` y `color/foreground/accent/green`.
 
 **Badge · `type=outline`**
 
@@ -63,7 +63,7 @@ Iconos por defecto: Badge `face-slightly-smiling` (de ejemplo) y `x`; Badge Filt
 | Contenedor | Fondo | sin fondo |
 | Contenedor | Borde | `color/border/secondary` · `border/width/sm` |
 | Contenedor | Radio | `border/radius/sm` |
-| `label` | Color | `color/text-icon/caption-1` |
+| `label` | Color | `color/foreground/caption-1` |
 
 **Badge Filter**
 
@@ -72,7 +72,7 @@ Iconos por defecto: Badge `face-slightly-smiling` (de ejemplo) y `x`; Badge Filt
 | Contenedor | Fondo | `color/background/accent/gray` |
 | Contenedor | Borde | `color/border/base` · `border/width/sm` |
 | Contenedor | Radio | `border/radius/full` |
-| `label` | Estilo / color | `body/sm/semibold` · `color/text-icon/accent/gray` |
+| `label` | Estilo / color | `body/sm/semibold` · `color/foreground/accent/gray` |
 
 **Comunes**
 

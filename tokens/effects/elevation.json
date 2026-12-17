@@ -1,0 +1,106 @@
+{
+  "elevation": {
+    "1": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": "{effects.shadow.color.subtle}",
+          "offsetX": "0px",
+          "offsetY": "{effects.shadow.offset.2}",
+          "blur": "{effects.shadow.blur.2}",
+          "spread": "0px"
+        }
+      ]
+    },
+    "2": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": "{effects.shadow.color.subtle}",
+          "offsetX": "0px",
+          "offsetY": "{effects.shadow.offset.2}",
+          "blur": "{effects.shadow.blur.2}",
+          "spread": "0px"
+        },
+        {
+          "color": "{effects.shadow.color.default}",
+          "offsetX": "0px",
+          "offsetY": "{effects.shadow.offset.8}",
+          "blur": "{effects.shadow.blur.16}",
+          "spread": "{effects.shadow.spread.-4}"
+        }
+      ]
+    },
+    "3": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": "{effects.shadow.color.subtle}",
+          "offsetX": "0px",
+          "offsetY": "{effects.shadow.offset.4}",
+          "blur": "{effects.shadow.blur.8}",
+          "spread": "{effects.shadow.spread.-2}"
+        },
+        {
+          "color": "{effects.shadow.color.default}",
+          "offsetX": "0px",
+          "offsetY": "{effects.shadow.offset.12}",
+          "blur": "{effects.shadow.blur.16}",
+          "spread": "{effects.shadow.spread.-4}"
+        }
+      ]
+    },
+    "3-left": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": "{effects.shadow.color.subtle}",
+          "offsetX": "{effects.shadow.offset.-4}",
+          "offsetY": "0px",
+          "blur": "{effects.shadow.blur.8}",
+          "spread": "0px"
+        },
+        {
+          "color": "{effects.shadow.color.default}",
+          "offsetX": "{effects.shadow.offset.-16}",
+          "offsetY": "0px",
+          "blur": "{effects.shadow.blur.32}",
+          "spread": "{effects.shadow.spread.-8}"
+        }
+      ]
+    },
+    "4": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": "{effects.shadow.color.subtle}",
+          "offsetX": "0px",
+          "offsetY": "{effects.shadow.offset.8}",
+          "blur": "{effects.shadow.blur.16}",
+          "spread": "{effects.shadow.spread.-4}"
+        },
+        {
+          "color": "{effects.shadow.color.strong}",
+          "offsetX": "0px",
+          "offsetY": "{effects.shadow.offset.24}",
+          "blur": "{effects.shadow.blur.48}",
+          "spread": "{effects.shadow.spread.-8}"
+        }
+      ]
+    }
+  },
+  "focus": {
+    "ring": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": "{effects.shadow.color.focus}",
+          "offsetX": "0px",
+          "offsetY": "0px",
+          "blur": "2px",
+          "spread": "{effects.shadow.spread.2}"
+        }
+      ]
+    }
+  }
+}

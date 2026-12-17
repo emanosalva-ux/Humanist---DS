@@ -53,14 +53,14 @@ Solo existe en `primary` y `md`, de forma intencionada. Está montado con instan
 
 | Tipo | `default` | `hover` | Contenido |
 |---|---|---|---|
-| `primary` | Fondo `color/background/action/base-solid` | Fondo `color/background/action/base-solid-event` | `color/text-icon/action/on-base` |
-| `secondary` | Sin fondo, borde `color/border/base` | Fondo `color/background/action/secondary-event`, mismo borde | `color/text-icon/action/base` |
-| `tertiary` | Sin fondo ni borde | Fondo `color/background/action/secondary-event` | `color/text-icon/action/base` |
-| `quaternary` | Sin fondo ni borde | Fondo `color/background/action/secondary-event` | `color/text-icon/action/primary` |
-| `destructive` | Fondo `color/background/action/destructive` | Fondo `color/background/action/destructive-event` | `color/text-icon/action/destructive` |
+| `primary` | Fondo `color/background/action/base-solid` | Fondo `color/background/action/base-solid-event` | `color/foreground/action/on-base` |
+| `secondary` | Sin fondo, borde `color/border/base` | Fondo `color/background/action/secondary-event`, mismo borde | `color/foreground/action/base` |
+| `tertiary` | Sin fondo ni borde | Fondo `color/background/action/secondary-event` | `color/foreground/action/base` |
+| `quaternary` | Sin fondo ni borde | Fondo `color/background/action/secondary-event` | `color/foreground/action/primary` |
+| `destructive` | Fondo `color/background/action/destructive` | Fondo `color/background/action/destructive-event` | `color/foreground/action/destructive` |
 
 - `disabled`: el aspecto de `default` con todo el botón a `opacity/disabled`.
-- No hay estados `pressed`, `focus` ni de carga. El foco no es un estado del componente: se dibuja con el componente **Focus Ring** (variante `radius=8`; ver `design/foundations/accessibility.md`).
+- No hay estados `pressed`, `focus` ni de carga. El foco no es un estado del componente: se dibuja con el componente **Focus Ring** (variante `radius=12`: radio del botón + 4 px; ver [Focus Ring](../focus-ring/usage.md) y `design/foundations/accessibility.md`).
 
 ## Tokens
 

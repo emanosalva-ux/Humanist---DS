@@ -59,8 +59,8 @@ No hay estados de hover ni pressed. El foco no es un estado del componente: se d
 
 | Estado | Texto | Control |
 |---|---|---|
-| `default` | `color/text-icon/base` | `state=default` |
-| `disabled` | `color/text-icon/action/disabled` | `state=disabled` |
+| `default` | `color/foreground/base` | `state=default` |
+| `disabled` | `color/foreground/action/disabled` | `state=disabled` |
 
 **Grupo**
 
@@ -75,14 +75,14 @@ No hay estados de hover ni pressed. El foco no es un estado del componente: se d
 |---|---|---|
 | Grupo | Separación vertical | `space/level-2` |
 | Grupo · fila de etiqueta | Separación | `space/level-1` |
-| Grupo · `label` | Estilo / color | `body/sm/bold` · `color/text-icon/base` |
-| Grupo · `mandatory` | Estilo / color | `body/sm/bold` · `color/text-icon/accent/red` |
-| Grupo · `info` | Alto | `dimension/size-6` · color `color/text-icon/caption-1` |
+| Grupo · `label` | Estilo / color | `body/sm/bold` · `color/foreground/base` |
+| Grupo · `mandatory` | Estilo / color | `body/sm/bold` · `color/foreground/accent/red` |
+| Grupo · `info` | Alto | `dimension/size-6` · color `color/foreground/caption-1` |
 | Grupo · `items` | Separación | `space/level-2` |
-| Grupo · `helper` | Estilo / color | `body/xsm/medium` · `color/text-icon/feedback/error` |
+| Grupo · `helper` | Estilo / color | `body/xsm/medium` · `color/foreground/feedback/error` |
 | Opción | Separación | `space/level-2` |
 | Opción · `label` | Estilo | `body/sm/regular` |
-| Opción · `label` | Color | `color/text-icon/base` · disabled: `color/text-icon/action/disabled` |
+| Opción · `label` | Color | `color/foreground/base` · disabled: `color/foreground/action/disabled` |
 | Control | Tamaño | `dimension/size-6` |
 | Control | Radio / borde | `border/radius/full` · `border/width/sm` |
 | Control | Fondo / color del borde | `color/background/page` · `color/border/accent/primary` |

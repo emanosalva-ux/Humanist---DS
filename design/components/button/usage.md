@@ -40,7 +40,7 @@ Lanza una acción: guardar, continuar, cancelar, abrir un menú. Es el elemento 
 | `primary` | La acción principal de la pantalla o del bloque. Una por zona | "Guardar", "Agendar cita" |
 | `secondary` | Acciones importantes que no son la principal | "Exportar", "Cancelar" en un formulario |
 | `tertiary` | Acciones de baja prioridad o repetidas, sin fondo | "Ver más", acciones de una fila |
-| `quaternary` | Casos específicos de la interfaz. Como `tertiary`, pero con el contenido en `color/text-icon/action/primary` | Botón de expandir y colapsar el sidebar |
+| `quaternary` | Casos específicos de la interfaz. Como `tertiary`, pero con el contenido en `color/foreground/action/primary` | Botón de expandir y colapsar el sidebar |
 | `destructive` | Acciones que borran o anulan algo | "Eliminar registro" |
 
 ## Do / Don't

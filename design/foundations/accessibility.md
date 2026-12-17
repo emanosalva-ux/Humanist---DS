@@ -14,7 +14,7 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
 | Elementos deshabilitados | Exentos |
 
 - Se valida en los modos **Light y Dark**.
-- Pares pendientes de verificar: `color/text-icon/placeholder` y `color/border/caption` sobre `color/background/surface-1`; `color/border/accent/primary` sobre `color/background/page`.
+- Pares pendientes de verificar: `color/foreground/placeholder` y `color/border/caption` sobre `color/background/surface-1`; `color/border/accent/primary` sobre `color/background/page`.
 
 ### 2. Foco visible
 
@@ -22,9 +22,9 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
 - **Los componentes no dibujan su propio estado de foco.** En diseño se usa el componente **Focus Ring** (página `🔗 Focus Ring`):
   - Se pone el elemento interactivo en su propiedad `content` (intercambio de instancia).
   - Dibuja un borde `color/border/action/primary-event` de `border/width/sm`, separado 4 px del elemento por todos los lados, que se estira con el contenido.
-  - Variante `radius` = `4` · `8` · `12` · `16` (radio del anillo), según el radio del elemento.
+  - Variante `radius` = `4` · `8` · `12` · `16` · `20` · `full` (radio del anillo): siempre la del radio del elemento + 4 px, para que el anillo quede concéntrico. Detalle en [Focus Ring](../components/focus-ring/usage.md).
 - En código, el indicador de foco reproduce el mismo anillo (`:focus-visible`).
-- El effect style `focus/ring` solo lo usan componentes concretos que lo tienen definido (por ejemplo, los campos de texto en estado `focus`); no es la regla general.
+- Los elementos interactivos que ya tienen su propio estado `focus` en Figma (`Search` y los campos de texto, con el effect style `focus/ring`) no usan Focus Ring: se muestra su variante `state=focus`.
 
 ### 3. Tamaño del área interactiva
 
@@ -71,7 +71,7 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
 
 - Foco: componente `Focus Ring`, `color/border/action/primary-event`, `border/width/sm`, `border/radius/*`.
 - Effect style `focus/ring` (solo en componentes concretos).
-- `opacity/disabled`, `color/text-icon/*`.
+- `opacity/disabled`, `color/foreground/*`.
 
 ## Do / Don't
 

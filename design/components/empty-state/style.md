@@ -18,8 +18,8 @@ Auto layout vertical, centrado en ambos ejes, ancho fijo y alto ajustado al cont
 |---|---|---|
 | Contenedor | Padding 40 px · gap 24 px | `space/level-9` · `space/level-6` |
 | `texts` | Agrupa título y descripción. Gap 8 px | `space/level-2` |
-| `title` | Título | Estilo `body/md/bold` · `color/text-icon/heading` |
-| `description` | Descripción | Estilo `body/sm/regular` · `color/text-icon/caption-1` |
+| `title` | Título | Estilo `body/md/bold` · `color/foreground/heading` |
+| `description` | Descripción | Estilo `body/sm/regular` · `color/foreground/caption-1` |
 | `action` | Instancia de `Button` `primary` `lg` | Ver [Button](../button/style.md). Visible con `showAction` |
 
 El set no incluye ilustración (ver «Por confirmar» en [Código](code.md#por-confirmar-en-figma)).
@@ -53,9 +53,9 @@ Sin estados de interacción. El botón tiene los suyos.
 | Contenedor `background=true` | Relleno | `color/background/surface-2` |
 | Contenedor `background=true` | Radio | `border/radius/md` |
 | `texts` | Gap | `space/level-2` |
-| `title` | Color | `color/text-icon/heading` |
+| `title` | Color | `color/foreground/heading` |
 | `title` | Tipografía | `body/md/bold` (`typography/size/md`, `line-height/md`, `weight/bold`) |
-| `description` | Color | `color/text-icon/caption-1` |
+| `description` | Color | `color/foreground/caption-1` |
 | `description` | Tipografía | `body/sm/regular` (`typography/size/sm`, `line-height/sm`, `weight/regular`) |
 | `action` | Instancia | [Button](../button/style.md#tokens) `primary` `lg` |
 

@@ -69,9 +69,9 @@ En Figma los iconos vienen visibles por defecto; en código, por defecto no hay 
 | Parte | Tokens |
 |---|---|
 | Contenedor | gap `space/level-1`; padding `space/level-1` / `space/level-2` |
-| `filled` | fondo `color/background/accent/<color>`, texto `color/text-icon/accent/<color>`, radio `border/radius/full` |
-| `outline` | borde `border/width/sm` + `color/border/secondary`, texto `color/text-icon/caption-1`, radio `border/radius/sm` |
-| `BadgeFilter` | fondo `color/background/accent/gray`, borde `border/width/sm` + `color/border/base`, texto `body/sm/semibold` + `color/text-icon/accent/gray`, radio `border/radius/full` |
+| `filled` | fondo `color/background/accent/<color>`, texto `color/foreground/accent/<color>`, radio `border/radius/full` |
+| `outline` | borde `border/width/sm` + `color/border/secondary`, texto `color/foreground/caption-1`, radio `border/radius/sm` |
+| `BadgeFilter` | fondo `color/background/accent/gray`, borde `border/width/sm` + `color/border/base`, texto `body/sm/semibold` + `color/foreground/accent/gray`, radio `border/radius/full` |
 | Texto | `sm`: `body/xsm/semibold` · `md`: `body/sm/semibold` |
 | Iconos | `dimension/size-6` |
 

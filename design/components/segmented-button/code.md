@@ -67,7 +67,7 @@ No hay estados de interacción en Figma: el item solo tiene la variante `selecte
 | Item | padding `space/level-4` horizontal / `space/level-1` vertical, gap `space/level-1`, radio `border/radius/sm` |
 | Item seleccionado | fondo `color/background/page`, sombra `elevation/1` |
 | `icon` | tamaño `dimension/size-7`, color igual que `label` |
-| `label` | `body/sm/semibold`; color `color/text-icon/secondary` (no seleccionado) / `color/text-icon/base` (seleccionado) |
+| `label` | `body/sm/semibold`; color `color/foreground/secondary` (no seleccionado) / `color/foreground/base` (seleccionado) |
 
 ## Comportamiento técnico
 

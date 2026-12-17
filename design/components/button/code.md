@@ -65,11 +65,11 @@ En Figma los iconos vienen visibles por defecto y `size` es `sm`; en código no 
 | Parte | Tokens |
 |---|---|
 | Contenedor | `border/radius/sm`; padding y separación por tamaño (ver `style.md`) |
-| `primary` | `color/background/action/base-solid` · hover `base-solid-event` · contenido `color/text-icon/action/on-base` |
-| `secondary` | borde `border/width/sm` + `color/border/base` · hover `color/background/action/secondary-event` · contenido `color/text-icon/action/base` |
-| `tertiary` | hover `color/background/action/secondary-event` · contenido `color/text-icon/action/base` |
-| `quaternary` | hover `color/background/action/secondary-event` · contenido `color/text-icon/action/primary` |
-| `destructive` | `color/background/action/destructive` · hover `destructive-event` · contenido `color/text-icon/action/destructive` |
+| `primary` | `color/background/action/base-solid` · hover `base-solid-event` · contenido `color/foreground/action/on-base` |
+| `secondary` | borde `border/width/sm` + `color/border/base` · hover `color/background/action/secondary-event` · contenido `color/foreground/action/base` |
+| `tertiary` | hover `color/background/action/secondary-event` · contenido `color/foreground/action/base` |
+| `quaternary` | hover `color/background/action/secondary-event` · contenido `color/foreground/action/primary` |
+| `destructive` | `color/background/action/destructive` · hover `destructive-event` · contenido `color/foreground/action/destructive` |
 | Texto | `body/sm/semibold` |
 | Iconos | `dimension/size-7` |
 | `disabled` | `opacity/disabled` |

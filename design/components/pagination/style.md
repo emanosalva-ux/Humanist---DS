@@ -44,9 +44,9 @@ Combinaciones existentes: `page`·`default`·`false`, `page`·`hover`·`false`, 
 
 | Item | Fondo | Contenido |
 |---|---|---|
-| `page` · `default` | sin fondo | `color/text-icon/action/primary` |
-| `page` · `hover` | `color/background/action/secondary-event` | `color/text-icon/action/primary` |
-| `page` · `default` · `selected=true` | `color/background/action/primary-small-event` | `color/text-icon/action/primary-event` |
+| `page` · `default` | sin fondo | `color/foreground/action/primary` |
+| `page` · `hover` | `color/background/action/secondary-event` | `color/foreground/action/primary` |
+| `page` · `default` · `selected=true` | `color/background/action/primary-small-event` | `color/foreground/action/primary-event` |
 | `ellipsis` · `default` | sin fondo | icono `ellipsis` |
 
 No existen en Figma: `pressed` y `disabled` del item. El foco no es un estado del item: se dibuja con el componente **Focus Ring** (ver `design/foundations/accessibility.md`). Los estados de `previous`, `next` y `page-size` (incluido `disabled`) son los del `Button`.
@@ -57,7 +57,7 @@ No existen en Figma: `pressed` y `disabled` del item. El foco no es un estado de
 |---|---|---|
 | `summary` | gap | `space/level-2` |
 | `showing`, `total` | texto | estilo `body/sm/regular` |
-| `showing`, `total` | color | `color/text-icon/secondary` |
+| `showing`, `total` | color | `color/foreground/secondary` |
 | `navigation` | gap | `space/level-2` |
 | `pages` | gap | `space/level-1` |
 | Item | ancho y alto | `dimension/size-9` |

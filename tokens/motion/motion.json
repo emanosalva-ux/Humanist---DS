@@ -1,0 +1,49 @@
+{
+  "motion": {
+    "duration": {
+      "level-1": {
+        "$type": "duration",
+        "$value": "100ms"
+      },
+      "level-2": {
+        "$type": "duration",
+        "$value": "150ms"
+      },
+      "level-3": {
+        "$type": "duration",
+        "$value": "200ms"
+      },
+      "level-4": {
+        "$type": "duration",
+        "$value": "300ms",
+        "$description": "300 ms. Sidebar (entrada y salida)."
+      },
+      "level-5": {
+        "$type": "duration",
+        "$value": "400ms"
+      }
+    },
+    "easing": {
+      "enter": {
+        "$type": "cubicBezier",
+        "$value": [
+          0,
+          0,
+          0.35,
+          1
+        ],
+        "$description": "Elementos que entran o se expanden. Desacelera al llegar."
+      },
+      "exit": {
+        "$type": "cubicBezier",
+        "$value": [
+          0.65,
+          0,
+          1,
+          1
+        ],
+        "$description": "Elementos que salen o se colapsan. Curva de entrada invertida."
+      }
+    }
+  }
+}

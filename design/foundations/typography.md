@@ -31,7 +31,7 @@ Formato: `categoría/tamaño/peso`.
 
 ## Tokens relacionados
 
-Variables de Figma: `breakpoints` → `typography/*`. Text styles: `heading/*`, `body/*`. Pendiente de exportar a `tokens/`.
+Variables de Figma: `breakpoints` → `typography/*`. Text styles: `heading/*`, `body/*`. Exportadas en `tokens/breakpoints/` (variables, por modo) y `tokens/typography/styles.json` (text styles; clases `text-heading-h1`, `text-body-sm-bold`…).
 
 ## Do / Don't
 
