@@ -16,7 +16,7 @@ Los iconos son de **[Lucide](https://lucide.dev)** (repositorio: [github.com/luc
 
 ## Tokens relacionados
 
-Fuente: `tokens/` (`shape/border.json` → `stroke-width.icon`, `color/`, `size/dimension.json`). En Paper se importan desde `build/tokens/paper-tokens.json`.
+Fuente: `tokens/` (`shape/border.json` → `stroke-width.icon`, `color/`, `size/dimension.json`). En Paper se importan desde `build/tokens/semantic.css` con `/sync-paper`.
 
 ## Do / Don't
 

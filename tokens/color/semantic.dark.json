@@ -2,19 +2,19 @@
   "bg": {
     "page": {
       "$type": "color",
-      "$value": "{color.neutral.850}"
+      "$value": "{color.neutral.900}"
     },
     "surface-1": {
       "$type": "color",
-      "$value": "{color.neutral.800}"
+      "$value": "{color.neutral.850}"
     },
     "raised": {
       "$type": "color",
-      "$value": "{color.neutral.900}"
+      "$value": "{color.neutral.950}"
     },
     "surface-2": {
       "$type": "color",
-      "$value": "{color.neutral.750}"
+      "$value": "{color.neutral.800}"
     },
     "disabled": {
       "$type": "color",
@@ -97,7 +97,7 @@
       },
       "gray-alpha": {
         "$type": "color",
-        "$value": "#99a1af33",
+        "$value": "#888e9b33",
         "$extensions": {
           "co.humanist.composite": {
             "color": "{color.neutral.400}",
@@ -155,7 +155,7 @@
       },
       "secondary-event": {
         "$type": "color",
-        "$value": "{color.neutral.800}"
+        "$value": "{color.neutral.850}"
       },
       "destructive": {
         "$type": "color",
@@ -167,7 +167,7 @@
       },
       "secondary-small": {
         "$type": "color",
-        "$value": "{color.neutral.800}"
+        "$value": "{color.neutral.850}"
       },
       "secondary-small-event": {
         "$type": "color",
@@ -180,7 +180,7 @@
     },
     "overlay": {
       "$type": "color",
-      "$value": "#080c1499",
+      "$value": "#04040599",
       "$extensions": {
         "co.humanist.composite": {
           "color": "{color.neutral.1000}",
@@ -190,13 +190,13 @@
     },
     "page-2": {
       "$type": "color",
-      "$value": "{color.neutral.900}"
+      "$value": "{color.neutral.950}"
     }
   },
   "text": {
     "heading": {
       "$type": "color",
-      "$value": "{color.neutral.50}"
+      "$value": "{color.neutral.10}"
     },
     "default": {
       "$type": "color",
@@ -329,7 +329,7 @@
       },
       "on-gray": {
         "$type": "color",
-        "$value": "{color.neutral.900}"
+        "$value": "{color.neutral.950}"
       },
       "on-red": {
         "$type": "color",
@@ -351,7 +351,7 @@
     "on-color": {
       "base": {
         "$type": "color",
-        "$value": "{color.neutral.50}"
+        "$value": "{color.neutral.10}"
       },
       "secondary": {
         "$type": "color",
@@ -426,7 +426,7 @@
     },
     "on-color": {
       "$type": "color",
-      "$value": "{color.neutral.900}"
+      "$value": "{color.neutral.950}"
     },
     "feedback": {
       "error": {
@@ -444,7 +444,7 @@
     },
     "caption": {
       "$type": "color",
-      "$value": "{color.neutral.750}"
+      "$value": "{color.neutral.800}"
     }
   },
   "chart": {

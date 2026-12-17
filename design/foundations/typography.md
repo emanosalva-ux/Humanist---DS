@@ -31,7 +31,7 @@ Formato: clase `text-<tamaño>-<peso>` (por ejemplo `text-body-sm-semibold`) o `
 
 ## Tokens relacionados
 
-Fuente: `tokens/breakpoints/` (variables, por modo) y `tokens/typography/styles.json` (text styles; clases `text-h1`, `text-body-sm-bold`…). En Paper se importan desde `build/tokens/paper-tokens.json`.
+Fuente: `tokens/breakpoints/` (variables, por modo) y `tokens/typography/styles.json` (text styles; clases `text-h1`, `text-body-sm-bold`…). En Paper se importan desde `build/tokens/semantic.css` con `/sync-paper`.
 
 ## Do / Don't
 

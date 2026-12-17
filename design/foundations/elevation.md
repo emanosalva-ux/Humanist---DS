@@ -64,7 +64,7 @@ La elevación también se expresa con el fondo: `bg-page` y `bg-surface-1` / `bg
 
 ## Tokens relacionados
 
-Fuente: `tokens/effects/` (`shadow.json`, `elevation.json`); clases `shadow-elevation-<nivel>` y `shadow-focus-ring`. En Paper se importan desde `build/tokens/paper-tokens.json`.
+Fuente: `tokens/effects/` (`shadow.json`, `elevation.json`); clases `shadow-elevation-<nivel>` y `shadow-focus-ring`. En Paper se importan desde `build/tokens/semantic.css` con `/sync-paper`.
 
 ## Do / Don't
 

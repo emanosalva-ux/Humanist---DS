@@ -13,7 +13,7 @@ Cada proyecto tiene una carpeta en Paper con el **nombre del proyecto y su versi
 | Tipo | Formato del nombre | Ejemplo | Contenido |
 |---|---|---|---|
 | Diseño | `Nombre proyecto - EP-00 - Nombre Épica` | `HIS - EP-02 - Parametrización` | Pantallas de una épica. Un archivo por épica |
-| Sistema de diseño | `Nombre - DS` | `Humanist - DS` | Componentes y tokens importados de `build/tokens/paper-tokens.json` |
+| Sistema de diseño | `Nombre - DS` | `Humanist - DS` | Componentes y tokens importados de `build/tokens/semantic.css` |
 | Docs / spec | `Doc / Nombre` | — | Documentación y especificaciones |
 
 La carpeta siempre incluye un **archivo de plantilla** (`HIS - EP-00 - Nombre Épica (PLANTILLA)`), base para crear un archivo de diseño nuevo.

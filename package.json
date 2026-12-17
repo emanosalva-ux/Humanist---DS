@@ -30,9 +30,9 @@
     "build/tokens/"
   ],
   "exports": {
-    "./theme.css": "./build/tokens/theme.css",
-    "./classes.json": "./build/tokens/classes.json",
-    "./paper-tokens.json": "./build/tokens/paper-tokens.json"
+    "./primitives.css": "./build/tokens/primitives.css",
+    "./semantic.css": "./build/tokens/semantic.css",
+    "./classes.json": "./build/tokens/classes.json"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"

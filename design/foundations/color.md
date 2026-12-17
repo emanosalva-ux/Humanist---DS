@@ -55,7 +55,7 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 | `bg-feedback-<estado>-solid` | Fondo fuerte del estado: `success-solid`, `warning-solid`, `error-solid`, `info-solid` |
 | `bg-action-*` | Botones y controles. `base-solid` (CTA principal) y `base-solid-event`; `primary-event` y `primary-small-event`; `secondary-event`, `secondary-small` y `secondary-small-event`; `destructive` y `destructive-event`. Los botones `primary` y `secondary` no tienen fondo en reposo: solo existe su token `-event` |
 
-**Modo Dark:** las superficies se invierten. En Dark, `bg-page` usa `neutral/850`, `bg-surface-1` usa `neutral/800` y `bg-surface-2` usa `neutral/750`.
+**Modo Dark:** las superficies se invierten. En Dark, `bg-page` usa `neutral/900`, `bg-surface-1` usa `neutral/850` y `bg-surface-2` usa `neutral/800`.
 
 ### Textos e iconos: `text-*` (comparten token)
 
@@ -90,7 +90,7 @@ Nombres de acento: `primary`, `green`, `orange`, `gray`, `red`, `purple`, `light
 
 ## Tokens relacionados
 
-Fuente: `tokens/color/`. En Paper se importan desde `build/tokens/paper-tokens.json`.
+Fuente: `tokens/color/`. En Paper se importan desde `build/tokens/semantic.css` con `/sync-paper`.
 
 ## Do / Don't
 

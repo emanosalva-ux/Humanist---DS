@@ -14,7 +14,7 @@ Radios de borde y grosores de línea.
 
 ## Tokens relacionados
 
-Fuente: `tokens/shape/border.json`; los radios como clases `rounded-<tamaño>`. En Paper se importan desde `build/tokens/paper-tokens.json`.
+Fuente: `tokens/shape/border.json`; los radios como clases `rounded-<tamaño>`. En Paper se importan desde `build/tokens/semantic.css` con `/sync-paper`.
 
 ## Do / Don't
 

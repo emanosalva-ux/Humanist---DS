@@ -58,7 +58,7 @@ Cómo delegar:
 - Registra cada cambio en `CHANGELOG.md` y cada decisión relevante en `design/decisions/` (un archivo breve por decisión).
 - Si detectas contradicciones entre la documentación, Paper y el código, prevalece la documentación del repositorio: documéntalas y propone cómo corregir Paper o el código.
 - `design/foundations/naming.md` es la convención de nombres. Revisa que todo elemento nuevo o modificado la cumpla y señala los nombres que no.
-- Tokens: se editan en `tokens/` y Paper los importa desde `build/tokens/paper-tokens.json` (`npm run tokens`). Nunca los elimines; renombrarlos o crear uno nuevo requiere la aprobación del usuario, como cualquier otro cambio.
+- Tokens: se editan en `tokens/` y Paper los importa desde `build/tokens/semantic.css` con `/sync-paper`. Nunca los elimines; renombrarlos o crear uno nuevo requiere la aprobación del usuario, como cualquier otro cambio.
 
 ## Cambios en un elemento
 

@@ -109,5 +109,5 @@ Los cambios nacen en el repositorio, no en Paper:
 
 1. `ds-architect` propone el cambio en `design/` o `tokens/`, lo aplica cuando lo apruebas, lo registra en `CHANGELOG.md` y marca `sync: pending-code`.
 2. `storybook-dev` implementa los elementos con `sync: pending-code` y los deja en `up-to-date`.
-3. Si cambian los tokens, `npm run tokens` regenera `build/tokens/paper-tokens.json` para importarlo en Paper. Si cambia un componente, `paper-designer` lo actualiza en Paper.
+3. Si cambian los tokens, `npm run tokens` regenera `build/tokens/primitives.css` y `semantic.css`, y `/sync-paper` lleva los cambios a Paper. Si cambia un componente, `paper-designer` lo actualiza en Paper.
 4. Los cambios se suben en una rama nueva con un pull request para revisarlos antes de llegar a `main`.
