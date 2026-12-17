@@ -45,4 +45,4 @@ En pocas líneas: cuántos tokens se crearon, actualizaron y retiraron, y qué q
 
 - No edites `paper-tokens.json` ni los JSON de `tokens/` para que cuadren con Paper. Si algo de Paper debería estar en el sistema, propónlo como cambio en `tokens/`.
 - Paper no tiene modos: Dark y Mobile van en la descripción de cada token y no se importan.
-- No hagas commit: para subir los cambios del repositorio están `/git-mr` y `/git-main`.
+- No hagas commit: para subir los cambios del repositorio están `/git-pr` y `/git-main`.

@@ -56,7 +56,6 @@ Orden de la plantilla:
 
 Cada página de un archivo de diseño lleva una **nota de referencia** (junto a su primera pantalla) con el archivo del repositorio (**solo el nombre del archivo**, sin la ruta) y el lugar más específico posible al que remite: sección o encabezado, y pantalla o tabla cuando aplique. Por ejemplo:
 
-- `motivos-de-negacion.md` → «Pantalla 1 · Listado», «Flujos de usuario > F4».
 - `agenda-citas.md` → «Motivos de negación (listado) > Mensajes».
 
 Los estados y variantes que no se dibujan se localizan así.

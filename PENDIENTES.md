@@ -13,7 +13,7 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 | Table Criteria (pattern) | Parcial | 1 |
 | Template UI Shell | 0 | 1 |
 
-"Documentado" significa que existen los 4 archivos en `design/`. Toda la documentación se ve ya en Storybook (`npm run storybook`), pero ningún elemento tiene todavía código ni stories.
+"Documentado" significa que existen los 4 archivos en `design/`. Toda la documentación se ve ya en Storybook (`npm run storybook`), pero ningún elemento tiene todavía código ni stories. Su espacio ya está listo en `src/` (ver `src/README.md`).
 
 ## Abierto
 
@@ -47,7 +47,7 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 
 - [ ] **P7 · "Causa" o "Motivo":** "Causas de cancelación" y "Motivos de negación" conviven en el índice de Gestión de citas. Decidir si se unifica. No entra al glosario hasta resolverse.
 - [ ] **P8 · Estado "Negada":** el glosario de estados de cita no lo tiene. Decidir si la negación es un estado de la cita o del servicio. No entra al glosario hasta resolverse.
-- [ ] **Preguntas P-A a P-K de la especificación** (`docs/ux/motivos-de-negacion.md`): los textos que dependen de ellas están marcados en `design/copy/agenda-citas.md` (columna Regla). P-C (Activar) queda como fila pendiente, sin copy.
+- [ ] **Preguntas P-A a P-K** (sección «Preguntas abiertas de Motivos de negación» de `design/copy/agenda-citas.md`): los textos que dependen de ellas están marcados en la columna Regla. P-C (Activar) queda como fila pendiente, sin copy.
 - [ ] Copy recurrente "Activado" (toast) pendiente hasta resolver P-C.
 - [ ] Modal de desactivar: no hay copy para el botón en curso ("Desactivando…") ni se definió dónde se muestra el error al desactivar.
 
@@ -69,8 +69,6 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 - [ ] `shadow.focus-ring`: el desenfoque de 2 px no está enlazado a `effects.shadow.blur.2`.
 - [ ] Revisar los prefijos que eligió la migración de nombres donde la propiedad era ambigua: `scrollbar/` (`size-N` donde quizá es ancho o alto), `button/style.md`, `search/style.md` y `code.md`, `contextual-menu/style.md`, `empty-state/style.md`, `table/style.md` y `badge/code.md`.
 - [ ] `design/foundations/typography.md`: sigue citando las variables `typography/*` y la «colección `breakpoints`» con términos de Figma; pasarlas a los primitivos `--hs-font-*` y a `screen-*`.
-- [ ] Importar en Paper `build/tokens/paper-tokens.json` con `/sync-paper` y retirar los tokens con el esquema anterior (pendiente de aviso).
-- [ ] Paper: crear componentes de texto y de superficie (`Text/H1`, `Surface/Elevation 2`…) que lleven los tokens correctos, para no armar a mano los estilos de texto (4 tokens) ni las sombras (pendiente de aviso).
 - [ ] Publicar la primera versión del paquete `@emanosalva-ux/ds-humanist` en GitHub Packages (token de GitHub con permiso `write:packages`; pasos en `tokens/README.md`).
 - [ ] En la app: lint de clases (`eslint-plugin-better-tailwindcss`) que prohíba clases desconocidas y valores arbitrarios (`p-[13px]`, `p-px`, `duration-200`): el tema no puede impedirlos.
 - [ ] `--*: initial` retira `animate-spin`, `font-mono` y `blur-*`. Añadirlos como tokens cuando un componente los necesite (p. ej., la carga de Table).
@@ -80,22 +78,11 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 - [ ] Empezar los componentes en React (a la espera de aviso). Antes, decidir TypeScript: Storybook avisa de que TypeScript 7 no trae la API que usa para leer las props; hay que añadir `typescript@^6`.
 - [ ] Cargar `build/tokens/theme.css` (Tailwind 4) en el preview cuando haya componentes.
 - [ ] Activar GitHub Pages en el repositorio (Settings › Pages › Source: GitHub Actions; con el repositorio privado hace falta GitHub Pro o una organización de pago), comprobar la primera publicación y rellenar `storybook:` en los metadatos de cada elemento con su enlace.
-- [ ] Decidir si `design/copy/` y `docs/ux/` (documentación de producto, no del sistema) entran en Storybook. Hoy quedan fuera, igual que `_element-template/`.
+- [ ] Decidir si `design/copy/` entra en Storybook. Hoy queda fuera, igual que `_element-template/`.
 
 ### Migración a GitHub
 
 - [ ] Notas de Paper que enlazan a archivos en GitLab: cambiar el enlace a GitHub (`design/paper-projects.md` §5).
-- [ ] Si el recordatorio de los lunes u otra rutina en la nube usa el repositorio de GitLab, cambiarla al de GitHub.
-
-### Paper sustituye a Figma
-
-- [ ] Si el recordatorio de revisión de los lunes (citado en `DESIGN.md`) es una rutina en la nube que lanzaba `/sync-figma`, actualizarla o retirarla: el comando ya no existe.
-
-### Librería en Paper (heredado de Paper; confirmar si siguen abiertos)
-
-- [ ] Página `🎨 Foundations`: versión del pie, umbral de columnas en Grid y resto de la auditoría.
-- [ ] Decisiones sobre nombres ambiguos tras el renombrado de propiedades.
-- [ ] Publicar la librería: varios cambios quedaron anotados como "Sin publicar".
 
 ## Componentes
 
@@ -175,6 +162,8 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 
 ## Resuelto
 
+- 2026-12-17 · Limpieza del repositorio: `/git-mr` pasa a `/git-pr`; `.gitattributes` fija finales LF (Storybook ya no marca sus páginas como modificadas); se retira `docs/ux/` (sus preguntas P-A a P-K pasan a `design/copy/agenda-citas.md`). Cerrados: el recordatorio de los lunes se retira (no existía como rutina); los pendientes de la librería en Paper, la importación de `paper-tokens.json` y los componentes de texto y superficie en Paper, porque Paper lee los tokens y componentes directamente del repositorio.
+- 2026-12-17 · Espacio para los componentes en Storybook: carpetas `src/components/`, `src/patterns/` y `src/templates/` (mismo `<slug>` que en `design/`); Storybook carga sus `*.stories.*` y las muestra como «Ejemplos» al final de cada elemento. Convención en `src/README.md`.
 - 2026-12-17 · Solo se mantiene la versión 2: `v2` pasa a ser `main` (rama base y por defecto en GitHub) y se retiran la rama `v2` y la etiqueta `v1.0.0`. Storybook se publica desde `main`.
 - 2026-12-17 · El repositorio pasa de GitLab a GitHub (`emanosalva-ux/Humanist---DS`, privado) con `main`, `v2` y `v1.0.0`; GitLab queda como estaba, sin más cambios. Storybook se publica con GitHub Actions, el paquete npm va a GitHub Packages y las skills, el agente `paper-designer` y la documentación hablan de pull requests y enlazan a GitHub.
 - 2026-12-17 · Puntos débiles del tema de tokens corregidos: fuente por defecto (Manrope con respaldo), duración y curva por defecto de `transition`, sombras con color precalculado (sin `color-mix`), sin `static` (el CSS solo lleva lo usado), Dark según el sistema, validación de referencias, `npm run tokens:check` y revisión de contraste. Escalas por valor y recortadas, `text-default`, `text-h1`/`text-h2` y retirado el peso 900. Cerrados: nombres antiguos en `design/` (migrados), cómo recibe la app `theme.css` (paquete npm en GitLab).

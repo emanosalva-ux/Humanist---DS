@@ -1,0 +1,4 @@
+# Finales de línea LF en todos los sistemas. El repositorio ya los guarda así; esto evita
+# que Windows los convierta a CRLF al sacarlos y que las páginas que regenera Storybook
+# (storybook/docs/, escritas con LF) aparezcan como modificadas sin cambios reales.
+* text=auto eol=lf

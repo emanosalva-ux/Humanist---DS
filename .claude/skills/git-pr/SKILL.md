@@ -1,6 +1,6 @@
 ---
-name: git-mr
-description: Sube los cambios de ds-humanist a una rama nueva en GitHub y deja el enlace para abrir el pull request hacia la rama base (ver CLAUDE.md). No fusiona. Úsalo solo cuando el usuario ejecute /git-mr.
+name: git-pr
+description: Sube los cambios de ds-humanist a una rama nueva en GitHub y deja el enlace para abrir el pull request hacia la rama base (ver CLAUDE.md). No fusiona. Úsalo solo cuando el usuario ejecute /git-pr.
 argument-hint: "[nombre de rama o descripción del cambio]"
 disable-model-invocation: true
 model: sonnet
@@ -8,7 +8,7 @@ effort: low
 metadata:
   author: "practicanteux (GreenApps)"
   source: "ds-humanist"
-  version: "1.2.0"
+  version: "1.3.0"
   created: "2026-12-01"
 ---
 

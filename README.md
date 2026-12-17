@@ -14,9 +14,9 @@ Documentación, tokens y reglas del design system Humanist de GreenApps. Es la f
 | `design/foundations/` | Color, tipografía, espaciado, forma, elevación, motion, iconografía, accesibilidad, contenido y nomenclatura |
 | `design/components/`, `patterns/`, `templates/` | Un elemento por carpeta, con `usage.md`, `style.md`, `accessibility.md` y `code.md` |
 | `design/decisions/` | Registro de decisiones (ADR) |
-| `docs/ux/` | Especificación UX de cada funcionalidad: flujos, pantallas, estados y criterios de aceptación (la crea `ux-architect`) |
 | `tokens/` | Valores de los tokens (JSON, estándar DTCG) |
 | `.storybook/`, `storybook/` | Storybook (React): configuración y páginas que muestran la documentación de los `.md` |
+| `src/` | Código React de los componentes, patterns y templates, con sus stories (ver `src/README.md`) |
 | `.claude/` | Agentes y comandos de Claude Code |
 
 ## Personas encargadas

@@ -25,8 +25,7 @@ DESIGN.md                ← este índice
 CHANGELOG.md             ← historial de cambios del sistema
 tokens/                  ← valores (JSON, estándar DTCG): fuente de verdad
 storybook/               ← Storybook: muestra los .md de design/, tokens/ y la raíz (las páginas se generan, no se editan)
-docs/
-└── ux/                  ← especificación UX de cada funcionalidad (<funcionalidad>.md): flujos, pantallas, estados y criterios de aceptación
+src/                     ← código React de los elementos y sus stories (components/, patterns/, templates/; ver src/README.md)
 design/
 ├── foundations/         ← color, typography, spacing, elevation, shape, motion, iconography, accessibility, content, hotkeys
 ├── components/          ← componentes individuales reutilizables
@@ -91,7 +90,7 @@ Para trabajar con el repositorio:
 | Comando | Qué hace |
 |---|---|
 | `/git-sync` | Trae los cambios de GitHub (main y la rama actual) sin subir nada |
-| `/git-mr [rama]` | Commit en una rama nueva, push y enlace para abrir el pull request |
+| `/git-pr [rama]` | Commit en una rama nueva, push y enlace para abrir el pull request |
 | `/git-main [descripción]` | Commit, merge directo a `main` y push, sin pull request. Solo para cambios pequeños o ya revisados |
 
 ## Diseñar una funcionalidad
@@ -112,5 +111,3 @@ Los cambios nacen en el repositorio, no en Paper:
 2. `storybook-dev` implementa los elementos con `sync: pending-code` y los deja en `up-to-date`.
 3. Si cambian los tokens, `npm run tokens` regenera `build/tokens/paper-tokens.json` para importarlo en Paper. Si cambia un componente, `paper-designer` lo actualiza en Paper.
 4. Los cambios se suben en una rama nueva con un pull request para revisarlos antes de llegar a `main`.
-
-Cada lunes a las 7:00 se lanza un recordatorio de revisión que no cambia nada sin tu autorización.

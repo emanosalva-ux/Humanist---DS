@@ -37,6 +37,7 @@ Implementa lo que dicen esas secciones; si el diseño o la especificación las c
 
 ## Storybook
 
+- El código y las stories van en `src/components/<slug>/` (o `patterns/`, `templates/`), con el mismo `<slug>` que en `design/`. Sigue `src/README.md`: nombre de archivo en PascalCase y `title` de la story `Componentes/<name>/Ejemplos`, para que salgan junto a la documentación del elemento.
 - Un archivo `*.stories.*` por componente en formato CSF3, con `args` y `argTypes` documentados.
 - Una story por variante y estado relevante, más una story “Playground”.
 - Documentación con autodocs o MDX: propósito, uso correcto/incorrecto, accesibilidad.

@@ -4,15 +4,33 @@ Copy por pantalla del módulo. Reglas de escritura: [content.md](../foundations/
 
 Historias de usuario: HU-P-16-HIS+ "Motivos de negación" (Eywa, proyecto 19, página 603)
 Paper: [HIS - EP-02 - Parametrización](https://app.paper.design/files/01MA2AWSY6C5P7DVYDMMKQEB3V), página `↳ Motivos de negación`. Solo se dibujan el camino feliz y los toasts de éxito; el resto de estados se documenta aquí.
-Especificación UX: [motivos-de-negacion.md](../../docs/ux/motivos-de-negacion.md) (preguntas abiertas P-A a P-K)
+Preguntas abiertas: P-A a P-K, en [Preguntas abiertas de Motivos de negación](#preguntas-abiertas-de-motivos-de-negación).
 
-Marcas de dependencia: `P-x` en la columna Regla indica que el texto depende de esa pregunta abierta de la especificación. Mientras no se resuelva, el texto sigue en `Propuesto`.
+Marcas de dependencia: `P-x` en la columna Regla indica que el texto depende de esa pregunta abierta. Mientras no se resuelva, el texto sigue en `Propuesto`.
 
 Variables usadas: `{nombre_motivo}`, `{usuario_creacion}`, `{fecha_hora_creacion}`, `{usuario_modificacion}`, `{fecha_hora_modificacion}`, `{fecha_exportacion}` (DD-MM-AAAA, con guiones porque va en un nombre de archivo).
 
 Permisos que condicionan el copy: LST (ver), ACT (actualizar), ELM (desactivar), INF (exportar). Quién puede crear está abierto (P-A).
 
 ---
+
+## Preguntas abiertas de Motivos de negación
+
+Vienen de la especificación UX de la funcionalidad, que ya no se guarda en este repositorio. Mientras no se respondan, el copy sigue la propuesta.
+
+| # | Pregunta | Propuesta mientras se responde |
+|---|---|---|
+| P-A | **(Bloqueante)** Ningún permiso cubre **crear**: ¿es ACT, otro permiso (por ejemplo CRE) o solo administradores? | Mostrar **Nuevo** solo con ACT |
+| P-B | ¿Se puede editar el código después de crearlo? | Código editable (la historia no lo prohíbe) y validado igual que al crear. Si el código se usa en reportes, cambiar a solo lectura |
+| P-C | ¿Se puede **reactivar** un motivo inactivo? ¿Con qué permiso? | Ofrecer "Activar" con ELM, por simetría. Si no se aprueba, se quita la opción y el registro inactivo queda solo en lectura |
+| P-D | ¿La unicidad distingue mayúsculas, tildes y espacios? ¿"Solo letras y números" admite tildes y ñ? ¿El código se guarda en mayúsculas? | Unicidad sin distinguir mayúsculas ni tildes. Código solo A–Z y 0–9, sin espacios |
+| P-E | ¿Hay motivos precargados por norma que no se pueden editar ni desactivar? | No hay. Si los hay, se marcan y se quitan del menú |
+| P-F | ¿Se puede desactivar el último motivo activo? Si se desactiva, admisiones se queda sin opciones para un campo obligatorio | Se permite, con un aviso en la confirmación |
+| P-G | ¿Cómo ven los registros de admisión ya guardados un motivo que luego se desactivó? | Lo siguen mostrando en lectura, como en HU-HC-PARAM-01 |
+| P-H | **Contradicción de alcance:** la historia habla de "motivos de negación de **servicios**" en admisiones, y la `Card/Link` de Paper dice "Gestiona los motivos para negar **citas**" y está en "Gestión de citas". ¿Es un catálogo de citas, de servicios o de ambos? | Mantener la ubicación de Paper y revisar la descripción de la card con `ux-writer` cuando se resuelva |
+| P-I | Exportación: ¿exporta todo el catálogo o lo que se ve con la búsqueda y los filtros aplicados? ¿Qué columnas lleva (incluye auditoría: creado por y fechas)? | Exportar lo que se ve con los criterios aplicados, con Código, Nombre y Estado |
+| P-J | ¿Qué ve quien no tiene LST: la `Card/Link` se oculta en el índice o se muestra y la página dice "Sin permiso"? | Ocultar la card. Si entra por URL, estado "Sin permiso" |
+| P-K | ¿El listado muestra columnas de auditoría ("campos principales")? | Solo Código, Nombre y Estado. La auditoría se ve en el drawer de edición |
 
 ## Motivos de negación (listado)
 

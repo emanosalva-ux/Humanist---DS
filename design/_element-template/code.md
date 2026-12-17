@@ -35,4 +35,4 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 
 ## Referencias
 
-<!-- Ruta del código y story de Storybook -->
+<!-- Ruta del código (src/components/<slug>/) y enlace a sus Ejemplos en Storybook. Ver src/README.md -->
