@@ -24,10 +24,6 @@
       "extrabold": {
         "$type": "fontWeight",
         "$value": 800
-      },
-      "black": {
-        "$type": "fontWeight",
-        "$value": 900
       }
     },
     "size": {

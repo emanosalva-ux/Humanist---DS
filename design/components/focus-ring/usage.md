@@ -55,11 +55,11 @@ No tiene texto propio. El texto es el del elemento que envuelve.
 | Radio del elemento | Variante |
 |---|---|
 | 0 | `radius=4` |
-| `border/radius/xsm` (4), como `Checkbox` | `radius=8` |
-| `border/radius/sm` (8), como `Button` | `radius=12` |
-| `border/radius/md` (12) | `radius=16` |
-| `border/radius/lg` (16) | `radius=20` |
-| Circular (`border/radius/full`), como `Avatar` | `radius=full` |
+| `rounded-xsm` (4), como `Checkbox` | `radius=8` |
+| `rounded-sm` (8), como `Button` | `radius=12` |
+| `rounded-md` (12) | `radius=16` |
+| `rounded-lg` (16) | `radius=20` |
+| Circular (`rounded-full`), como `Avatar` | `radius=full` |
 
 ## Relación con otros elementos
 

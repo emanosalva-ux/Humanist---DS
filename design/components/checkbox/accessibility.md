@@ -44,13 +44,13 @@ Calculado desde los tokens exportados (`tokens/color/`):
 
 | Par | Light | Dark | Mínimo |
 |---|---|---|---|
-| Borde `false` (`color/border/accent/primary`) sobre `color/background/page` | 8,23:1 | 3,19:1 | 3:1 ✅ |
-| Icono (`color/foreground/action/on-base`) sobre `color/background/action/base-solid` | 8,36:1 | 8,36:1 | 3:1 ✅ |
-| Relleno `true` / `indeterminate` (`color/background/action/base-solid`) sobre `color/background/page` | 8,23:1 | 1,89:1 | Ver nota |
-| Texto de la opción (`color/foreground/base`) sobre `color/background/page` | 13,94:1 | 14,35:1 | 4,5:1 ✅ |
+| Borde `false` (`border-accent-primary`) sobre `bg-page` | 8,23:1 | 3,19:1 | 3:1 ✅ |
+| Icono (`text-action-on-base`) sobre `bg-action-base-solid` | 8,36:1 | 8,36:1 | 3:1 ✅ |
+| Relleno `true` / `indeterminate` (`bg-action-base-solid`) sobre `bg-page` | 8,23:1 | 1,89:1 | Ver nota |
+| Texto de la opción (`text-default`) sobre `bg-page` | 13,94:1 | 14,35:1 | 4,5:1 ✅ |
 
 - En Dark, el relleno de la casilla marcada da 1,89:1 sobre el fondo, pero el estado se identifica por el icono (8,36:1). Se comprobó visualmente el 2026-12-16 y se da por válido.
-- Disabled (`opacity/disabled`) está exento del mínimo.
+- Disabled (`opacity-disabled`) está exento del mínimo.
 - La casilla mide 16 × 16 px, por debajo de los 24 × 24 px de `design/foundations/accessibility.md`. En `Checkbox Item` el área de pulsación incluye el texto (con `<label>`). En tablas, toda la celda debe ser el área de pulsación.
 
 ## Movimiento reducido

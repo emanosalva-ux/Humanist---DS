@@ -11,15 +11,15 @@ sync: pending-code
 
 ## Anatomía
 
-**Button**: auto layout horizontal que se ajusta al contenido (hug) en ancho y alto, contenido centrado, radio `border/radius/sm`.
+**Button**: auto layout horizontal que se ajusta al contenido (hug) en ancho y alto, contenido centrado, radio `rounded-sm`.
 
 | Capa | Qué es | Visible |
 |---|---|---|
-| `icon-left` | Icono de `dimension/size-7` (intercambiable con `↳ iconLeft`) | Propiedad `showIconLeft` (por defecto `true`) |
+| `icon-left` | Icono de `size-5` (intercambiable con `↳ iconLeft`) | Propiedad `showIconLeft` (por defecto `true`) |
 | `label` | Texto (propiedad `label`, por defecto "Button") | Siempre |
-| `icon-right` | Icono de `dimension/size-7` (intercambiable con `↳ iconRight`) | Propiedad `showIconRight` (por defecto `true`) |
+| `icon-right` | Icono de `size-5` (intercambiable con `↳ iconRight`) | Propiedad `showIconRight` (por defecto `true`) |
 
-**Icon Button**: cuadrado con una sola capa `icon` (`dimension/size-7`, propiedad `icon`).
+**Icon Button**: cuadrado con una sola capa `icon` (`size-5`, propiedad `icon`).
 
 **Split Button**: dos piezas pegadas, sin separación:
 
@@ -38,7 +38,7 @@ sync: pending-code
 | `size` | `sm`, `md`, `lg` | `sm` |
 | `state` | `default`, `hover`, `disabled` | `default` |
 
-- El alto no es un valor fijo: sale del padding vertical más el contenido (icono de `dimension/size-7`). Resultado: `sm` 28 px · `md` 36 px · `lg` 44 px. Lo que cambia entre tamaños es el padding; el texto y los iconos son iguales.
+- El alto no es un valor fijo: sale del padding vertical más el contenido (icono de `size-5`). Resultado: `sm` 28 px · `md` 36 px · `lg` 44 px. Lo que cambia entre tamaños es el padding; el texto y los iconos son iguales.
 
 **Split Button**
 
@@ -52,32 +52,32 @@ Solo existe en `primary` y `md`, de forma intencionada. Está montado con instan
 
 | Tipo | `default` | `hover` | Contenido |
 |---|---|---|---|
-| `primary` | Fondo `color/background/action/base-solid` | Fondo `color/background/action/base-solid-event` | `color/foreground/action/on-base` |
-| `secondary` | Sin fondo, borde `color/border/base` | Fondo `color/background/action/secondary-event`, mismo borde | `color/foreground/action/base` |
-| `tertiary` | Sin fondo ni borde | Fondo `color/background/action/secondary-event` | `color/foreground/action/base` |
-| `quaternary` | Sin fondo ni borde | Fondo `color/background/action/secondary-event` | `color/foreground/action/primary` |
-| `destructive` | Fondo `color/background/action/destructive` | Fondo `color/background/action/destructive-event` | `color/foreground/action/destructive` |
+| `primary` | Fondo `bg-action-base-solid` | Fondo `bg-action-base-solid-event` | `text-action-on-base` |
+| `secondary` | Sin fondo, borde `border-base` | Fondo `bg-action-secondary-event`, mismo borde | `text-action-base` |
+| `tertiary` | Sin fondo ni borde | Fondo `bg-action-secondary-event` | `text-action-base` |
+| `quaternary` | Sin fondo ni borde | Fondo `bg-action-secondary-event` | `text-action-primary` |
+| `destructive` | Fondo `bg-action-destructive` | Fondo `bg-action-destructive-event` | `text-action-destructive` |
 
-- `disabled`: el aspecto de `default` con todo el botón a `opacity/disabled`.
+- `disabled`: el aspecto de `default` con todo el botón a `opacity-disabled`.
 - No hay estados `pressed`, `focus` ni de carga. El foco no es un estado del componente: se dibuja con el componente **Focus Ring** (variante `radius=12`: radio del botón + 4 px; ver [Focus Ring](../focus-ring/usage.md) y `design/foundations/accessibility.md`).
 
 ## Tokens
 
 | Parte | Propiedad | `sm` | `md` | `lg` |
 |---|---|---|---|---|
-| Button | Padding horizontal | `space/level-2` | `space/level-3` | `space/level-5` |
-| Button | Padding vertical | `space/level-1` | `space/level-2` | `space/level-3` |
-| Button | Separación | `space/level-1` | `space/level-2` | `space/level-2` |
-| Icon Button | Padding | `space/level-1` | `space/level-2` | `space/level-3` |
+| Button | Padding horizontal | `px-2` | `px-3` | `px-5` |
+| Button | Padding vertical | `py-1` | `py-2` | `py-3` |
+| Button | Separación | `gap-1` | `gap-2` | `gap-2` |
+| Icon Button | Padding | `p-1` | `p-2` | `p-3` |
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| Contenedor | Radio | `border/radius/sm` |
-| `secondary` | Borde | `border/width/sm` · `color/border/base` |
-| `label` | Estilo | `body/sm/semibold` (todos los tamaños) |
-| Iconos | Tamaño | `dimension/size-7` |
+| Contenedor | Radio | `rounded-sm` |
+| `secondary` | Borde | `border-sm` · `border-base` |
+| `label` | Estilo | `text-body-sm-semibold` (todos los tamaños) |
+| Iconos | Tamaño | `size-5` |
 | Colores por tipo y estado | — | Tabla de Estados |
-| `disabled` | Opacidad | `opacity/disabled` |
+| `disabled` | Opacidad | `opacity-disabled` |
 
 ## Motion y animaciones
 

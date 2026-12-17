@@ -40,8 +40,8 @@ Texto e iconos (mínimo 4,5:1), verificado con las variables de Paper:
 
 | Par | Light | Dark |
 |---|---|---|
-| `color/foreground/secondary` sobre `color/background/surface-2` (no seleccionado) | 9,04:1 ✅ | 8,40:1 ✅ |
-| `color/foreground/base` sobre `color/background/page` (seleccionado) | 13,94:1 ✅ | 14,35:1 ✅ |
+| `text-secondary` sobre `bg-surface-2` (no seleccionado) | 9,04:1 ✅ | 8,40:1 ✅ |
+| `text-default` sobre `bg-page` (seleccionado) | 13,94:1 ✅ | 14,35:1 ✅ |
 
 - El seleccionado no puede depender solo de la sombra: también cambia el color del texto y el fondo.
 - Área táctil: el alto del item es inferior a 44 px; en táctil conviene ampliar el área de pulsación.

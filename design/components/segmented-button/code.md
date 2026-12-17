@@ -61,12 +61,12 @@ No hay estados de interacción en Paper: el item solo tiene la variante `selecte
 
 | Parte | Tokens |
 |---|---|
-| Contenedor | fondo `color/background/surface-2`, padding `space/level-1`, radio `border/radius/md` |
-| Slot `items` | gap `space/level-1` |
-| Item | padding `space/level-4` horizontal / `space/level-1` vertical, gap `space/level-1`, radio `border/radius/sm` |
-| Item seleccionado | fondo `color/background/page`, sombra `elevation/1` |
-| `icon` | tamaño `dimension/size-7`, color igual que `label` |
-| `label` | `body/sm/semibold`; color `color/foreground/secondary` (no seleccionado) / `color/foreground/base` (seleccionado) |
+| Contenedor | fondo `bg-surface-2`, padding `p-1`, radio `rounded-md` |
+| Slot `items` | `gap-1` |
+| Item | padding `px-4` horizontal / `py-1` vertical, `gap-1`, radio `rounded-sm` |
+| Item seleccionado | fondo `bg-page`, sombra `shadow-elevation-1` |
+| `icon` | tamaño `size-5`, color igual que `label` |
+| `label` | `text-body-sm-semibold`; color `text-secondary` (no seleccionado) / `text-default` (seleccionado) |
 
 ## Comportamiento técnico
 

@@ -13,22 +13,22 @@ sync: pending-code
 
 ### Table
 
-Ancho fijo, alto ajustado al contenido; el contenido interno llena el ancho. Raíz vertical, gap `space/level-6` (24 px):
+Ancho fijo, alto ajustado al contenido; el contenido interno llena el ancho. Raíz vertical, `gap-6` (24 px):
 
 | # | Capa | Qué es |
 |---|---|---|
 | 1 | `Table Title` | Título y contador de registros |
-| 2 | Bloque `Table` (vertical, gap `space/level-4`, 16 px) | Contiene 2a, 2b y 2c |
+| 2 | Bloque `Table` (vertical, `gap-4`, 16 px) | Contiene 2a, 2b y 2c |
 | 2a | `toolbar` | `Table Toolbar` (36 px de alto). Visible siempre |
 | 2b | `criteria` | `_Table Criteria`. Visible con `showCriteria` |
-| 2c | Bloque de la tabla (vertical, gap `space/level-3`, 12 px) | La tabla, `ScrollBar` y `pagination` |
+| 2c | Bloque de la tabla (vertical, `gap-3`, 12 px) | La tabla, `ScrollBar` y `pagination` |
 
 Bloque de la tabla:
 
 | Capa | Descripción | Medida y tokens |
 |---|---|---|
-| `table` | Marco de la tabla | Padding `space/level-1` (4 px) en los 4 lados · radio `border/radius/md` · relleno `color/background/surface-2` |
-| `body background` | Fondo del cuerpo | Relleno `color/background/page` · radio `border/radius/sm` |
+| `table` | Marco de la tabla | Padding `p-1` (4 px) en los 4 lados · radio `rounded-md` · relleno `bg-surface-2` |
+| `body background` | Fondo del cuerpo | Relleno `bg-page` · radio `rounded-sm` |
 | `columns` | Slot con las `Table Column` | — |
 | `ScrollBar` | `orientation=horizontal`, `state=default`. Visible con `showScrollbar` | Llena el ancho |
 | `pagination` | `Pagination`. Visible con `showPagination` | Llena el ancho. Gap de 16 px sin token en la capa |
@@ -45,12 +45,12 @@ Fila horizontal, gap 8 px, sin padding. Tres grupos:
 
 ### Table Title
 
-Fila horizontal, gap `space/level-3` (12 px):
+Fila horizontal, `gap-3` (12 px):
 
 | Capa | Descripción | Tokens |
 |---|---|---|
-| `title` | Título del listado | Manrope Bold 20 · `color/foreground/heading` · estilo de texto |
-| `records` | Chip con icono `files` y el número de registros: `Badge` `filled` `gray` `md` | Relleno `color/background/accent/gray` · radio `border/radius/full` · padding `space/level-1` y `space/level-2` · texto Manrope SemiBold 14 `color/foreground/accent/gray` |
+| `title` | Título del listado | Manrope Bold 20 · `text-heading` · estilo de texto |
+| `records` | Chip con icono `files` y el número de registros: `Badge` `filled` `gray` `md` | Relleno `bg-accent-gray` · radio `rounded-full` · padding `py-1` y `px-2` · texto Manrope SemiBold 14 `text-accent-gray` |
 
 ### Table Column
 
@@ -58,7 +58,7 @@ Columna vertical sin padding ni gap; ajustada al contenido. Se compone de encabe
 
 ### _Table Cell
 
-Fila horizontal, padding horizontal 16 px, gap `space/level-1` (4 px) por defecto o `space/level-2` (8 px) en `primary`, `text`, `actions`, `number` y `progress`. `empty` lleva padding 12 / 16. Texto `color/foreground/secondary`.
+Fila horizontal, padding horizontal 16 px, `gap-1` (4 px) por defecto o `gap-2` (8 px) en `primary`, `text`, `actions`, `number` y `progress`. `empty` lleva padding 12 / 16. Texto `text-secondary`.
 
 Contenido de cada `type`:
 
@@ -84,7 +84,7 @@ Fila horizontal sin gap, padding horizontal 8 px:
 
 | `type` | Padding vertical | Texto |
 |---|---|---|
-| `header` | 12 px | Copy/sm/semibold · `color/foreground/caption-1` |
+| `header` | 12 px | Copy/sm/semibold · `text-caption-1` |
 | `body` | 16 px | Copy/md/regular |
 | `badge` | 0 | Contiene un badge |
 
@@ -162,31 +162,31 @@ Sin variantes. Una propiedad: el slot `rows`.
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| Table | Gap raíz | `space/level-6` |
-| Table | Gap del bloque | `space/level-4` |
-| Table | Gap tabla / ScrollBar / paginación | `space/level-3` |
-| `table` | Padding | `space/level-1` |
-| `table` | Radio | `border/radius/md` |
-| `table` | Relleno | `color/background/surface-2` |
-| `body background` | Relleno | `color/background/page` |
-| `body background` | Radio | `border/radius/sm` |
-| Toolbar `search` | Relleno | `color/background/surface-1` |
-| Toolbar `search` | Borde | `color/border/caption` (grosor 1 px sin variable) |
-| Toolbar `search` | Radio | `border/radius/sm` |
-| Toolbar `search` | Texto | `color/foreground/placeholder` |
-| Toolbar `tools` | Padding del botón | `space/level-2` |
-| Botón primario | Relleno / texto | `color/background/action/base-solid` · `color/foreground/action/on-base` |
-| Botón terciario | Texto | `color/foreground/action/base` |
-| Title | Texto | `color/foreground/heading` |
-| Title | Gap | `space/level-3` |
-| Chip `records` | Relleno / texto / radio | `color/background/accent/gray` · `color/foreground/accent/gray` · `border/radius/full` |
-| `_Table Cell` | Texto | `color/foreground/secondary` |
-| `_Table Cell` | Gap | `space/level-1` / `space/level-2` |
-| Celdas de `Table Column` | Relleno / borde | `color/background/page` · `color/border/base` |
-| Celdas de `Table Column` | Radio | `border/radius/xsm` |
-| Celdas de `Table Column` | Borde de acento (en algún estado) | `color/border/accent/primary` |
-| Table Info Cell | Borde inferior (`divider=true`) | `color/border/base` |
-| Table Info Cell `header` | Texto | `color/foreground/caption-1` |
+| Table | Gap raíz | `gap-6` |
+| Table | Gap del bloque | `gap-4` |
+| Table | Gap tabla / ScrollBar / paginación | `gap-3` |
+| `table` | Padding | `p-1` |
+| `table` | Radio | `rounded-md` |
+| `table` | Relleno | `bg-surface-2` |
+| `body background` | Relleno | `bg-page` |
+| `body background` | Radio | `rounded-sm` |
+| Toolbar `search` | Relleno | `bg-surface-1` |
+| Toolbar `search` | Borde | `border-caption` (grosor 1 px sin variable) |
+| Toolbar `search` | Radio | `rounded-sm` |
+| Toolbar `search` | Texto | `text-placeholder` |
+| Toolbar `tools` | Padding del botón | `p-2` |
+| Botón primario | Relleno / texto | `bg-action-base-solid` · `text-action-on-base` |
+| Botón terciario | Texto | `text-action-base` |
+| Title | Texto | `text-heading` |
+| Title | Gap | `gap-3` |
+| Chip `records` | Relleno / texto / radio | `bg-accent-gray` · `text-accent-gray` · `rounded-full` |
+| `_Table Cell` | Texto | `text-secondary` |
+| `_Table Cell` | Gap | `gap-1` / `gap-2` |
+| Celdas de `Table Column` | Relleno / borde | `bg-page` · `border-base` |
+| Celdas de `Table Column` | Radio | `rounded-xsm` |
+| Celdas de `Table Column` | Borde de acento (en algún estado) | `border-accent-primary` |
+| Table Info Cell | Borde inferior (`divider=true`) | `border-base` |
+| Table Info Cell `header` | Texto | `text-caption-1` |
 
 ## Motion y animaciones
 

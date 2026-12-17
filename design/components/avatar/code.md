@@ -48,15 +48,15 @@ Ninguno. Si el avatar es interactivo, el evento es del botón o enlace que lo en
 ## Composición
 
 - `Avatar` > texto de iniciales.
-- `AvatarGroup` > lista de `Avatar` superpuestos. Dentro del grupo cada `Avatar` pasa a `dimension/size-10` y lleva borde `color/border/on-color`.
+- `AvatarGroup` > lista de `Avatar` superpuestos. Dentro del grupo cada `Avatar` pasa a `size-9` y lleva borde `border-on-color`.
 
 ## Tokens por parte
 
 | Parte | Tokens |
 |---|---|
-| Avatar | `dimension/size-11`, `border/radius/full`, fondo `color/background/accent/<color>-solid` |
-| Iniciales | `body/xsm/bold` + `color/foreground/accent/on-<color>` |
-| Avatar en grupo | `dimension/size-10`; borde `border/width/md` + `color/border/on-color` |
+| Avatar | `size-10`, `rounded-full`, fondo `bg-accent-<color>-solid` |
+| Iniciales | `text-body-xsm-bold` + `text-accent-on-<color>` |
+| Avatar en grupo | `size-9`; borde `border-md` + `border-on-color` |
 | Grupo | separación −12 px (excepción documentada en `design/foundations/spacing.md`) |
 
 ## Comportamiento técnico

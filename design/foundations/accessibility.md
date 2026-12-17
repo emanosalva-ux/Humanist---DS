@@ -14,17 +14,17 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
 | Elementos deshabilitados | Exentos |
 
 - Se valida en los modos **Light y Dark**.
-- Pares pendientes de verificar: `color/foreground/placeholder` y `color/border/caption` sobre `color/background/surface-1`; `color/border/accent/primary` sobre `color/background/page`.
+- Pares pendientes de verificar: `text-placeholder` y `border-caption` sobre `bg-surface-1`; `border-accent-primary` sobre `bg-page`.
 
 ### 2. Foco visible
 
 - Todo elemento interactivo muestra un indicador de foco al recibir foco con teclado, y el foco nunca queda tapado por otros elementos (barras fijas, menús).
 - **Los componentes no dibujan su propio estado de foco.** En diseño se usa el componente **Focus Ring**:
   - Se pone el elemento interactivo en su propiedad `content` (intercambio de instancia).
-  - Dibuja un borde `color/border/action/primary-event` de `border/width/sm`, separado 4 px del elemento por todos los lados, que se estira con el contenido.
+  - Dibuja un borde `border-action-primary-event` de `border-sm`, separado 4 px del elemento por todos los lados, que se estira con el contenido.
   - Variante `radius` = `4` · `8` · `12` · `16` · `20` · `full` (radio del anillo): siempre la del radio del elemento + 4 px, para que el anillo quede concéntrico. Detalle en [Focus Ring](../components/focus-ring/usage.md).
 - En código, el indicador de foco reproduce el mismo anillo (`:focus-visible`).
-- Los elementos interactivos que ya tienen su propio estado `focus` en Paper (`Search` y los campos de texto, con el effect style `focus/ring`) no usan Focus Ring: se muestra su variante `state=focus`.
+- Los elementos interactivos que ya tienen su propio estado `focus` en Paper (`Search` y los campos de texto, con el effect style `shadow-focus-ring`) no usan Focus Ring: se muestra su variante `state=focus`.
 
 ### 3. Tamaño del área interactiva
 
@@ -48,7 +48,7 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
 ### 6. Texto y zoom
 
 - La interfaz funciona con zoom al 200 % sin perder contenido ni funciones.
-- `body/xsm` (12 px) solo para metadatos, helpers y contadores; nunca para texto principal.
+- `text-body-xsm-*` (12 px) solo para metadatos, helpers y contadores; nunca para texto principal.
 
 ### 7. Lectores de pantalla
 
@@ -69,9 +69,9 @@ El sistema cumple **WCAG 2.2, nivel AA**. Estas reglas aplican a todos los compo
 
 ## Tokens relacionados
 
-- Foco: componente `Focus Ring`, `color/border/action/primary-event`, `border/width/sm`, `border/radius/*`.
-- Effect style `focus/ring` (solo en componentes concretos).
-- `opacity/disabled`, `color/foreground/*`.
+- Foco: componente `Focus Ring`, `border-action-primary-event`, `border-sm`, `rounded-*`.
+- Effect style `shadow-focus-ring` (solo en componentes concretos).
+- `opacity-disabled`, `text-*`.
 
 ## Do / Don't
 

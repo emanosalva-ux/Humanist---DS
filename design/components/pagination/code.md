@@ -63,14 +63,14 @@ Componente `PaginationItem` (se exporta para poder insertarlo en el slot `pages`
 | Parte | Tokens |
 |---|---|
 | Contenedor | `justify-content: space-between`, alineado al centro |
-| `summary` | gap `space/level-2`; texto `body/sm/regular`, `color/foreground/secondary` |
-| `navigation` | gap `space/level-2` |
-| Lista de items | gap `space/level-1` |
-| Item | tamaño `dimension/size-9`, radio `border/radius/sm`, texto `body/sm/semibold` |
-| Item default | texto `color/foreground/action/primary` |
-| Item hover | fondo `color/background/action/secondary-event`, texto `color/foreground/action/primary` |
-| Item selected | fondo `color/background/action/primary-small-event`, texto `color/foreground/action/primary-event` |
-| Ellipsis | icono `ellipsis`, alto `dimension/size-6` |
+| `summary` | `gap-2`; texto `text-body-sm-regular`, `text-secondary` |
+| `navigation` | `gap-2` |
+| Lista de items | `gap-1` |
+| Item | tamaño `size-8`, radio `rounded-sm`, texto `text-body-sm-semibold` |
+| Item default | texto `text-action-primary` |
+| Item hover | fondo `bg-action-secondary-event`, texto `text-action-primary` |
+| Item selected | fondo `bg-action-primary-small-event`, texto `text-action-primary-event` |
+| Ellipsis | icono `ellipsis`, alto `h-4` |
 | Botones | tokens de `Button` |
 
 ## Comportamiento técnico
@@ -89,7 +89,7 @@ Componente `PaginationItem` (se exporta para poder insertarlo en el slot `pages`
 - `pageCount = 1`: `previous` y `next` deshabilitados; solo el número 1.
 - `page = 1`: `previous` deshabilitado. `page = pageCount`: `next` deshabilitado.
 - `totalItems = 0`: no se muestra la paginación; la tabla o el listado muestra su estado vacío.
-- Números de varias cifras: el item mide `dimension/size-9`; comprobar que caben números de 3 cifras.
+- Números de varias cifras: el item mide `size-8`; comprobar que caben números de 3 cifras.
 
 ## Referencias
 

@@ -6,7 +6,7 @@
     }
   },
   "text": {
-    "heading-h1": {
+    "h1": {
       "$type": "typography",
       "$value": {
         "fontFamily": "{typography.family}",
@@ -16,7 +16,7 @@
         "letterSpacing": "-0.0063em"
       }
     },
-    "heading-h2": {
+    "h2": {
       "$type": "typography",
       "$value": {
         "fontFamily": "{typography.family}",

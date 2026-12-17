@@ -43,9 +43,9 @@ Combinaciones existentes: `page`·`default`·`false`, `page`·`hover`·`false`, 
 
 | Item | Fondo | Contenido |
 |---|---|---|
-| `page` · `default` | sin fondo | `color/foreground/action/primary` |
-| `page` · `hover` | `color/background/action/secondary-event` | `color/foreground/action/primary` |
-| `page` · `default` · `selected=true` | `color/background/action/primary-small-event` | `color/foreground/action/primary-event` |
+| `page` · `default` | sin fondo | `text-action-primary` |
+| `page` · `hover` | `bg-action-secondary-event` | `text-action-primary` |
+| `page` · `default` · `selected=true` | `bg-action-primary-small-event` | `text-action-primary-event` |
 | `ellipsis` · `default` | sin fondo | icono `ellipsis` |
 
 No existen en Paper: `pressed` y `disabled` del item. El foco no es un estado del item: se dibuja con el componente **Focus Ring** (ver `design/foundations/accessibility.md`). Los estados de `previous`, `next` y `page-size` (incluido `disabled`) son los del `Button`.
@@ -54,15 +54,15 @@ No existen en Paper: `pressed` y `disabled` del item. El foco no es un estado de
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| `summary` | gap | `space/level-2` |
-| `showing`, `total` | texto | estilo `body/sm/regular` |
-| `showing`, `total` | color | `color/foreground/secondary` |
-| `navigation` | gap | `space/level-2` |
-| `pages` | gap | `space/level-1` |
-| Item | ancho y alto | `dimension/size-9` |
-| Item | radio | `border/radius/sm` |
-| Item `number` | texto | estilo `body/sm/semibold` |
-| Item `icon` (ellipsis) | alto | `dimension/size-6` |
+| `summary` | gap | `gap-2` |
+| `showing`, `total` | texto | estilo `text-body-sm-regular` |
+| `showing`, `total` | color | `text-secondary` |
+| `navigation` | gap | `gap-2` |
+| `pages` | gap | `gap-1` |
+| Item | ancho y alto | `size-8` |
+| Item | radio | `rounded-sm` |
+| Item `number` | texto | estilo `text-body-sm-semibold` |
+| Item `icon` (ellipsis) | alto | `h-4` |
 | `page-size`, `previous`, `next` | todo | tokens del `Button` |
 
 ## Motion y animaciones

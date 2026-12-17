@@ -71,7 +71,7 @@ Cada tabla puede variar su set de opciones según el módulo; el contenido concr
 ## Comportamiento
 
 - **Apertura:** al pulsar el botón que lo dispara. Se abre junto al disparador y se cierra al elegir una opción, al pulsar fuera o con Esc.
-- **`state` de cada opción:** `default`, `hover` (fondo `color/background/action/secondary-event`) y `disabled` (opacidad reducida, no se puede elegir).
+- **`state` de cada opción:** `default`, `hover` (fondo `bg-action-secondary-event`) y `disabled` (opacidad reducida, no se puede elegir).
 - **Scroll:** si el menú no cabe, se muestran `scroll-up` y `scroll-down` al inicio y al final del contenido.
 - **Elementos no interactivos:** `heading`, `separator` y los de scroll no reciben hover ni se eligen.
 

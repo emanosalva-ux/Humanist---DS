@@ -40,14 +40,14 @@ No acepta hijos. Se coloca entre dos elementos de un contenedor en flex o grid. 
 
 | Parte | Token |
 |---|---|
-| Grosor `sm` / `md` / `lg` | `border/width/sm` · `border/width/md` · `border/width/lg` |
-| Color `surface=default` | `color/border/base` |
-| Color `surface=on-surface` | `color/border/action/base` |
+| Grosor `sm` / `md` / `lg` | `border-sm` · `border-md` · `border-lg` |
+| Color `surface=default` | `border-base` |
+| Color `surface=on-surface` | `border-action-base` |
 
 ## Comportamiento técnico
 
 - El grosor es fijo; el largo rellena el eje largo del contenedor (`align-self: stretch` en vertical, `width: 100%` en horizontal).
-- El color cambia entre Light y Dark solo con `color/border/base`; `color/border/action/base` es el mismo en ambos modos.
+- El color cambia entre Light y Dark solo con `border-base`; `border-action-base` es el mismo en ambos modos.
 
 ## Casos límite
 

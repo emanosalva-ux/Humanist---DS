@@ -198,7 +198,7 @@
       "$type": "color",
       "$value": "{color.neutral.900}"
     },
-    "base": {
+    "default": {
       "$type": "color",
       "$value": "{color.neutral.800}"
     },

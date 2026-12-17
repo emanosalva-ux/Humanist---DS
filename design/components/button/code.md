@@ -63,15 +63,15 @@ En Paper los iconos vienen visibles por defecto y `size` es `sm`; en código no 
 
 | Parte | Tokens |
 |---|---|
-| Contenedor | `border/radius/sm`; padding y separación por tamaño (ver `style.md`) |
-| `primary` | `color/background/action/base-solid` · hover `base-solid-event` · contenido `color/foreground/action/on-base` |
-| `secondary` | borde `border/width/sm` + `color/border/base` · hover `color/background/action/secondary-event` · contenido `color/foreground/action/base` |
-| `tertiary` | hover `color/background/action/secondary-event` · contenido `color/foreground/action/base` |
-| `quaternary` | hover `color/background/action/secondary-event` · contenido `color/foreground/action/primary` |
-| `destructive` | `color/background/action/destructive` · hover `destructive-event` · contenido `color/foreground/action/destructive` |
-| Texto | `body/sm/semibold` |
-| Iconos | `dimension/size-7` |
-| `disabled` | `opacity/disabled` |
+| Contenedor | `rounded-sm`; padding y separación por tamaño (ver `style.md`) |
+| `primary` | `bg-action-base-solid` · hover `base-solid-event` · contenido `text-action-on-base` |
+| `secondary` | borde `border-sm` + `border-base` · hover `bg-action-secondary-event` · contenido `text-action-base` |
+| `tertiary` | hover `bg-action-secondary-event` · contenido `text-action-base` |
+| `quaternary` | hover `bg-action-secondary-event` · contenido `text-action-primary` |
+| `destructive` | `bg-action-destructive` · hover `destructive-event` · contenido `text-action-destructive` |
+| Texto | `text-body-sm-semibold` |
+| Iconos | `size-5` |
+| `disabled` | `opacity-disabled` |
 
 ## Comportamiento técnico
 

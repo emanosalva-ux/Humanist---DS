@@ -15,10 +15,10 @@ Auto layout vertical, centrado en ambos ejes, ancho fijo y alto ajustado al cont
 
 | Capa (Paper) | Descripción | Tokens |
 |---|---|---|
-| Contenedor | Padding 40 px · gap 24 px | `space/level-9` · `space/level-6` |
-| `texts` | Agrupa título y descripción. Gap 8 px | `space/level-2` |
-| `title` | Título | Estilo `body/md/bold` · `color/foreground/heading` |
-| `description` | Descripción | Estilo `body/sm/regular` · `color/foreground/caption-1` |
+| Contenedor | Padding 40 px · gap 24 px | `p-10` · `gap-6` |
+| `texts` | Agrupa título y descripción. Gap 8 px | `gap-2` |
+| `title` | Título | Estilo `text-body-md-bold` · `text-heading` |
+| `description` | Descripción | Estilo `text-body-sm-regular` · `text-caption-1` |
 | `action` | Instancia de `Button` `primary` `lg` | Ver [Button](../button/style.md). Visible con `showAction` |
 
 El set no incluye ilustración (ver «Por confirmar» en [Código](code.md#por-confirmar-en-paper)).
@@ -36,7 +36,7 @@ El set no incluye ilustración (ver «Por confirmar» en [Código](code.md#por-c
 
 | `background` | Relleno | Radio |
 |---|---|---|
-| `true` | `color/background/surface-2` | `border/radius/md` (12 px) |
+| `true` | `bg-surface-2` | `rounded-md` (12 px) |
 | `false` | Ninguno (transparente) | Ninguno |
 
 ## Estados
@@ -47,15 +47,15 @@ Sin estados de interacción. El botón tiene los suyos.
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| Contenedor | Padding | `space/level-9` |
-| Contenedor | Gap | `space/level-6` |
-| Contenedor `background=true` | Relleno | `color/background/surface-2` |
-| Contenedor `background=true` | Radio | `border/radius/md` |
-| `texts` | Gap | `space/level-2` |
-| `title` | Color | `color/foreground/heading` |
-| `title` | Tipografía | `body/md/bold` (`typography/size/md`, `line-height/md`, `weight/bold`) |
-| `description` | Color | `color/foreground/caption-1` |
-| `description` | Tipografía | `body/sm/regular` (`typography/size/sm`, `line-height/sm`, `weight/regular`) |
+| Contenedor | Padding | `p-10` |
+| Contenedor | Gap | `gap-6` |
+| Contenedor `background=true` | Relleno | `bg-surface-2` |
+| Contenedor `background=true` | Radio | `rounded-md` |
+| `texts` | Gap | `gap-2` |
+| `title` | Color | `text-heading` |
+| `title` | Tipografía | `text-body-md-bold` (`typography/size/md`, `line-height/md`, `weight/bold`) |
+| `description` | Color | `text-caption-1` |
+| `description` | Tipografía | `text-body-sm-regular` (`typography/size/sm`, `line-height/sm`, `weight/regular`) |
 | `action` | Instancia | [Button](../button/style.md#tokens) `primary` `lg` |
 
 ## Motion y animaciones

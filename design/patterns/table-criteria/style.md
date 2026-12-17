@@ -11,19 +11,19 @@ sync: pending-docs
 
 ## Anatomía
 
-`_Table Criteria`: auto layout vertical, gap `space/level-2` (8 px), padding superior 16 px e inferior 4 px (vinculados a variables), sin padding lateral. Alto ajustado al contenido; ancho fijo, el de la tabla.
+`_Table Criteria`: auto layout vertical, `gap-2` (8 px), padding superior 16 px e inferior 4 px (vinculados a variables), sin padding lateral. Alto ajustado al contenido; ancho fijo, el de la tabla.
 
-Dentro, una fila horizontal con gap `space/level-2`, en este orden:
+Dentro, una fila horizontal con `gap-2`, en este orden:
 
 | # | Capa | Qué es | Visible |
 |---|---|---|---|
 | 1 | `sort chip` | `Badge Filter` con icono izquierdo `arrow-down-up` y `x` a la derecha | `showSort` (por defecto `true`) |
 | 2 | `divider` | Divisor `orientation=vertical`, `size=sm`, `surface=default` (1 × 20 px) | `showDivider` (por defecto `true`) |
-| 3 | `↳ filters` | Slot con los `filter chip` (`Badge Filter` con `list-filter` y `x`), gap `space/level-2` | `showFilters` (por defecto `true`) |
+| 3 | `↳ filters` | Slot con los `filter chip` (`Badge Filter` con `list-filter` y `x`), `gap-2` | `showFilters` (por defecto `true`) |
 | 4 | `clear` | `Button` `type=tertiary`, `size=sm`, sin iconos, label "Limpiar todo" | `showClear` (por defecto `true`) |
 | 5 | `ScrollBar` | `ScrollBar` `orientation=horizontal`, para cuando los chips no caben | `showScroll` (por defecto `false`) |
 
-En `Table Toolbar`, dentro del grupo `tools` (gap `space/level-1`):
+En `Table Toolbar`, dentro del grupo `tools` (`gap-1`):
 
 | Capa | Qué es | Visible |
 |---|---|---|
@@ -48,10 +48,10 @@ Los estados de interacción de cada pieza son los de `Badge Filter` y `Button`.
 
 | Parte | Propiedad | Token |
 |---|---|---|
-| Contenedor | Gap | `space/level-2` |
+| Contenedor | Gap | `gap-2` |
 | Contenedor | Padding superior / inferior | 16 px / 4 px (vinculados en Paper) |
-| Fila de chips | Gap | `space/level-2` |
-| Divisor | Color / grosor | `color/border/base` · `border/width/sm` |
+| Fila de chips | Gap | `gap-2` |
+| Divisor | Color / grosor | `border-base` · `border-sm` |
 | Chips | — | Ver [Badge Filter](../../components/badge/style.md#tokens) |
 | "Limpiar todo" | — | Ver [Button](../../components/button/style.md) `tertiary` `sm` |
 

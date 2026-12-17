@@ -39,7 +39,7 @@ Lanza una acción: guardar, continuar, cancelar, abrir un menú. Es el elemento 
 | `primary` | La acción principal de la pantalla o del bloque. Una por zona | "Guardar", "Agendar cita" |
 | `secondary` | Acciones importantes que no son la principal | "Exportar", "Cancelar" en un formulario |
 | `tertiary` | Acciones de baja prioridad o repetidas, sin fondo | "Ver más", acciones de una fila |
-| `quaternary` | Casos específicos de la interfaz. Como `tertiary`, pero con el contenido en `color/foreground/action/primary` | Botón de expandir y colapsar el sidebar |
+| `quaternary` | Casos específicos de la interfaz. Como `tertiary`, pero con el contenido en `text-action-primary` | Botón de expandir y colapsar el sidebar |
 | `destructive` | Acciones que borran o anulan algo | "Eliminar registro" |
 
 ## Do / Don't
@@ -61,7 +61,7 @@ Lanza una acción: guardar, continuar, cancelar, abrir un menú. Es el elemento 
 ## Comportamiento
 
 - Al pulsarlo (click, Enter o Espacio) ejecuta la acción.
-- `hover`: cambia el fondo. `disabled`: todo el botón con `opacity/disabled` y no responde.
+- `hover`: cambia el fondo. `disabled`: todo el botón con `opacity-disabled` y no responde.
 - El foco se muestra con el componente Focus Ring (ver `accessibility.md`).
 - `Split Button`: la parte izquierda ejecuta la acción principal; la flecha de la derecha abre un menú con las acciones relacionadas. Solo se usa en `primary` y `md`.
 - Si la acción tarda, el botón no debe poder pulsarse dos veces. No existe estado de carga en Paper.
