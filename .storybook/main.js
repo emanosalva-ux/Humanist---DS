@@ -36,7 +36,7 @@ const config = {
         'Plantillas',
         ELEMENT_PAGES,
         'Tokens',
-        ['Guía de tokens', 'Mapeo a Tailwind'],
+        ['Guía de tokens', 'Mapeo a Tailwind', 'Relaciones entre tokens'],
       ],
     },
   ],
