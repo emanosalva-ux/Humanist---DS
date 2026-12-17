@@ -1,5 +1,5 @@
 {
-  "name": "@greenapps-group/ds-humanist",
+  "name": "@emanosalva-ux/ds-humanist",
   "type": "module",
   "scripts": {
     "tokens": "node tokens/build.mjs",
@@ -22,6 +22,10 @@
   },
   "version": "2.0.0-alpha.0",
   "description": "Tokens de ds-humanist para Tailwind 4 y Paper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emanosalva-ux/Humanist---DS.git"
+  },
   "files": [
     "build/tokens/"
   ],
@@ -31,6 +35,6 @@
     "./paper-tokens.json": "./build/tokens/paper-tokens.json"
   },
   "publishConfig": {
-    "registry": "https://gitlab.com/api/v4/projects/greenapps-group%2Fds-humanist/packages/npm/"
+    "registry": "https://npm.pkg.github.com"
   }
 }

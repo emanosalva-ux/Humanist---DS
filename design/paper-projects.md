@@ -73,6 +73,6 @@ Las notas se hacen con el componente `DS/Notas` de `Humanist - DS` (no con `Card
 
 Todas llevan además: tipo, título corto, pantalla o elemento al que aplican, y fecha y autor.
 
-- **Enlace:** el texto de «Archivo repo» (solo el nombre del archivo) lleva un hipervínculo a GitLab con el archivo y el ancla del encabezado, p. ej. `https://gitlab.com/greenapps-group/ds-humanist/-/blob/main/design/copy/agenda-citas.md#<ancla>`. Solo se pone cuando el archivo ya está en `main`, para que no dé 404. Si un encabezado cambia, hay que regenerar el enlace.
+- **Enlace:** el texto de «Archivo repo» (solo el nombre del archivo) lleva un hipervínculo a GitHub con el archivo y el ancla del encabezado, p. ej. `https://github.com/emanosalva-ux/Humanist---DS/blob/main/design/copy/agenda-citas.md#<ancla>`. Solo se pone cuando el archivo ya está en `main`, para que no dé 404. Si un encabezado cambia, hay que regenerar el enlace.
 - **Estado del copy:** se rellena automáticamente leyendo la columna Estado (`Propuesto` o `Aprobado`) en `design/copy/`. Si el copy cambia, la nota queda desactualizada hasta regenerarla; por eso lleva fecha.
 - **No se incluyen** en las notas permisos, criterios de aceptación, accesibilidad ni flujo por pantalla: ya están en la especificación.

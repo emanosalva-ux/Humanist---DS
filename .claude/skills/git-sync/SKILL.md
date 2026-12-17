@@ -1,13 +1,13 @@
 ---
 name: git-sync
-description: Sincroniza el repositorio local de ds-humanist con GitLab (trae main, la rama base y la rama actual) sin subir nada. Úsalo cuando el usuario ejecute /git-sync o pida sincronizar o actualizar el repositorio.
+description: Sincroniza el repositorio local de ds-humanist con GitHub (trae main, la rama base y la rama actual) sin subir nada. Úsalo cuando el usuario ejecute /git-sync o pida sincronizar o actualizar el repositorio.
 argument-hint: ""
 model: haiku
 effort: low
 metadata:
   author: "practicanteux (GreenApps)"
   source: "ds-humanist"
-  version: "1.1.0"
+  version: "1.2.0"
   created: "2026-12-01"
 ---
 

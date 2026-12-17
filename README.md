@@ -30,7 +30,7 @@ Documentación, tokens y reglas del design system Humanist de GreenApps. Es la f
 1. Clona el repositorio:
 
    ```
-   git clone https://gitlab.com/greenapps-group/ds-humanist.git
+   git clone https://github.com/emanosalva-ux/Humanist---DS.git
    ```
 
 2. Abre la carpeta con Claude Code y ejecuta `/ds-help` para ver los comandos y agentes disponibles.
@@ -45,12 +45,12 @@ npm run storybook
 
 Se abre en http://localhost:6006. Las páginas se generan a partir de los `.md` cada vez que arranca: para cambiar la documentación, edita el `.md`, no `storybook/docs/`. Esas páginas también se guardan en el repositorio: si añades, quitas o renombras un `.md`, ejecuta `npm run docs` y sube los cambios de `storybook/docs/`. `npm run build-storybook` genera el sitio estático en `storybook-static/`.
 
-También se publica en GitLab Pages: cada cambio en `v2` lanza `.gitlab-ci.yml`, que compila Storybook y lo publica. La dirección está en GitLab › Deploy › Pages.
+También se publica en GitHub Pages: cada cambio en `v2` lanza `.github/workflows/storybook.yml`, que compila Storybook y lo publica. La dirección está en GitHub › Settings › Pages.
 
 ## Cómo proponer cambios
 
 1. Crea una rama desde `main` con un nombre descriptivo, por ejemplo `docs/button`.
 2. Haz los cambios y regístralos en `CHANGELOG.md`.
-3. Sube la rama y abre un merge request hacia `main` para que se revise.
+3. Sube la rama y abre un pull request hacia `main` para que se revise.
 
-Nada llega a `main` sin pasar por un merge request.
+Nada llega a `main` sin pasar por un pull request.

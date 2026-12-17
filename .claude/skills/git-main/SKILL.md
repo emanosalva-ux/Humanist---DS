@@ -1,6 +1,6 @@
 ---
 name: git-main
-description: Sube los cambios de ds-humanist directamente a la rama base indicada en CLAUDE.md (commit en una rama, merge sin merge request y push). Úsalo solo cuando el usuario ejecute /git-main.
+description: Sube los cambios de ds-humanist directamente a la rama base indicada en CLAUDE.md (commit en una rama, merge sin pull request y push). Úsalo solo cuando el usuario ejecute /git-main.
 argument-hint: "[descripción del cambio]"
 disable-model-invocation: true
 model: sonnet
@@ -16,7 +16,7 @@ metadata:
 
 Argumento recibido: `$ARGUMENTS`
 
-Esta skill **se salta la revisión por merge request**. Úsala solo para cambios pequeños o ya revisados. La **rama base** es la que indica `CLAUDE.md` (sección «Rama base»); en lo que sigue, `<base>` es esa rama. Pese al nombre del comando, solo fusiona en `main` cuando la rama base es `main`. Git no está en el PATH: usa `"/c/Program Files/Git/cmd/git.exe"` (Bash) o `& "C:\Program Files\Git\cmd\git.exe"` (PowerShell).
+Esta skill **se salta la revisión por pull request**. Úsala solo para cambios pequeños o ya revisados. La **rama base** es la que indica `CLAUDE.md` (sección «Rama base»); en lo que sigue, `<base>` es esa rama. Pese al nombre del comando, solo fusiona en `main` cuando la rama base es `main`. Git no está en el PATH: usa `"/c/Program Files/Git/cmd/git.exe"` (Bash) o `& "C:\Program Files\Git\cmd\git.exe"` (PowerShell).
 
 1. **Revisa qué se sube.** `git status -sb` y `git diff --stat`. Si no hay cambios, dilo y termina. Si ves archivos con secretos (`.env`, `settings.local.json`, credenciales), no los incluyas y avisa.
 2. **Parte de la rama base actualizada.** `git fetch origin`; guarda los cambios con `git stash -u`, cambia a `<base>`, `git pull --ff-only origin <base>`, crea una rama con el mismo criterio de nombres que `/git-mr` (`docs/`, `config/`, `paper/`, `fix/`) y recupera los cambios con `git stash pop`. Si hay conflictos, detente y explícalos.
