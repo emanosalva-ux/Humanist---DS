@@ -90,9 +90,9 @@ Para trabajar con el repositorio:
 
 | Comando | Qué hace |
 |---|---|
-| `/git-sync` | Trae los cambios de GitLab (main y la rama actual) sin subir nada |
-| `/git-mr [rama]` | Commit en una rama nueva, push y enlace para abrir el merge request |
-| `/git-main [descripción]` | Commit, merge directo a `main` y push, sin merge request. Solo para cambios pequeños o ya revisados |
+| `/git-sync` | Trae los cambios de GitHub (main y la rama actual) sin subir nada |
+| `/git-mr [rama]` | Commit en una rama nueva, push y enlace para abrir el pull request |
+| `/git-main [descripción]` | Commit, merge directo a `main` y push, sin pull request. Solo para cambios pequeños o ya revisados |
 
 ## Diseñar una funcionalidad
 
@@ -111,6 +111,6 @@ Los cambios nacen en el repositorio, no en Paper:
 1. `ds-architect` propone el cambio en `design/` o `tokens/`, lo aplica cuando lo apruebas, lo registra en `CHANGELOG.md` y marca `sync: pending-code`.
 2. `storybook-dev` implementa los elementos con `sync: pending-code` y los deja en `up-to-date`.
 3. Si cambian los tokens, `npm run tokens` regenera `build/tokens/paper-tokens.json` para importarlo en Paper. Si cambia un componente, `paper-designer` lo actualiza en Paper.
-4. Los cambios se suben en una rama nueva con un merge request para revisarlos antes de llegar a `main`.
+4. Los cambios se suben en una rama nueva con un pull request para revisarlos antes de llegar a `main`.
 
 Cada lunes a las 7:00 se lanza un recordatorio de revisión que no cambia nada sin tu autorización.

@@ -1,6 +1,6 @@
 ---
 name: git-mr
-description: Sube los cambios de ds-humanist a una rama nueva en GitLab y deja el enlace para abrir el merge request hacia la rama base (ver CLAUDE.md). No fusiona. Úsalo solo cuando el usuario ejecute /git-mr.
+description: Sube los cambios de ds-humanist a una rama nueva en GitHub y deja el enlace para abrir el pull request hacia la rama base (ver CLAUDE.md). No fusiona. Úsalo solo cuando el usuario ejecute /git-mr.
 argument-hint: "[nombre de rama o descripción del cambio]"
 disable-model-invocation: true
 model: sonnet
@@ -8,11 +8,11 @@ effort: low
 metadata:
   author: "practicanteux (GreenApps)"
   source: "ds-humanist"
-  version: "1.1.0"
+  version: "1.2.0"
   created: "2026-12-01"
 ---
 
-# Subir cambios con merge request
+# Subir cambios con pull request
 
 Argumento recibido: `$ARGUMENTS`
 
@@ -23,4 +23,4 @@ La **rama base** es la que indica `CLAUDE.md` (sección «Rama base»); en lo qu
 3. **Nombre de la rama:** el del argumento, o uno descriptivo en kebab-case con prefijo según el contenido: `docs/` (documentación), `config/` (agentes, skills, configuración), `paper/` (registro de cambios de la librería), `fix/` (correcciones). Si la rama ya existe en `origin`, elige otro nombre.
 4. **Commit:** `git add -A` y un mensaje en español, en imperativo, con una primera línea de menos de 72 caracteres y, si hay varios cambios, viñetas debajo. Termina el mensaje con la línea de coautoría que indique la sesión.
 5. **Sube la rama:** `git push -u origin <rama>`.
-6. **No fusiones.** Recuerda al usuario que marque «Delete source branch» al fusionar el merge request, que compruebe que su destino es `<base>` y que luego ejecute `/git-sync` para limpiar la rama local. Devuélvele el hash del commit, la lista de archivos incluidos y el enlace para abrir el merge request con la rama base como destino: `https://gitlab.com/greenapps-group/ds-humanist/-/merge_requests/new?merge_request%5Bsource_branch%5D=<rama>&merge_request%5Btarget_branch%5D=<base>` (no el que imprime GitLab, que apunta a `main`).
+6. **No fusiones.** Recuerda al usuario que pulse «Delete branch» tras fusionar el pull request, que compruebe que su destino es `<base>` y que luego ejecute `/git-sync` para limpiar la rama local. Devuélvele el hash del commit, la lista de archivos incluidos y el enlace para abrir el pull request con la rama base como destino: `https://github.com/emanosalva-ux/Humanist---DS/compare/<base>...<rama>?expand=1` (no el que imprime GitHub, que apunta a la rama por defecto).
