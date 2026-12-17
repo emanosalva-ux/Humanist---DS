@@ -37,8 +37,10 @@ Si solo hay un componente pequeño, puedes saltarte este paso y dejar que `ds-ar
 
 ## 2. Preparar la rama
 
+`<base>` es la rama base que indica `CLAUDE.md` (sección «Rama base»).
+
 ```
-git switch main
+git switch <base>
 git pull
 git switch -c sync/figma-<AAAA-MM-DD>-<nombre-corto>
 ```
@@ -67,7 +69,7 @@ Guarda la lista de cambios aplicados.
 3. Con su autorización, haz commit y abre el merge request en GitLab:
 
 ```
-git push -u origin HEAD -o merge_request.create -o merge_request.target=main -o "merge_request.title=Sync Figma: <resumen>"
+git push -u origin HEAD -o merge_request.create -o merge_request.target=<base> -o "merge_request.title=Sync Figma: <resumen>"
 ```
 
-Nunca hagas push directamente a `main`. Termina con el enlace al merge request.
+Nunca hagas push directamente a `main` ni a `<base>`. Termina con el enlace al merge request.

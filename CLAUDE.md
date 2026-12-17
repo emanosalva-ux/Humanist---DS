@@ -2,6 +2,12 @@
 
 La fuente de verdad del sistema es `DESIGN.md`; léelo cuando la tarea toque el sistema.
 
+## Rama base
+
+Rama base: `v2`
+
+Es la rama de integración: las skills de git (`/git-mr`, `/git-main`, `/git-sync`), `/sync-figma` y `/design-feature` parten de ella y fusionan en ella. `main` conserva la versión vigente (etiqueta `v1.0.0`) hasta que la v2 esté lista; entonces se fusiona `v2` en `main`, se etiqueta `v2.0.0` y aquí se vuelve a poner `main`.
+
 ## Pendientes
 
 `PENDIENTES.md` es el registro de lo abierto y del avance. Actualízalo al terminar una tarea que abra o cierre un pendiente o que documente un elemento: marca la casilla, ajusta el resumen y mueve lo cerrado a "Resuelto".
