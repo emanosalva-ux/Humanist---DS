@@ -1,6 +1,5 @@
 node_modules/
 
 # Storybook
-storybook/docs/
 storybook-static/
 *storybook.log
