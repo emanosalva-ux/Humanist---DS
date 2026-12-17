@@ -2,7 +2,8 @@
 //
 // Los .md siguen siendo la única fuente de verdad: cada página MDX generada solo importa
 // su .md (con ?raw) y lo pinta con <DocPage>. No edites storybook/docs/ a mano: se borra
-// y se vuelve a crear cada vez que arranca o se construye Storybook.
+// y se vuelve a crear cada vez que arranca o se construye Storybook. Las páginas se guardan en
+// el repositorio: si añades, quitas o renombras un .md, sube también los cambios de storybook/docs/.
 //
 // Salida:
 //   storybook/docs/**/*.mdx   una página por archivo .md

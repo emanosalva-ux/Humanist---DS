@@ -43,7 +43,7 @@ npm install
 npm run storybook
 ```
 
-Se abre en http://localhost:6006. Las páginas se generan a partir de los `.md` cada vez que arranca: para cambiar la documentación, edita el `.md`, no `storybook/docs/`. `npm run build-storybook` genera el sitio estático en `storybook-static/`.
+Se abre en http://localhost:6006. Las páginas se generan a partir de los `.md` cada vez que arranca: para cambiar la documentación, edita el `.md`, no `storybook/docs/`. Esas páginas también se guardan en el repositorio: si añades, quitas o renombras un `.md`, ejecuta `npm run docs` y sube los cambios de `storybook/docs/`. `npm run build-storybook` genera el sitio estático en `storybook-static/`.
 
 ## Cómo proponer cambios
 
