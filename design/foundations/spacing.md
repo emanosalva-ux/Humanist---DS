@@ -73,7 +73,7 @@ Por ahora la app es solo Desktop.
 
 ## Tokens relacionados
 
-Variables de Figma: `.primitives` (`scale/*`), colecciones `spacing` (`space/*`) y `dimension` (`dimension/*`), `breakpoints` (`screen-*`). Exportadas en `tokens/size/` y `tokens/breakpoints/`; clases `p-level-N`, `gap-level-N`, `w-size-N`… y variantes `screen-<nombre>:`.
+Fuente: `tokens/size/` y `tokens/breakpoints/`; clases `p-level-N`, `gap-level-N`, `w-size-N`… y variantes `screen-<nombre>:`. En Paper se importan desde `build/tokens/paper-tokens.json`.
 
 ## Do / Don't
 

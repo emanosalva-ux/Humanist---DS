@@ -2,7 +2,6 @@
 name: Empty State
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=87-53
 storybook:
 last_synced: 2026-12-11
 sync: pending-code
@@ -21,9 +20,9 @@ sync: pending-code
 
 En código no hay `showAction`: la acción existe si se pasa `action`. El botón es `Button` `primary` `lg` por defecto; se sobrescribe (por ejemplo, `secondary` sin icono en `no-results`).
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | Componente `Empty State` | `EmptyState` |
 | `title` | `title` |
@@ -58,14 +57,13 @@ Ver [Estilo](style.md#tokens).
 - Título o descripción muy largos: el texto hace salto de línea, sin truncar.
 - `background=true` dentro de un contenedor con fondo propio: evitar; usar `background=false`.
 
-## Por confirmar en Figma
+## Por confirmar en Paper
 
 1. La descripción del set menciona una ilustración, pero no hay ninguna capa. Decidir si se añade o se retira de la descripción.
 2. El texto por defecto del botón es "Nuevo" con icono a la izquierda; confirmar si es intencional o un resto de la variante de ejemplo.
 3. Las instancias del botón en `Table` son una sobrescritura (`secondary`, sin icono); evaluar si `Empty State` debe exponer `type` e icono como propiedades.
-4. Los valores de color en Light y Dark no se resolvieron en Figma hasta el hex; se verificó el contraste desde los tokens exportados (ver [Accesibilidad](accessibility.md)).
+4. Los valores de color en Light y Dark no se resolvieron en Paper hasta el hex; se verificó el contraste desde los tokens exportados (ver [Accesibilidad](accessibility.md)).
 
 ## Referencias
 
-- Figma: component set `87:53` (página `87:20`).
 - Código y Storybook: pendientes.

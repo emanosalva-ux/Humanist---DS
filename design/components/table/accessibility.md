@@ -2,7 +2,6 @@
 name: Table
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=669-4424
 storybook:
 last_synced: 2026-12-10
 sync: pending-code

@@ -2,7 +2,6 @@
 name: ScrollBar
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=152-49
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -19,9 +18,9 @@ Implementación recomendada: estilos CSS sobre el scroll nativo (`::-webkit-scro
 | `orientation` | string | `vertical`, `horizontal` | `vertical` | Eje de desplazamiento |
 | `state` | string | `default`, `hover` | `default` | Solo para Storybook/documentación; en ejecución lo determina la interacción |
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | Componente `ScrollBar` | `ScrollBar` |
 | `orientation` | `orientation` |
@@ -29,7 +28,7 @@ Implementación recomendada: estilos CSS sobre el scroll nativo (`::-webkit-scro
 | Capas `arrow-start` / `arrow-end` | Partes `arrow-start` / `arrow-end` |
 | `thumb` `minHeight` (vertical) / `minWidth` (horizontal) → `dimension/size-8` | Largo mínimo del `thumb` |
 
-Los nombres coinciden 1:1 entre Figma y código.
+Los nombres coinciden 1:1 entre Paper y código.
 
 ## Eventos
 
@@ -69,5 +68,4 @@ Partes internas: flechas (`arrow-start`, `arrow-end`), `track`, `thumb`. No acep
 
 ## Referencias
 
-- Figma: component set `152:49` (página `152:20`).
 - Código y Storybook: pendientes.

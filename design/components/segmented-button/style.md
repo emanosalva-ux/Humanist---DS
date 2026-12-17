@@ -2,7 +2,6 @@
 name: Segmented Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=73-32
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -12,9 +11,9 @@ sync: pending-code
 
 ## Anatomía
 
-1. **Contenedor** (`Segmented Button`, en Figma `Segmented Button`): auto layout horizontal que ajusta su tamaño al contenido.
+1. **Contenedor** (`Segmented Button`, en Paper `Segmented Button`): auto layout horizontal que ajusta su tamaño al contenido.
 2. **Slot `items`**: auto layout horizontal. Solo admite instancias de la pieza interna.
-3. **Item** (pieza interna; en Figma `Segmented Button Item`, publicado para poder insertarlo en el slot desde otros archivos): cada segmento. Auto layout horizontal con:
+3. **Item** (pieza interna; en Paper `Segmented Button Item`, publicado para poder insertarlo en el slot desde otros archivos): cada segmento. Auto layout horizontal con:
    - `icon` (opcional, intercambiable; por defecto `folder-closed`).
    - `label` (texto, siempre visible).
 
@@ -24,7 +23,7 @@ El contenedor no tiene variantes; solo el slot `items`.
 
 El item tiene:
 
-| Propiedad (Figma) | Tipo | Valores | Por defecto |
+| Propiedad (Paper) | Tipo | Valores | Por defecto |
 |---|---|---|---|
 | `label` | Texto | — | "Opción" |
 | `showIcon` | Booleano | `true`, `false` | `true` |
@@ -42,7 +41,7 @@ No tiene hover ni disabled.
 | No seleccionado (`selected=false`) | Ninguno (se ve el fondo del contenedor) | `color/foreground/secondary` | — |
 | Seleccionado (`selected=true`) | `color/background/page` | `color/foreground/base` | Effect style `elevation/1` |
 
-Foco: no está definido en Figma (ver accessibility.md).
+Foco: no está definido en Paper (ver accessibility.md).
 
 ## Tokens
 
@@ -70,14 +69,10 @@ Foco: no está definido en Figma (ver accessibility.md).
 
 <!-- Duración y easing con tokens de design/foundations/motion.md -->
 
-No definido en Figma.
+No definido en Paper.
 
 ## Responsive
 
 - Ancho: el contenedor abraza su contenido (hug) y cada segmento se ajusta a su texto e icono.
 - El alto del item resulta del padding y del contenido; no hay token de alto.
-- Texto largo: no se trunca (truncado desactivado en `label` en Figma); el item crece con el texto.
-
-## Referencias
-
-- Figma: contenedor `73:32`, item `73:31`.
+- Texto largo: no se trunca (truncado desactivado en `label` en Paper); el item crece con el texto.

@@ -2,7 +2,6 @@
 name: Search
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=153-21
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -22,7 +21,7 @@ sync: pending-code
 
 ## Variantes
 
-Tres propiedades de variante en Figma: `state` = `default` (por defecto) · `focus` · `disabled`; `filled` = `false` (por defecto) · `true`; `open` = `false` (por defecto) · `true`. Combinaciones existentes: `default/false/false`, `default/true/false`, `focus/false/false`, `focus/true/true`, `disabled/false/false`. Un único tamaño. Vacío y relleno se distinguen por el color del texto `value` (`placeholder` = vacío, `base` = relleno).
+Tres propiedades de variante en Paper: `state` = `default` (por defecto) · `focus` · `disabled`; `filled` = `false` (por defecto) · `true`; `open` = `false` (por defecto) · `true`. Combinaciones existentes: `default/false/false`, `default/true/false`, `focus/false/false`, `focus/true/true`, `disabled/false/false`. Un único tamaño. Vacío y relleno se distinguen por el color del texto `value` (`placeholder` = vacío, `base` = relleno).
 
 ## Estados
 
@@ -53,12 +52,8 @@ Tres propiedades de variante en Figma: `state` = `default` (por defecto) · `foc
 
 ## Motion y animaciones
 
-Sin definir en Figma.
+Sin definir en Paper.
 
 ## Responsive
 
-El ancho se adapta al contenedor (320 es el ancho de muestra en Figma); alto fijo de una línea.
-
-## Referencias
-
-- Figma: `Search` (node `153:21`); menú `UDL/Dropdown Menu` (node `121:205`).
+El ancho se adapta al contenedor (320 es el ancho de muestra en Paper); alto fijo de una línea.

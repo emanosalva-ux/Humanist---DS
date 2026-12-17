@@ -2,7 +2,6 @@
 name: Radio Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=150-72
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -91,7 +90,7 @@ No hay estados de hover ni pressed. El foco no es un estado del componente: se d
 
 ## Motion y animaciones
 
-Sin animaciones definidas en Figma.
+Sin animaciones definidas en Paper.
 
 ## Responsive
 
@@ -100,5 +99,4 @@ Sin animaciones definidas en Figma.
 
 ## Referencias
 
-- Figma: grupo `150:72`, opción `150:45`, control `150:38`.
 - `design/foundations/spacing.md`, `typography.md`, `color.md`, `shape.md`.

@@ -2,7 +2,6 @@
 name: Avatar
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=55-30
 storybook:
 last_synced: 2026-12-01
 sync: pending-code
@@ -64,5 +63,4 @@ Tamaño fijo; no cambia con el ancho de pantalla. El grupo crece en horizontal s
 
 ## Referencias
 
-- Figma: avatar `55:30`, grupo `137:24`.
 - `design/foundations/color.md`, `typography.md`, `shape.md`, `spacing.md`.

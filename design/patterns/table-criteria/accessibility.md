@@ -2,7 +2,6 @@
 name: Table Criteria
 type: pattern
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=212-430
 storybook:
 last_synced: 2026-12-02
 sync: pending-docs

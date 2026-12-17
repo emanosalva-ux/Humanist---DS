@@ -2,7 +2,6 @@
 name: Segmented Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=73-32
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -62,5 +61,4 @@ Alterna entre vistas o filtros excluyentes: solo un segmento puede estar selecci
 
 ## Referencias
 
-- Figma: página `🔗 Segmented Button`, componentes `Segmented Button` y `Segmented Button Item` (contenedor `73:32`, item `73:31`).
 - Documentación anterior: `DS - HUMANIST/components/segmented-button.md`.

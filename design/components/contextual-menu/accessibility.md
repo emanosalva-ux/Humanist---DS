@@ -2,7 +2,6 @@
 name: Contextual Menu
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=112-79
 storybook:
 last_synced: 2026-12-11
 sync: pending-code
@@ -39,7 +38,7 @@ Los atajos de teclado (`hotkey`) son opcionales; si se muestran, deben funcionar
 - Al abrir, el foco pasa a la primera opción habilitada.
 - Al cerrar con Esc o al elegir una opción, vuelve al botón que lo abrió, salvo que la acción lo haga desaparecer (por ejemplo, desactivar una fila que sale del listado): entonces pasa a la fila siguiente o al inicio de la tabla.
 - `heading`, `separator` y `scroll-*` no reciben foco.
-- Indicador de foco visible en la opción enfocada, con el estilo `hover` (fondo `color/background/action/secondary-event`) más el componente **Focus Ring** (ver `design/foundations/accessibility.md`). Pendiente confirmar el diseño del foco por teclado, que Figma no tiene.
+- Indicador de foco visible en la opción enfocada, con el estilo `hover` (fondo `color/background/action/secondary-event`) más el componente **Focus Ring** (ver `design/foundations/accessibility.md`). Pendiente confirmar el diseño del foco por teclado, que Paper no tiene.
 
 ## Lectores de pantalla (ARIA)
 

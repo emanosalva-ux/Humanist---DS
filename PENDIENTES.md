@@ -2,18 +2,18 @@
 
 Registro interno para la construcción del sistema: qué está abierto, qué falta documentar y en qué vamos. No es parte de la documentación del design system.
 
-Última actualización: 2026-12-16. La lista de componentes se leyó de la librería de Figma ese día.
+Última actualización: 2026-12-17. La lista de componentes se leyó de la librería ese día.
 
 ## Resumen
 
 | Qué | Documentado | Total |
 |---|---|---|
-| Componentes (una carpeta por página de Figma) | 14 | 38 |
+| Componentes (una carpeta por página de Paper) | 14 | 38 |
 | Patterns `Content/…` | 0 | 8 |
 | Table Criteria (pattern) | Parcial | 1 |
 | Template UI Shell | 0 | 1 |
 
-"Documentado" significa que existen los 4 archivos en `design/`. Ningún elemento tiene todavía código ni Storybook.
+"Documentado" significa que existen los 4 archivos en `design/`. Toda la documentación se ve ya en Storybook (`npm run storybook`), pero ningún elemento tiene todavía código ni stories.
 
 ## Abierto
 
@@ -30,14 +30,14 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 
 ### Decisiones por tomar
 
-- [ ] Checkbox: resolver los puntos de «Por confirmar en Figma» de `design/components/checkbox/code.md` (estado de error del grupo, nombre de capa `Frame 1`, texto sin salto de línea).
+- [ ] Checkbox: resolver los puntos de «Por confirmar en Paper» de `design/components/checkbox/code.md` (estado de error del grupo, nombre de capa `Frame 1`, texto sin salto de línea).
 - [ ] Focus Ring: decidir si se quitan de los preferidos de `content` los elementos con foco propio (`Search`, `_Input Field Control`, `_Field Dropdown`, `_Text Area Field`).
 - [ ] ScrollBar: cómo se ve la esquina cuando se cruzan las dos barras.
 - [ ] ScrollBar: si la barra y el color del `thumb` llevan transición.
 - [ ] Search: validar las propuestas de `placeholder`, `results`, `ariaLabel` y los eventos.
 - [ ] Table Criteria: qué hace la `x` del chip de orden (ocultarla o volver al orden por defecto).
 - [ ] Table, selección y exportación: confirmar qué significa "todos" (página o todos los filtrados), si la selección se conserva al paginar o filtrar, y si sin selección hay botón de exportar. Mover los labels "Exportar seleccionados ({n})" y "Exportar todo" a `design/copy/` cuando se defina el módulo.
-- [ ] Table: validar con el desarrollador las props de datos y eventos propuestas (`columns`, `rows`, `onSortChange`, `copyable`, etc.), y resolver los puntos de «Por confirmar en Figma» de `design/components/table/code.md`.
+- [ ] Table: validar con el desarrollador las props de datos y eventos propuestas (`columns`, `rows`, `onSortChange`, `copyable`, etc.), y resolver los puntos de «Por confirmar en Paper» de `design/components/table/code.md`.
 - [ ] Contextual Menu: confirmar si el menú "Fila" de HIS EP-02 (`4086:3466`, con "Editar") es una versión anterior; definir el foco por teclado y la transición de apertura.
 - [ ] Hotkeys (`design/foundations/hotkeys.md`): resolver las decisiones del borrador (alcance, teclas de una sola letra según WCAG 2.1.4, formato y Mac) y añadir los atajos de las demás pantallas a medida que aparezcan.
 - [ ] Table, columna de acciones: documentar las excepciones en las que Editar sí va en el menú, a medida que aparezcan.
@@ -51,7 +51,7 @@ Registro interno para la construcción del sistema: qué está abierto, qué fal
 - [ ] Copy recurrente "Activado" (toast) pendiente hasta resolver P-C.
 - [ ] Modal de desactivar: no hay copy para el botón en curso ("Desactivando…") ni se definió dónde se muestra el error al desactivar.
 
-### Huecos del sistema detectados en Motivos de negación (provisionales en Figma)
+### Huecos del sistema detectados en Motivos de negación (provisionales en Paper)
 
 Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos de negación` del archivo `HIS - EP-02 - Parametrización`.
 
@@ -62,16 +62,26 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 
 ### Tokens
 
-- [ ] `heading/.XXL`: tiene enlazado `typography/weight/black` (900), pero Manrope no llega a 900 y el estilo se ve en Bold (700). Exportado como `bold`; decidir el peso y corregir Figma.
-- [ ] Modo Mobile de `breakpoints`: pesos 450/550/650/750, todos los `screen-*` a 393 px y sin media query definida (hoy se activa con `data-viewport="mobile"`). Confirmar valores y cuándo se aplica.
-- [ ] Letter-spacing de `body/lg/*`: −0,04 % (−0,0004em) es casi nulo; confirmar si debía ser −0,4 %.
-- [ ] Nombres en Figma: `typography/paragraph-spacing/size N` lleva espacio y `body/md/semibold Underline` / `body/sm/Medium Underline` mezclan mayúsculas (ver `naming.md`).
-- [ ] `focus/ring`: el desenfoque de 2 px no está enlazado a `blur/2`.
-- [ ] Crear un comando para repetir la importación desde Figma.
+- [ ] Tablet: definir sus valores de tipografía (el breakpoint ya existe: `screen-tablet`, 820 px). Hoy, entre 820 y 1279 px se usan los de Desktop.
+- [ ] Tipografía Mobile (`breakpoints/mobile.json`): confirmar los pesos 450/550/650/750.
+- [ ] Letter-spacing de `text.body-lg-*`: −0,04 % (−0,0004em) es casi nulo; confirmar si debía ser −0,4 %.
+- [ ] `shadow.focus-ring`: el desenfoque de 2 px no está enlazado a `effects.shadow.blur.2`.
+- [ ] Actualizar en `DESIGN.md` y `design/` los nombres de tokens antiguos (`color/background/*`, `color/foreground/*`, `space/level-N`, `dimension/size-N`, `border/radius/*`…) a los nuevos (`bg.*`, `text.*`, `level-N`, `size-N`, `rounded.*`). Equivalencias en `tokens/MAPEO-TAILWIND.md`.
+- [ ] Importar en Paper `build/tokens/paper-tokens.json` y retirar los tokens con el esquema anterior (pendiente de aviso).
 - [ ] Definir cómo recibe la aplicación `theme.css` (copiarlo o publicar un paquete).
-- [ ] Revisar las 4 vulnerabilidades moderadas que reporta `npm audit` en dependencias de Style Dictionary.
 
-### Figma (según el CHANGELOG; confirmar si siguen abiertos)
+### Storybook
+
+- [ ] Empezar los componentes en React (a la espera de aviso). Antes, decidir TypeScript: Storybook avisa de que TypeScript 7 no trae la API que usa para leer las props; hay que añadir `typescript@^6`.
+- [ ] Cargar `build/tokens/theme.css` (Tailwind 4) en el preview cuando haya componentes.
+- [ ] Publicar Storybook (por ejemplo, GitLab Pages) y rellenar `storybook:` en los metadatos de cada elemento.
+- [ ] Decidir si `design/copy/` y `docs/ux/` (documentación de producto, no del sistema) entran en Storybook. Hoy quedan fuera, igual que `_element-template/`.
+
+### Paper sustituye a Paper
+
+- [ ] Si el recordatorio de revisión de los lunes (citado en `DESIGN.md`) es una rutina en la nube que lanzaba `/sync-figma`, actualizarla o retirarla: el comando ya no existe.
+
+### Librería en Paper (heredado de Paper; confirmar si siguen abiertos)
 
 - [ ] Página `🎨 Foundations`: versión del pie, umbral de columnas en Grid y resto de la auditoría.
 - [ ] Decisiones sobre nombres ambiguos tras el renombrado de propiedades.
@@ -81,7 +91,7 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 
 Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`_Nombre`) se documentan dentro de su componente.
 
-| ✓ | Página de Figma | Componentes que incluye | Notas |
+| ✓ | Página de Paper | Componentes que incluye | Notas |
 |---|---|---|---|
 | ✅ | Avatar | Avatar, Avatar Group | |
 | ✅ | Badge | Badge, Badge Filter | |
@@ -90,12 +100,12 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 | ⬜ | Calendar | Agenda Slot, Calendar Header, Calendar Panel, Timeline | |
 | ⬜ | Card | Card/Feedback, Card/KPI, Card/KPI Status, Card/KPI Status Group, Card/Patient, Card/Patient Detail, Card/Template Version, Card/Attention, Card/Detail, Card/Summary, Card/Table, Card/Panel, Card/Link, Profile Validation, Folder, Folder Group, Patient Table, RecordSections | Familia grande: puede necesitar varias carpetas |
 | ⬜ | Chart | Vertical Bar, Vertical Bar Segment, Horizontal Bar Segment, Horizontal Progress Bar, Horizontal Stacked Bar, Vertical Stacked Bar, Card/Chart, Chart/Detail, Chart/Vertical Stacked Bar, Chart/Horizontal Stacked Bar, Chart/KPI, Chart Detail Row, Chart Axis Tick | |
-| ✅ | Checkbox | Checkbox, Checkbox Item, Checkbox Group | Ver «Por confirmar en Figma» en `code.md` |
-| ✅ | Contextual Menu | Contextual Menu, Contextual Menu Item | Reglas de tablas incluidas. Ver «Por confirmar en Figma» en `code.md` |
+| ✅ | Checkbox | Checkbox, Checkbox Item, Checkbox Group | Ver «Por confirmar en Paper» en `code.md` |
+| ✅ | Contextual Menu | Contextual Menu, Contextual Menu Item | Reglas de tablas incluidas. Ver «Por confirmar en Paper» en `code.md` |
 | ⬜ | Date Picker | Date Picker/Standard, Date Picker/With Range | |
 | ✅ | Divider | Divider | |
 | ⬜ | Drawer | Form Drawer, Patient Drawer, Drawer Timeline | |
-| ✅ | Empty State | Empty State | Ver «Por confirmar en Figma» en `code.md` (ilustración, label "Nuevo") |
+| ✅ | Empty State | Empty State | Ver «Por confirmar en Paper» en `code.md` (ilustración, label "Nuevo") |
 | ⬜ | File Upload | File Upload, Dropzone, Uploaded File | |
 | ⬜ | Filter and Sort | Filter and Sort, Filter Row | |
 | ⬜ | Filter Button | Filter Button, Filter Button Group, Filter Bar | |
@@ -116,7 +126,7 @@ Marca la casilla cuando el elemento tenga sus 4 archivos. Las piezas internas (`
 | ⬜ | Sidebar | Sidebar, Sidebar Item, Sidebar Rail Button, Sidebar/Rail, Sidebar/Settings, Sidebar/Pages (con Item, Group, Rail, Rail Button, Rail Panels), Logo / His + Manager | |
 | ⬜ | Slider | Slider | |
 | ⬜ | Switch | Switch, Switch Group | |
-| ✅ | Table | Table, Table Toolbar, Table Title, Table Column, Table Info Column, Table Info Cell | Las props de datos y eventos de `code.md` son propuestas. Ver «Por confirmar en Figma» |
+| ✅ | Table | Table, Table Toolbar, Table Title, Table Column, Table Info Column, Table Info Cell | Las props de datos y eventos de `code.md` son propuestas. Ver «Por confirmar en Paper» |
 | ⬜ | Tabs | Tabs, Tabs Item | |
 | ⬜ | Timeline | Timeline, Timeline/Item | |
 | ⬜ | Toast | Toast | |
@@ -155,6 +165,8 @@ Carpeta `design/copy/` creada (README y plantilla). Falta redactar el copy de ca
 
 ## Resuelto
 
+- 2026-12-17 · Paper sustituye a Figma: retirados `/sync-figma` y `figma-reader`; `figma-designer` pasa a `paper-designer`. Agentes, skills, `DESIGN.md`, `CLAUDE.md` y la documentación hablan de Paper y enlazan su proyecto. Cerrados «Figma deja de ser fuente de verdad» y la revisión de `/sync-figma` y `/design-feature`.
+- 2026-12-17 · Tokens reestructurados con los grupos de Tailwind 4: el repositorio pasa a ser la única fuente de verdad, Paper sustituye a Figma y Style Dictionary se reemplaza por `tokens/build.mjs`. Cerrados por quedar sin efecto: peso de `heading/.XXL` (estilos con punto retirados), nombres con espacio de Figma, comando de importación desde Figma y avisos de `npm audit` de Style Dictionary.
 - 2026-12-17 · Exportadas a `tokens/` el resto de categorías de Figma: escala, espaciado, medidas, bordes, motion, sombras (piezas y effect styles), breakpoints y tipografía (variables y text styles). `build.mjs` genera sus variables y clases de Tailwind y desactiva las escalas por defecto.
 - 2026-12-17 · Tokens de color sincronizados con Figma: `color/text-icon` renombrado a `color/foreground` en `tokens/`, CSS generado y documentación.
 - 2026-12-16 · Focus Ring: contraste en Dark comprobado visualmente y aceptado; los elementos con foco propio no usan Focus Ring; los 4 px de separación van sin token a propósito; añadidas en Figma las variantes `radius=20` (`border/radius/xlg`) y `radius=full` (`border/radius/full`).

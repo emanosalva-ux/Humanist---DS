@@ -2,7 +2,6 @@
 name: Table
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=669-4424
 storybook:
 last_synced: 2026-12-10
 sync: pending-code
@@ -12,7 +11,7 @@ sync: pending-code
 
 ## Anatomía
 
-### Table (`669:4424`)
+### Table
 
 Ancho fijo, alto ajustado al contenido; el contenido interno llena el ancho. Raíz vertical, gap `space/level-6` (24 px):
 
@@ -34,7 +33,7 @@ Bloque de la tabla:
 | `ScrollBar` | `orientation=horizontal`, `state=default`. Visible con `showScrollbar` | Llena el ancho |
 | `pagination` | `Pagination`. Visible con `showPagination` | Llena el ancho. Gap de 16 px sin token en la capa |
 
-### Table Toolbar (`967:10619`)
+### Table Toolbar
 
 Fila horizontal, gap 8 px, sin padding. Tres grupos:
 
@@ -44,7 +43,7 @@ Fila horizontal, gap 8 px, sin padding. Tres grupos:
 | `tools` | Botones `tertiary` `md` de 36 × 36 px, icono `list-filter` (filtro) y `arrow-down-up` (orden) | `showFilter`, `showSort` |
 | `actions` | `Button` `tertiary` `md` (por ejemplo, icono `download`) y `Button` `primary` `md` (por ejemplo, icono `plus`) | `showActions`; dentro, `showTertiary` y `showPrimary` |
 
-### Table Title (`967:10592`)
+### Table Title
 
 Fila horizontal, gap `space/level-3` (12 px):
 
@@ -53,11 +52,11 @@ Fila horizontal, gap `space/level-3` (12 px):
 | `title` | Título del listado | Manrope Bold 20 · `color/foreground/heading` · estilo de texto |
 | `records` | Chip con icono `files` y el número de registros: `Badge` `filled` `gray` `md` | Relleno `color/background/accent/gray` · radio `border/radius/full` · padding `space/level-1` y `space/level-2` · texto Manrope SemiBold 14 `color/foreground/accent/gray` |
 
-### Table Column (`169:359`)
+### Table Column
 
-Columna vertical sin padding ni gap; ajustada al contenido. Se compone de encabezado y celdas `_Table Cell` (`169:215`). `showRow4`, `showRow5` y `showRow6` muestran u ocultan filas de ejemplo (por defecto, 4 y 5 visibles; 6 oculta).
+Columna vertical sin padding ni gap; ajustada al contenido. Se compone de encabezado y celdas `_Table Cell`. `showRow4`, `showRow5` y `showRow6` muestran u ocultan filas de ejemplo (por defecto, 4 y 5 visibles; 6 oculta).
 
-### _Table Cell (`169:215`)
+### _Table Cell
 
 Fila horizontal, padding horizontal 16 px, gap `space/level-1` (4 px) por defecto o `space/level-2` (8 px) en `primary`, `text`, `actions`, `number` y `progress`. `empty` lleva padding 12 / 16. Texto `color/foreground/secondary`.
 
@@ -79,7 +78,7 @@ Contenido de cada `type`:
 
 El icono `copy` (`showCopy`) solo se ve al pasar el cursor por la celda. Ver [Uso](usage.md#comportamiento).
 
-### Table Info Cell (`490:605`)
+### Table Info Cell
 
 Fila horizontal sin gap, padding horizontal 8 px:
 
@@ -89,7 +88,7 @@ Fila horizontal sin gap, padding horizontal 8 px:
 | `body` | 16 px | Copy/md/regular |
 | `badge` | 0 | Contiene un badge |
 
-### Table Info Column (`490:606`)
+### Table Info Column
 
 Columna vertical, ancho fijo 232 px, alto ajustado. Un `header` (`Table Info Cell` `type=header`, 44 px de alto) y el slot `rows` con las celdas de la columna.
 
@@ -106,7 +105,7 @@ Columna vertical, ancho fijo 232 px, alto ajustado. Un `header` (`Table Info Cel
 | `showPagination` | Booleana | `true` / `false` | `true` |
 | `columns` | Slot | `Table Column` | — |
 
-4 variantes en Figma. `skeletonLoading=true` existe solo con `state=default`: el esqueleto es el mismo para cualquier tipo de celda y tiene prioridad sobre `state` mientras cargan los datos. `none` existe solo con `skeletonLoading=false`.
+4 variantes en Paper. `skeletonLoading=true` existe solo con `state=default`: el esqueleto es el mismo para cualquier tipo de celda y tiene prioridad sobre `state` mientras cargan los datos. `none` existe solo con `skeletonLoading=false`.
 
 ### Table Toolbar
 
@@ -195,9 +194,8 @@ Sin definir. `skeletonLoading` muestra el esqueleto sin transición definida.
 
 ## Responsive
 
-Ancho fijo en Figma (928 px en la muestra). Si las columnas no caben, se desplaza en horizontal con `ScrollBar` (`showScrollbar`). El comportamiento por breakpoint, sobre todo en móvil, está pendiente.
+Ancho fijo en Paper (928 px en la muestra). Si las columnas no caben, se desplaza en horizontal con `ScrollBar` (`showScrollbar`). El comportamiento por breakpoint, sobre todo en móvil, está pendiente.
 
 ## Referencias
 
-- Figma: página `🔗 Table` `167:30`; `Table` `669:4424`, `Table Toolbar` `967:10619`, `Table Title` `967:10592`, `Table Column` `169:359`, `_Table Cell` `169:215`, `Table Info Cell` `490:605`, `Table Info Column` `490:606`, `_Table Criteria` `212:430`.
-- Pendientes de revisar en Figma: ver «Por confirmar en Figma» en [Código](code.md#por-confirmar-en-figma).
+- Pendientes de revisar en Paper: ver «Por confirmar en Paper» en [Código](code.md#por-confirmar-en-paper).

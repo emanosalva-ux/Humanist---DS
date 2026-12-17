@@ -2,7 +2,6 @@
 name: Checkbox
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=108-20
 storybook:
 last_synced: 2026-12-16
 sync: pending-code
@@ -90,14 +89,13 @@ No hay estados de hover ni pressed. El foco no es un estado del componente: se d
 
 ## Motion y animaciones
 
-Sin animaciones definidas en Figma.
+Sin animaciones definidas en Paper.
 
 ## Responsive
 
 - El grupo ajusta su ancho al contenido; las opciones ocupan todo el ancho del slot.
-- El texto de la opción está en ancho automático en Figma, así que no hace salto de línea. En código debe hacer salto de línea con la casilla alineada a la primera línea (ver [Código](code.md#comportamiento-técnico)).
+- El texto de la opción está en ancho automático en Paper, así que no hace salto de línea. En código debe hacer salto de línea con la casilla alineada a la primera línea (ver [Código](code.md#comportamiento-técnico)).
 
 ## Referencias
 
-- Figma: `Checkbox` `108:39`, `Checkbox Item` `108:46`, `Checkbox Group` `108:47`.
 - `design/foundations/spacing.md`, `typography.md`, `color.md`, `shape.md`, `iconography.md`.

@@ -14,7 +14,7 @@ Radios de borde y grosores de línea.
 
 ## Tokens relacionados
 
-Variables de Figma: colección `border` (`border/radius/*`, `border/width/*`). Exportadas en `tokens/shape/border.json`; los radios como clases `rounded-<tamaño>`.
+Fuente: `tokens/shape/border.json`; los radios como clases `rounded-<tamaño>`. En Paper se importan desde `build/tokens/paper-tokens.json`.
 
 ## Do / Don't
 

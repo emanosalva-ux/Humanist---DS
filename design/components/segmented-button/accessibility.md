@@ -2,7 +2,6 @@
 name: Segmented Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=73-32
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -37,7 +36,7 @@ sync: pending-code
 
 ## Contraste y tamaño
 
-Texto e iconos (mínimo 4,5:1), verificado con las variables de Figma:
+Texto e iconos (mínimo 4,5:1), verificado con las variables de Paper:
 
 | Par | Light | Dark |
 |---|---|---|

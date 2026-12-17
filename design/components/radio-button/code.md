@@ -2,7 +2,6 @@
 name: Radio Button
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=150-72
 storybook:
 last_synced: 2026-11-30
 sync: pending-code
@@ -32,17 +31,17 @@ Se exporta `RadioButtonGroup` (público) y `RadioButtonItem` (hijo del slot). El
 
 | Prop | Tipo | Valores | Por defecto | Descripción |
 |---|---|---|---|---|
-| `label` | string | — | "Opción" (Figma) | Texto de la opción |
+| `label` | string | — | "Opción" (Paper) | Texto de la opción |
 | `value` | string | — | — | Valor de la opción |
 | `state` | enum | `default`, `disabled` | `default` | Estado de interacción |
 
-`checked` no es prop de `RadioButtonItem`: la selección la gestiona el grupo con `value`. En Figma la opción tampoco expone `checked` porque vive dentro de un slot; se cambia en la instancia anidada `radio`.
+`checked` no es prop de `RadioButtonItem`: la selección la gestiona el grupo con `value`. En Paper la opción tampoco expone `checked` porque vive dentro de un slot; se cambia en la instancia anidada `radio`.
 
 **_RadioButtonControl** (interno): `checked` (`true`/`false`), `state` (`default`/`disabled`).
 
-## Correspondencia Figma ↔ código
+## Correspondencia Paper ↔ código
 
-| Propiedad en Figma | Prop en código |
+| Propiedad en Paper | Prop en código |
 |---|---|
 | `Radio Button Group` | `RadioButtonGroup` |
 | `Radio Button Item` | `RadioButtonItem` |
@@ -68,7 +67,7 @@ Se exporta `RadioButtonGroup` (público) y `RadioButtonItem` (hijo del slot). El
 
 - `RadioButtonGroup` > fila de etiqueta (`label`, `mandatory`, `info`) > lista de `RadioButtonItem` > `helper`.
 - `RadioButtonItem` > `_RadioButtonControl` + texto.
-- Los hijos solo pueden ser `RadioButtonItem` (en Figma el slot tiene `allowPreferredValuesOnly` con la opción como único valor).
+- Los hijos solo pueden ser `RadioButtonItem` (en Paper el slot tiene `allowPreferredValuesOnly` con la opción como único valor).
 - Solo disposición vertical.
 
 ## Tokens por parte
@@ -100,5 +99,4 @@ Se exporta `RadioButtonGroup` (público) y `RadioButtonItem` (hijo del slot). El
 
 ## Referencias
 
-- Figma: grupo `150:72`, opción `150:45`, control `150:38` (página `150:31`).
 - Código y story: pendientes.

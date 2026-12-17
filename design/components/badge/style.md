@@ -2,7 +2,6 @@
 name: Badge
 type: component
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=57-131
 storybook:
 last_synced: 2026-12-01
 sync: pending-code
@@ -42,7 +41,7 @@ Iconos por defecto: Badge `face-slightly-smiling` (de ejemplo) y `x`; Badge Filt
 
 `Badge` no tiene estados de interacción; sus iconos, incluida la `x`, son decorativos.
 
-`Badge Filter` tampoco tiene estados en Figma. La `x` es interactiva y su foco se dibuja con el componente **Focus Ring** (ver `design/foundations/accessibility.md`).
+`Badge Filter` tampoco tiene estados en Paper. La `x` es interactiva y su foco se dibuja con el componente **Focus Ring** (ver `design/foundations/accessibility.md`).
 
 ## Tokens
 
@@ -93,5 +92,4 @@ Ancho según el contenido; no cambia con el ancho de pantalla. El texto no hace 
 
 ## Referencias
 
-- Figma: badge `57:131`, filtro `273:5025`.
 - `design/foundations/color.md`, `typography.md`, `shape.md`, `spacing.md`.

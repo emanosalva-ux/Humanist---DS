@@ -2,7 +2,6 @@
 name: Table Criteria
 type: pattern
 status: draft
-figma: https://www.figma.com/design/zQRRhTBBmtvGPD735SJ20Y/Humanist---DS?node-id=212-430
 storybook:
 last_synced: 2026-12-02
 sync: pending-docs
@@ -16,9 +15,9 @@ sync: pending-docs
 
 Muestra, encima de una tabla, el orden y los filtros que se están aplicando a sus registros, y deja quitarlos. Así el usuario sabe siempre por qué ve esos registros y en qué orden.
 
-Es un pattern porque combina componentes que ya existen (`Badge Filter`, un divisor y `Button`) con reglas propias de contenido y orden. En Figma es la pieza interna `_Table Criteria`, que `Table` expone como `criteria ↴`.
+Es un pattern porque combina componentes que ya existen (`Badge Filter`, un divisor y `Button`) con reglas propias de contenido y orden. En Paper es la pieza interna `_Table Criteria`, que `Table` expone como `criteria ↴`.
 
-| Pieza | Nombre en Figma | Rol |
+| Pieza | Nombre en Paper | Rol |
 |---|---|---|
 | Chip de orden | `sort chip` (`Badge Filter`, icono `arrow-down-up`) | Orden aplicado a la tabla. Siempre uno |
 | Divisor | `divider` (divisor vertical `sm`) | Separa el orden de los filtros |
@@ -108,5 +107,4 @@ Es un pattern porque combina componentes que ya existen (`Badge Filter`, un divi
 
 ## Referencias
 
-- Figma: `_Table Criteria` (node `212:430`), `Table` (`669:4424`), `Table Toolbar` (`212:405`), `Badge Filter` (`273:5025`).
 - [content.md](../../foundations/content.md): mayúsculas, formatos y glosario de estados.

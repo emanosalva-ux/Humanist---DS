@@ -1,10 +1,10 @@
 # DESIGN.md — Design System Humanist
 
-Índice y punto de entrada del design system. Las reglas detalladas viven en `design/` y los valores en `tokens/`.
+Índice y punto de entrada del design system. Las reglas detalladas viven en `design/` y los valores en `tokens/`. El repositorio es la única fuente de verdad; el diseño se hace en Paper ([proyecto Humanist](https://app.paper.design/files/01MA2AWSY6C5P7DVYDMMKQEB3V)).
 
 ## Principios
 
-Principios que dirigen la dirección creativa de Humanist y de cada pantalla de HIS+ Manager (página `👋 Welcome` en Figma, frame `Design Principles`).
+Principios que dirigen la dirección creativa de Humanist y de cada pantalla de HIS+ Manager.
 
 ### Acompañar
 
@@ -24,6 +24,7 @@ Jerarquías claras, datos críticos destacados, estados siempre visibles, textos
 DESIGN.md                ← este índice
 CHANGELOG.md             ← historial de cambios del sistema
 tokens/                  ← valores (JSON, estándar DTCG): fuente de verdad
+storybook/               ← Storybook: muestra los .md de design/, tokens/ y la raíz (las páginas se generan, no se editan)
 docs/
 └── ux/                  ← especificación UX de cada funcionalidad (<funcionalidad>.md): flujos, pantallas, estados y criterios de aceptación
 design/
@@ -34,7 +35,7 @@ design/
 ├── templates/           ← estructura global de la aplicación: UI Shell (App, Focus, Settings)
 ├── decisions/           ← registro de decisiones (ADR)
 ├── element-types.md     ← reglas para decidir si algo es componente, pattern o template
-├── figma-projects.md    ← cómo se organizan los proyectos y archivos en Figma
+├── paper-projects.md    ← cómo se organizan los proyectos y archivos en Paper
 └── _element-template/   ← plantilla para crear un elemento nuevo
 ```
 
@@ -47,7 +48,7 @@ Cada componente, pattern o template tiene su propia carpeta (`design/components/
 | `usage.md` | UX, diseño | Propósito, cuándo usar, casos de uso, do/don't, contenido, comportamiento, relaciones |
 | `style.md` | Diseño, desarrollo | Anatomía, variantes, estados, tokens, motion, responsive |
 | `accessibility.md` | Todos | Rol, teclado, foco, ARIA, contraste, movimiento reducido |
-| `code.md` | Desarrollo | API/props, correspondencia Figma ↔ código, eventos, composición, casos límite |
+| `code.md` | Desarrollo | API/props, correspondencia Paper ↔ código, eventos, composición, casos límite |
 
 Los encabezados de cada archivo son fijos: no se renombran, porque los agentes los usan para encontrar la información.
 
@@ -60,7 +61,6 @@ Los cuatro archivos de un elemento empiezan con los mismos metadatos:
 name: Button
 type: component        # component | pattern | template
 status: stable         # draft | beta | stable | deprecated
-figma: <link>
 storybook: <link>
 last_synced: 2026-11-29
 sync: up-to-date       # up-to-date | pending-docs | pending-code
@@ -68,18 +68,18 @@ sync: up-to-date       # up-to-date | pending-docs | pending-code
 ```
 
 - No se usan elementos con `status: deprecated` en diseños ni código nuevos.
-- `sync` indica qué falta tras un cambio en Figma: `pending-docs` (falta documentar) o `pending-code` (falta implementar).
+- `sync` indica qué falta tras un cambio en el elemento: `pending-docs` (falta documentar) o `pending-code` (falta implementar). `last_synced` es la fecha de la última revisión.
 
 ## Qué lee cada agente
 
 | Agente | Foundations | Archivos de cada elemento | Otros |
 |---|---|---|---|
 | `ux-architect` | content, accessibility | `usage.md`, `accessibility.md` (sobre todo patterns y templates) | — |
-| `figma-designer` | color, typography, spacing, elevation, shape, motion, iconography, accessibility | `usage.md`, `style.md`, `accessibility.md` | `tokens/` |
+| `paper-designer` | color, typography, spacing, elevation, shape, motion, iconography, accessibility | `usage.md`, `style.md`, `accessibility.md` | `tokens/` |
 | `ds-architect` | todas | todos | `tokens/`, `decisions/`, `CHANGELOG.md` — es el responsable de mantenerlos |
 | `storybook-dev` | motion, accessibility | `style.md`, `accessibility.md`, `code.md` | `tokens/` |
 | `ux-writer` | naming, content | `design/copy/` y los que le indique `ds-architect` | Redacta documentación y copy (incluido el copy por módulo) a partir de especificaciones ya aprobadas (Sonnet) |
-| `ds-renamer` | naming | — | Aplica renombres en lote ya aprobados en Figma (Haiku) |
+| `ds-renamer` | naming | — | Aplica renombres en lote ya aprobados en Paper (Haiku) |
 | `eywa-reader` | — | — | Resume para `ux-architect` las historias de usuario de Eywa (Haiku) |
 
 ## Comandos disponibles
@@ -96,20 +96,21 @@ Para trabajar con el repositorio:
 
 ## Diseñar una funcionalidad
 
-`/design-feature <funcionalidad o historia de Eywa> [url de Figma]` encadena los agentes con una pausa de aprobación entre cada paso:
+`/design-feature <funcionalidad o historia de Eywa> [url de Paper]` encadena los agentes con una pausa de aprobación entre cada paso:
 
 1. `ux-architect`: especificación, a partir de las historias de Eywa.
 2. `ds-architect`: propone lo que falta en el sistema y solo aplica lo que apruebes.
-3. `figma-designer`: diseña en Figma y revisa la accesibilidad.
+3. `paper-designer`: diseña en Paper y revisa la accesibilidad.
 
-`ds-architect` nunca edita ni crea nada del sistema de diseño (documentación, tokens o librería de Figma) sin tu aprobación.
+`ds-architect` nunca edita ni crea nada del sistema de diseño (documentación, tokens o librería de Paper) sin tu aprobación.
 
-## Sincronización con Figma
+## Cambios en el sistema
 
-Cuando cambies algo en Figma, ejecuta `/sync-figma <url de Figma>`:
+Los cambios nacen en el repositorio, no en Paper:
 
-1. `ds-architect` compara Figma con `design/` y `tokens/`, actualiza la documentación, registra el cambio en `CHANGELOG.md` y marca `sync: pending-code`.
+1. `ds-architect` propone el cambio en `design/` o `tokens/`, lo aplica cuando lo apruebas, lo registra en `CHANGELOG.md` y marca `sync: pending-code`.
 2. `storybook-dev` implementa los elementos con `sync: pending-code` y los deja en `up-to-date`.
-3. Los cambios se suben en una rama nueva con un merge request para revisarlos antes de llegar a `main`.
+3. Si cambian los tokens, `npm run tokens` regenera `build/tokens/paper-tokens.json` para importarlo en Paper. Si cambia un componente, `paper-designer` lo actualiza en Paper.
+4. Los cambios se suben en una rama nueva con un merge request para revisarlos antes de llegar a `main`.
 
 Cada lunes a las 7:00 se lanza un recordatorio de revisión que no cambia nada sin tu autorización.
