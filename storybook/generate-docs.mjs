@@ -15,7 +15,7 @@ import { toId } from 'storybook/internal/csf';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const OUT = fileURLToPath(new URL('./docs/', import.meta.url));
-const COMPONENT = fileURLToPath(new URL('./components/DocPage.jsx', import.meta.url));
+const COMPONENT = fileURLToPath(new URL('./blocks/DocPage.jsx', import.meta.url));
 
 // Páginas sueltas: ruta del .md -> título en Storybook.
 const PAGES = {
