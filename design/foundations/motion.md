@@ -1,6 +1,6 @@
 # Motion
 
-Duraciones y curvas de las animaciones. Los valores viven en `tokens/motion/motion.json`. En Paper se importan desde `build/tokens/paper-tokens.json`.
+Duraciones y curvas de las animaciones. Los valores viven en `tokens/motion/motion.json`. En Paper se importan desde `build/tokens/semantic.css` con `/sync-paper`.
 
 ## Reglas de uso
 

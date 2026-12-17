@@ -53,24 +53,25 @@ npm run tokens:check
 
 | Salida | Para qué |
 |---|---|
-| `build/tokens/theme.css` | Tema de Tailwind 4 |
+| `build/tokens/primitives.css` | Primitivos (`--hs-*`): valores crudos, Desktop y Mobile |
+| `build/tokens/semantic.css` | Semánticos (Light y Dark) y tema de Tailwind 4; `/sync-paper` lo usa (con `primitives.css`) para llevar los tokens a Paper |
 | `build/tokens/classes.json` | Lista de las clases que genera el tema |
-| `build/tokens/paper-tokens.json` | Tokens para importar en Paper con `/sync-paper` (nombre, tipo, valor base y el otro modo en la descripción) |
 | `tokens/MAPEO-TAILWIND.md` | Tabla de equivalencias: token → Paper → variable de Tailwind → clases |
 | `tokens/CONTRASTE.md` | Revisión de contraste |
 
 `npm run tokens:check` genera y compila el tema con Tailwind (dependencia de desarrollo). Falla si falta una clase de `classes.json` o una variante, si existe una clase prohibida (`bg-red-500`, `text-page`, `top-4`…), si la fuente, la transición o las sombras por defecto no son las del sistema, o si el tema tiene una variable que se apunta a sí misma. Ejecútalo antes de subir cambios de tokens.
 
-### Cómo está hecho `theme.css`
+### Cómo está hecho el tema
 
 ```css
 @import "tailwindcss";
-@import "@emanosalva-ux/ds-humanist/theme.css";
+@import "@emanosalva-ux/ds-humanist/primitives.css";
+@import "@emanosalva-ux/ds-humanist/semantic.css";
 ```
 
-Impórtalo sin `layer(...)`: los bloques `:root` tienen que quedar fuera de capas.
+Impórtalos sin `layer(...)` y en este orden: los bloques `:root` tienen que quedar fuera de capas, y los semánticos apuntan a los primitivos.
 
-Cinco bloques, cada uno con una sola responsabilidad:
+Dos archivos y cinco bloques, cada uno con una sola responsabilidad. En `primitives.css`, los bloques 1 y 4; en `semantic.css`, los bloques 2, 3 y 5 (y la variante `dark:`).
 
 1. **Primitivos** (`:root`): las variables `--hs-*`, con los valores crudos.
 2. **Semánticos** (`:root`): las variables con el nombre de Paper (`--bg-page`, `--spacing-4`, `--rounded-md`…), que apuntan a primitivos. Lo que Paper exporta usa estos nombres, así que funciona tal cual.
@@ -102,7 +103,7 @@ Sin equivalente en Paper (solo código): `border-width`, `stroke-width`, `shadow
 
 ### Lo que el tema no puede impedir
 
-Tailwind genera siempre los valores arbitrarios (`p-[13px]`, `bg-[#fff]`) y algunas utilidades fijas (`p-px`, `duration-200`). Para que la app no se salte el sistema, configura en ella un lint de clases, por ejemplo [`eslint-plugin-better-tailwindcss`](https://github.com/schoero/eslint-plugin-better-tailwindcss) con `no-unknown-classes` y una regla que prohíba los valores arbitrarios, usando `theme.css` como entrada.
+Tailwind genera siempre los valores arbitrarios (`p-[13px]`, `bg-[#fff]`) y algunas utilidades fijas (`p-px`, `duration-200`). Para que la app no se salte el sistema, configura en ella un lint de clases, por ejemplo [`eslint-plugin-better-tailwindcss`](https://github.com/schoero/eslint-plugin-better-tailwindcss) con `no-unknown-classes` y una regla que prohíba los valores arbitrarios, usando `primitives.css` y `semantic.css` como entrada.
 
 ## Distribución
 
@@ -112,7 +113,7 @@ El tema se publica como paquete npm `@emanosalva-ux/ds-humanist` en GitHub Packa
   ```
   //npm.pkg.github.com/:_authToken=<token>
   ```
-- **Instalar en la app:** en su `.npmrc`, `@emanosalva-ux:registry=https://npm.pkg.github.com` y un `_authToken` con permiso `read:packages` (el repositorio es privado). Después, `npm install @emanosalva-ux/ds-humanist` e importa `@emanosalva-ux/ds-humanist/theme.css`.
+- **Instalar en la app:** en su `.npmrc`, `@emanosalva-ux:registry=https://npm.pkg.github.com` y un `_authToken` con permiso `read:packages` (el repositorio es privado). Después, `npm install @emanosalva-ux/ds-humanist` e importa `@emanosalva-ux/ds-humanist/primitives.css` y después `@emanosalva-ux/ds-humanist/semantic.css`.
 
 ## Paper
 

@@ -24,20 +24,20 @@
 | `color/primary/700` | `--hs-color-primary-700` | #193e61 |  |
 | `color/primary/800` | `--hs-color-primary-800` | #132f49 |  |
 | `color/primary/900` | `--hs-color-primary-900` | #0c1f30 |  |
-| `color/neutral/50` | `--hs-color-neutral-50` | #f9f9fa |  |
-| `color/neutral/75` | `--hs-color-neutral-75` | #f4f5f7 |  |
-| `color/neutral/100` | `--hs-color-neutral-100` | #eff0f2 |  |
-| `color/neutral/200` | `--hs-color-neutral-200` | #e5e7eb |  |
-| `color/neutral/300` | `--hs-color-neutral-300` | #d1d5dc |  |
-| `color/neutral/400` | `--hs-color-neutral-400` | #99a1af |  |
+| `color/neutral/10` | `--hs-color-neutral-10` | #fbfcfc |  |
+| `color/neutral/50` | `--hs-color-neutral-50` | #f0f1f2 |  |
+| `color/neutral/100` | `--hs-color-neutral-100` | #e2e3e6 |  |
+| `color/neutral/200` | `--hs-color-neutral-200` | #c3c7cd |  |
+| `color/neutral/300` | `--hs-color-neutral-300` | #a6abb4 |  |
+| `color/neutral/400` | `--hs-color-neutral-400` | #888e9b |  |
 | `color/neutral/500` | `--hs-color-neutral-500` | #6a7282 |  |
-| `color/neutral/600` | `--hs-color-neutral-600` | #4a5565 |  |
-| `color/neutral/700` | `--hs-color-neutral-700` | #364153 |  |
-| `color/neutral/750` | `--hs-color-neutral-750` | #2a3547 |  |
-| `color/neutral/800` | `--hs-color-neutral-800` | #1e2939 |  |
-| `color/neutral/850` | `--hs-color-neutral-850` | #162030 |  |
-| `color/neutral/900` | `--hs-color-neutral-900` | #101828 |  |
-| `color/neutral/1000` | `--hs-color-neutral-1000` | #080c14 |  |
+| `color/neutral/600` | `--hs-color-neutral-600` | #555b68 |  |
+| `color/neutral/700` | `--hs-color-neutral-700` | #40454f |  |
+| `color/neutral/800` | `--hs-color-neutral-800` | #2a2e34 |  |
+| `color/neutral/850` | `--hs-color-neutral-850` | #202227 |  |
+| `color/neutral/900` | `--hs-color-neutral-900` | #16171a |  |
+| `color/neutral/950` | `--hs-color-neutral-950` | #0b0c0d |  |
+| `color/neutral/1000` | `--hs-color-neutral-1000` | #040405 |  |
 | `color/red/50` | `--hs-color-red-50` | #fef2f2 |  |
 | `color/red/100` | `--hs-color-red-100` | #ffe2e2 |  |
 | `color/red/200` | `--hs-color-red-200` | #ffc9c9 |  |
@@ -501,15 +501,15 @@
 
 | Token | En Paper | Variable Tailwind | Clases | Valor | Otro modo |
 |---|---|---|---|---|---|
-| `bg/page` | `--bg-page` (color) | `--background-color-page` | `bg-page` | `neutral/50` (#f9f9fa) | Dark: `neutral/850` (#162030) |
-| `bg/surface-1` | `--bg-surface-1` (color) | `--background-color-surface-1` | `bg-surface-1` | `neutral/75` (#f4f5f7) | Dark: `neutral/800` (#1e2939) |
-| `bg/raised` | `--bg-raised` (color) | `--background-color-raised` | `bg-raised` | `neutral/75` (#f4f5f7) | Dark: `neutral/900` (#101828) |
-| `bg/surface-2` | `--bg-surface-2` (color) | `--background-color-surface-2` | `bg-surface-2` | `neutral/100` (#eff0f2) | Dark: `neutral/750` (#2a3547) |
-| `bg/disabled` | `--bg-disabled` (color) | `--background-color-disabled` | `bg-disabled` | `neutral/200` (#e5e7eb) | Dark: `neutral/700` (#364153) |
+| `bg/page` | `--bg-page` (color) | `--background-color-page` | `bg-page` | `neutral/10` (#fbfcfc) | Dark: `neutral/900` (#16171a) |
+| `bg/surface-1` | `--bg-surface-1` (color) | `--background-color-surface-1` | `bg-surface-1` | `neutral/50` (#f0f1f2) | Dark: `neutral/850` (#202227) |
+| `bg/raised` | `--bg-raised` (color) | `--background-color-raised` | `bg-raised` | `neutral/50` (#f0f1f2) | Dark: `neutral/950` (#0b0c0d) |
+| `bg/surface-2` | `--bg-surface-2` (color) | `--background-color-surface-2` | `bg-surface-2` | `neutral/100` (#e2e3e6) | Dark: `neutral/800` (#2a2e34) |
+| `bg/disabled` | `--bg-disabled` (color) | `--background-color-disabled` | `bg-disabled` | `neutral/200` (#c3c7cd) | Dark: `neutral/700` (#40454f) |
 | `bg/accent/primary` | `--bg-accent-primary` (color) | `--background-color-accent-primary` | `bg-accent-primary` | `primary/200` (#d3dce5) | Dark: `primary/800` (#132f49) |
 | `bg/accent/green` | `--bg-accent-green` (color) | `--background-color-accent-green` | `bg-accent-green` | `emerald/100` (#d0fae5) | Dark: `emerald/900` (#004f3b) |
 | `bg/accent/orange` | `--bg-accent-orange` (color) | `--background-color-accent-orange` | `bg-accent-orange` | `orange/100` (#ffedd4) | Dark: `orange/900` (#7e2a0c) |
-| `bg/accent/gray` | `--bg-accent-gray` (color) | `--background-color-accent-gray` | `bg-accent-gray` | `neutral/200` (#e5e7eb) | Dark: `neutral/700` (#364153) |
+| `bg/accent/gray` | `--bg-accent-gray` (color) | `--background-color-accent-gray` | `bg-accent-gray` | `neutral/200` (#c3c7cd) | Dark: `neutral/700` (#40454f) |
 | `bg/accent/red` | `--bg-accent-red` (color) | `--background-color-accent-red` | `bg-accent-red` | `rose/100` (#ffe4e6) | Dark: `rose/900` (#660628) |
 | `bg/accent/purple` | `--bg-accent-purple` (color) | `--background-color-accent-purple` | `bg-accent-purple` | `indigo/100` (#e0e7ff) | Dark: `indigo/900` (#312c85) |
 | `bg/accent/light-blue` | `--bg-accent-light-blue` (color) | `--background-color-accent-light-blue` | `bg-accent-light-blue` | `sky/100` (#dff2fe) | Dark: `sky/900` (#024a70) |
@@ -517,13 +517,13 @@
 | `bg/accent/primary-solid` | `--bg-accent-primary-solid` (color) | `--background-color-accent-primary-solid` | `bg-accent-primary-solid` | `primary/500` (#4c7194) |  |
 | `bg/accent/green-solid` | `--bg-accent-green-solid` (color) | `--background-color-accent-green-solid` | `bg-accent-green-solid` | `emerald/600` (#009966) | Dark: `emerald/400` (#00d492) |
 | `bg/accent/orange-solid` | `--bg-accent-orange-solid` (color) | `--background-color-accent-orange-solid` | `bg-accent-orange-solid` | `orange/700` (#ca3500) | Dark: `orange/300` (#ffb86a) |
-| `bg/accent/gray-solid` | `--bg-accent-gray-solid` (color) | `--background-color-accent-gray-solid` | `bg-accent-gray-solid` | `neutral/600` (#4a5565) | Dark: `neutral/400` (#99a1af) |
+| `bg/accent/gray-solid` | `--bg-accent-gray-solid` (color) | `--background-color-accent-gray-solid` | `bg-accent-gray-solid` | `neutral/600` (#555b68) | Dark: `neutral/400` (#888e9b) |
 | `bg/accent/red-solid` | `--bg-accent-red-solid` (color) | `--background-color-accent-red-solid` | `bg-accent-red-solid` | `rose/700` (#c70036) | Dark: `rose/300` (#ffa1ad) |
 | `bg/accent/purple-solid` | `--bg-accent-purple-solid` (color) | `--background-color-accent-purple-solid` | `bg-accent-purple-solid` | `indigo/700` (#432dd7) | Dark: `indigo/300` (#a3b3ff) |
 | `bg/accent/light-blue-solid` | `--bg-accent-light-blue-solid` (color) | `--background-color-accent-light-blue-solid` | `bg-accent-light-blue-solid` | `sky/700` (#0069a8) | Dark: `sky/300` (#74d4ff) |
 | `bg/accent/yellow-solid` | `--bg-accent-yellow-solid` (color) | `--background-color-accent-yellow-solid` | `bg-accent-yellow-solid` | `yellow/800` (#894b00) | Dark: `yellow/200` (#fff085) |
 | `bg/accent/green-alpha` | `--bg-accent-green-alpha` (color) | `--background-color-accent-green-alpha` | `bg-accent-green-alpha` | #00996633 | Dark: #00d49233 |
-| `bg/accent/gray-alpha` | `--bg-accent-gray-alpha` (color) | `--background-color-accent-gray-alpha` | `bg-accent-gray-alpha` | #4a556533 | Dark: #99a1af33 |
+| `bg/accent/gray-alpha` | `--bg-accent-gray-alpha` (color) | `--background-color-accent-gray-alpha` | `bg-accent-gray-alpha` | #555b6833 | Dark: #888e9b33 |
 | `bg/feedback/success` | `--bg-feedback-success` (color) | `--background-color-feedback-success` | `bg-feedback-success` | `emerald/100` (#d0fae5) | Dark: `emerald/900` (#004f3b) |
 | `bg/feedback/warning` | `--bg-feedback-warning` (color) | `--background-color-feedback-warning` | `bg-feedback-warning` | `amber/100` (#fef3c6) | Dark: `amber/900` (#7b3306) |
 | `bg/feedback/error` | `--bg-feedback-error` (color) | `--background-color-feedback-error` | `bg-feedback-error` | `rose/100` (#ffe4e6) | Dark: `rose/900` (#660628) |
@@ -535,32 +535,32 @@
 | `bg/action/base-solid` | `--bg-action-base-solid` (color) | `--background-color-action-base-solid` | `bg-action-base-solid` | `primary/600` (#1f4e79) |  |
 | `bg/action/base-solid-event` | `--bg-action-base-solid-event` (color) | `--background-color-action-base-solid-event` | `bg-action-base-solid-event` | `primary/700` (#193e61) |  |
 | `bg/action/primary-small-event` | `--bg-action-primary-small-event` (color) | `--background-color-action-primary-small-event` | `bg-action-primary-small-event` | `primary/200` (#d3dce5) | Dark: `primary/700` (#193e61) |
-| `bg/action/secondary-event` | `--bg-action-secondary-event` (color) | `--background-color-action-secondary-event` | `bg-action-secondary-event` | `neutral/100` (#eff0f2) | Dark: `neutral/800` (#1e2939) |
+| `bg/action/secondary-event` | `--bg-action-secondary-event` (color) | `--background-color-action-secondary-event` | `bg-action-secondary-event` | `neutral/100` (#e2e3e6) | Dark: `neutral/850` (#202227) |
 | `bg/action/destructive` | `--bg-action-destructive` (color) | `--background-color-action-destructive` | `bg-action-destructive` | `rose/100` (#ffe4e6) | Dark: `rose/950` (#4d0218) |
 | `bg/action/destructive-event` | `--bg-action-destructive-event` (color) | `--background-color-action-destructive-event` | `bg-action-destructive-event` | `rose/200` (#ffccd3) | Dark: `rose/900` (#660628) |
-| `bg/action/secondary-small` | `--bg-action-secondary-small` (color) | `--background-color-action-secondary-small` | `bg-action-secondary-small` | `neutral/200` (#e5e7eb) | Dark: `neutral/800` (#1e2939) |
-| `bg/action/secondary-small-event` | `--bg-action-secondary-small-event` (color) | `--background-color-action-secondary-small-event` | `bg-action-secondary-small-event` | `neutral/300` (#d1d5dc) | Dark: `neutral/700` (#364153) |
+| `bg/action/secondary-small` | `--bg-action-secondary-small` (color) | `--background-color-action-secondary-small` | `bg-action-secondary-small` | `neutral/200` (#c3c7cd) | Dark: `neutral/850` (#202227) |
+| `bg/action/secondary-small-event` | `--bg-action-secondary-small-event` (color) | `--background-color-action-secondary-small-event` | `bg-action-secondary-small-event` | `neutral/300` (#a6abb4) | Dark: `neutral/700` (#40454f) |
 | `bg/action/primary-event` | `--bg-action-primary-event` (color) | `--background-color-action-primary-event` | `bg-action-primary-event` | `primary/100` (#e8edf1) | Dark: `primary/800` (#132f49) |
-| `bg/overlay` | `--bg-overlay` (color) | `--background-color-overlay` | `bg-overlay` | #1018284d | Dark: #080c1499 |
-| `bg/page-2` | `--bg-page-2` (color) | `--background-color-page-2` | `bg-page-2` | `neutral/75` (#f4f5f7) | Dark: `neutral/900` (#101828) |
+| `bg/overlay` | `--bg-overlay` (color) | `--background-color-overlay` | `bg-overlay` | #0b0c0d4d | Dark: #04040599 |
+| `bg/page-2` | `--bg-page-2` (color) | `--background-color-page-2` | `bg-page-2` | `neutral/50` (#f0f1f2) | Dark: `neutral/950` (#0b0c0d) |
 
 ## Semánticos · texto e iconos (text) (41)
 
 | Token | En Paper | Variable Tailwind | Clases | Valor | Otro modo |
 |---|---|---|---|---|---|
-| `text/heading` | `--text-heading` (color) | `--text-color-heading` | `text-heading` | `neutral/900` (#101828) | Dark: `neutral/50` (#f9f9fa) |
-| `text/default` | `--text-default` (color) | `--text-color-default` | `text-default` | `neutral/800` (#1e2939) | Dark: `neutral/100` (#eff0f2) |
-| `text/secondary` | `--text-secondary` (color) | `--text-color-secondary` | `text-secondary` | `neutral/700` (#364153) | Dark: `neutral/300` (#d1d5dc) |
-| `text/caption-1` | `--text-caption-1` (color) | `--text-color-caption-1` | `text-caption-1` | `neutral/600` (#4a5565) | Dark: `neutral/400` (#99a1af) |
-| `text/placeholder` | `--text-placeholder` (color) | `--text-color-placeholder` | `text-placeholder` | `neutral/400` (#99a1af) | Dark: `neutral/600` (#4a5565) |
+| `text/heading` | `--text-heading` (color) | `--text-color-heading` | `text-heading` | `neutral/950` (#0b0c0d) | Dark: `neutral/10` (#fbfcfc) |
+| `text/default` | `--text-default` (color) | `--text-color-default` | `text-default` | `neutral/850` (#202227) | Dark: `neutral/100` (#e2e3e6) |
+| `text/secondary` | `--text-secondary` (color) | `--text-color-secondary` | `text-secondary` | `neutral/700` (#40454f) | Dark: `neutral/300` (#a6abb4) |
+| `text/caption-1` | `--text-caption-1` (color) | `--text-color-caption-1` | `text-caption-1` | `neutral/600` (#555b68) | Dark: `neutral/400` (#888e9b) |
+| `text/placeholder` | `--text-placeholder` (color) | `--text-color-placeholder` | `text-placeholder` | `neutral/400` (#888e9b) | Dark: `neutral/600` (#555b68) |
 | `text/action/on-disabled` | `--text-action-on-disabled` (color) | `--text-color-action-on-disabled` | `text-action-on-disabled` | `neutral/500` (#6a7282) |  |
 | `text/action/on-base` | `--text-action-on-base` (color) | `--text-color-action-on-base` | `text-action-on-base` | `primary/50` (#fafbfc) |  |
-| `text/action/base` | `--text-action-base` (color) | `--text-color-action-base` | `text-action-base` | `neutral/800` (#1e2939) | Dark: `neutral/200` (#e5e7eb) |
+| `text/action/base` | `--text-action-base` (color) | `--text-color-action-base` | `text-action-base` | `neutral/850` (#202227) | Dark: `neutral/200` (#c3c7cd) |
 | `text/action/primary-event` | `--text-action-primary-event` (color) | `--text-color-action-primary-event` | `text-action-primary-event` | `primary/600` (#1f4e79) | Dark: `primary/200` (#d3dce5) |
 | `text/action/link` | `--text-action-link` (color) | `--text-color-action-link` | `text-action-link` | `blue/600` (#155dfc) | Dark: `blue/400` (#51a2ff) |
 | `text/action/destructive` | `--text-action-destructive` (color) | `--text-color-action-destructive` | `text-action-destructive` | `rose/700` (#c70036) | Dark: `rose/400` (#ff637e) |
-| `text/action/primary` | `--text-action-primary` (color) | `--text-color-action-primary` | `text-action-primary` | `neutral/500` (#6a7282) | Dark: `neutral/400` (#99a1af) |
-| `text/action/disabled` | `--text-action-disabled` (color) | `--text-color-action-disabled` | `text-action-disabled` | `neutral/400` (#99a1af) | Dark: `neutral/600` (#4a5565) |
+| `text/action/primary` | `--text-action-primary` (color) | `--text-color-action-primary` | `text-action-primary` | `neutral/500` (#6a7282) | Dark: `neutral/400` (#888e9b) |
+| `text/action/disabled` | `--text-action-disabled` (color) | `--text-color-action-disabled` | `text-action-disabled` | `neutral/400` (#888e9b) | Dark: `neutral/600` (#555b68) |
 | `text/feedback/error` | `--text-feedback-error` (color) | `--text-color-feedback-error` | `text-feedback-error` | `rose/700` (#c70036) |  |
 | `text/feedback/on-error` | `--text-feedback-on-error` (color) | `--text-color-feedback-on-error` | `text-feedback-on-error` | `rose/50` (#fff1f2) |  |
 | `text/feedback/on-success` | `--text-feedback-on-success` (color) | `--text-color-feedback-on-success` | `text-feedback-on-success` | `emerald/50` (#ecfdf5) |  |
@@ -572,7 +572,7 @@
 | `text/accent/primary` | `--text-accent-primary` (color) | `--text-color-accent-primary` | `text-accent-primary` | `primary/600` (#1f4e79) | Dark: `primary/400` (#7995af) |
 | `text/accent/green` | `--text-accent-green` (color) | `--text-color-accent-green` | `text-accent-green` | `emerald/700` (#007a55) | Dark: `emerald/300` (#5ee9b5) |
 | `text/accent/orange` | `--text-accent-orange` (color) | `--text-color-accent-orange` | `text-accent-orange` | `orange/700` (#ca3500) | Dark: `orange/300` (#ffb86a) |
-| `text/accent/gray` | `--text-accent-gray` (color) | `--text-color-accent-gray` | `text-accent-gray` | `neutral/600` (#4a5565) | Dark: `neutral/300` (#d1d5dc) |
+| `text/accent/gray` | `--text-accent-gray` (color) | `--text-color-accent-gray` | `text-accent-gray` | `neutral/600` (#555b68) | Dark: `neutral/300` (#a6abb4) |
 | `text/accent/red` | `--text-accent-red` (color) | `--text-color-accent-red` | `text-accent-red` | `rose/700` (#c70036) | Dark: `rose/200` (#ffccd3) |
 | `text/accent/purple` | `--text-accent-purple` (color) | `--text-color-accent-purple` | `text-accent-purple` | `indigo/700` (#432dd7) | Dark: `indigo/300` (#a3b3ff) |
 | `text/accent/light-blue` | `--text-accent-light-blue` (color) | `--text-color-accent-light-blue` | `text-accent-light-blue` | `sky/700` (#0069a8) | Dark: `sky/300` (#74d4ff) |
@@ -580,38 +580,38 @@
 | `text/accent/on-primary` | `--text-accent-on-primary` (color) | `--text-color-accent-on-primary` | `text-accent-on-primary` | `primary/50` (#fafbfc) | Dark: `primary/900` (#0c1f30) |
 | `text/accent/on-green` | `--text-accent-on-green` (color) | `--text-color-accent-on-green` | `text-accent-on-green` | `emerald/50` (#ecfdf5) | Dark: `emerald/900` (#004f3b) |
 | `text/accent/on-orange` | `--text-accent-on-orange` (color) | `--text-color-accent-on-orange` | `text-accent-on-orange` | `orange/50` (#fff7ed) | Dark: `orange/900` (#7e2a0c) |
-| `text/accent/on-gray` | `--text-accent-on-gray` (color) | `--text-color-accent-on-gray` | `text-accent-on-gray` | `neutral/100` (#eff0f2) | Dark: `neutral/900` (#101828) |
+| `text/accent/on-gray` | `--text-accent-on-gray` (color) | `--text-color-accent-on-gray` | `text-accent-on-gray` | `neutral/100` (#e2e3e6) | Dark: `neutral/950` (#0b0c0d) |
 | `text/accent/on-red` | `--text-accent-on-red` (color) | `--text-color-accent-on-red` | `text-accent-on-red` | `rose/50` (#fff1f2) | Dark: `rose/900` (#660628) |
 | `text/accent/on-purple` | `--text-accent-on-purple` (color) | `--text-color-accent-on-purple` | `text-accent-on-purple` | `indigo/50` (#eef2ff) | Dark: `indigo/900` (#312c85) |
 | `text/accent/on-light-blue` | `--text-accent-on-light-blue` (color) | `--text-color-accent-on-light-blue` | `text-accent-on-light-blue` | `sky/50` (#f0f9ff) | Dark: `sky/900` (#024a70) |
 | `text/accent/on-yellow` | `--text-accent-on-yellow` (color) | `--text-color-accent-on-yellow` | `text-accent-on-yellow` | `yellow/50` (#fefce8) | Dark: `yellow/900` (#733e0a) |
-| `text/on-color/base` | `--text-on-color-base` (color) | `--text-color-on-color-base` | `text-on-color-base` | `neutral/50` (#f9f9fa) |  |
-| `text/on-color/secondary` | `--text-on-color-secondary` (color) | `--text-color-on-color-secondary` | `text-on-color-secondary` | `neutral/100` (#eff0f2) |  |
-| `text/on-color/caption` | `--text-on-color-caption` (color) | `--text-color-on-color-caption` | `text-on-color-caption` | `neutral/300` (#d1d5dc) |  |
+| `text/on-color/base` | `--text-on-color-base` (color) | `--text-color-on-color-base` | `text-on-color-base` | `neutral/10` (#fbfcfc) |  |
+| `text/on-color/secondary` | `--text-on-color-secondary` (color) | `--text-color-on-color-secondary` | `text-on-color-secondary` | `neutral/100` (#e2e3e6) |  |
+| `text/on-color/caption` | `--text-on-color-caption` (color) | `--text-color-on-color-caption` | `text-on-color-caption` | `neutral/300` (#a6abb4) |  |
 | `text/caption-2` | `--text-caption-2` (color) | `--text-color-caption-2` | `text-caption-2` | `neutral/500` (#6a7282) |  |
 
 ## Semánticos · borde (border) (18)
 
 | Token | En Paper | Variable Tailwind | Clases | Valor | Otro modo |
 |---|---|---|---|---|---|
-| `border/base` | `--border-base` (color) | `--border-color-base` | `border-base` | `neutral/300` (#d1d5dc) | Dark: `neutral/600` (#4a5565) |
+| `border/base` | `--border-base` (color) | `--border-color-base` | `border-base` | `neutral/300` (#a6abb4) | Dark: `neutral/600` (#555b68) |
 | `border/accent/primary` | `--border-accent-primary` (color) | `--border-color-accent-primary` | `border-accent-primary` | `primary/600` (#1f4e79) | Dark: `primary/500` (#4c7194) |
 | `border/accent/green` | `--border-accent-green` (color) | `--border-color-accent-green` | `border-accent-green` | `emerald/600` (#009966) |  |
 | `border/accent/orange` | `--border-accent-orange` (color) | `--border-color-accent-orange` | `border-accent-orange` | `orange/700` (#ca3500) |  |
-| `border/accent/gray` | `--border-accent-gray` (color) | `--border-color-accent-gray` | `border-accent-gray` | `neutral/600` (#4a5565) |  |
+| `border/accent/gray` | `--border-accent-gray` (color) | `--border-color-accent-gray` | `border-accent-gray` | `neutral/600` (#555b68) |  |
 | `border/accent/red` | `--border-accent-red` (color) | `--border-color-accent-red` | `border-accent-red` | `rose/700` (#c70036) |  |
 | `border/accent/purple` | `--border-accent-purple` (color) | `--border-color-accent-purple` | `border-accent-purple` | `indigo/700` (#432dd7) |  |
 | `border/accent/light-blue` | `--border-accent-light-blue` (color) | `--border-color-accent-light-blue` | `border-accent-light-blue` | `sky/700` (#0069a8) |  |
 | `border/accent/yellow` | `--border-accent-yellow` (color) | `--border-color-accent-yellow` | `border-accent-yellow` | `yellow/800` (#894b00) |  |
-| `border/action/base` | `--border-action-base` (color) | `--border-color-action-base` | `border-action-base` | `neutral/400` (#99a1af) |  |
+| `border/action/base` | `--border-action-base` (color) | `--border-color-action-base` | `border-action-base` | `neutral/400` (#888e9b) |  |
 | `border/action/primary-event` | `--border-action-primary-event` (color) | `--border-color-action-primary-event` | `border-action-primary-event` | `primary/600` (#1f4e79) |  |
-| `border/action/secondary-event` | `--border-action-secondary-event` (color) | `--border-color-action-secondary-event` | `border-action-secondary-event` | `neutral/400` (#99a1af) |  |
-| `border/action/secondary` | `--border-action-secondary` (color) | `--border-color-action-secondary` | `border-action-secondary` | `neutral/300` (#d1d5dc) |  |
-| `border/on-color` | `--border-on-color` (color) | `--border-color-on-color` | `border-on-color` | `neutral/50` (#f9f9fa) | Dark: `neutral/900` (#101828) |
+| `border/action/secondary-event` | `--border-action-secondary-event` (color) | `--border-color-action-secondary-event` | `border-action-secondary-event` | `neutral/400` (#888e9b) |  |
+| `border/action/secondary` | `--border-action-secondary` (color) | `--border-color-action-secondary` | `border-action-secondary` | `neutral/300` (#a6abb4) |  |
+| `border/on-color` | `--border-on-color` (color) | `--border-color-on-color` | `border-on-color` | `neutral/10` (#fbfcfc) | Dark: `neutral/950` (#0b0c0d) |
 | `border/feedback/error` | `--border-feedback-error` (color) | `--border-color-feedback-error` | `border-feedback-error` | `rose/700` (#c70036) |  |
 | `border/feedback/success` | `--border-feedback-success` (color) | `--border-color-feedback-success` | `border-feedback-success` | `emerald/600` (#009966) |  |
-| `border/secondary` | `--border-secondary` (color) | `--border-color-secondary` | `border-secondary` | `neutral/400` (#99a1af) | Dark: `neutral/500` (#6a7282) |
-| `border/caption` | `--border-caption` (color) | `--border-color-caption` | `border-caption` | `neutral/200` (#e5e7eb) | Dark: `neutral/750` (#2a3547) |
+| `border/secondary` | `--border-secondary` (color) | `--border-color-secondary` | `border-secondary` | `neutral/400` (#888e9b) | Dark: `neutral/500` (#6a7282) |
+| `border/caption` | `--border-caption` (color) | `--border-color-caption` | `border-caption` | `neutral/200` (#c3c7cd) | Dark: `neutral/800` (#2a2e34) |
 
 ## Semánticos · gráficos (chart) (20)
 
@@ -620,7 +620,7 @@
 | `chart/green` | `--chart-green` (color) | `--background-color-chart-green`, `--fill-chart-green`, `--stroke-chart-green` | `bg-chart-green`, `fill-chart-green`, `stroke-chart-green` | `emerald/200` (#a4f4cf) |  |
 | `chart/orange` | `--chart-orange` (color) | `--background-color-chart-orange`, `--fill-chart-orange`, `--stroke-chart-orange` | `bg-chart-orange`, `fill-chart-orange`, `stroke-chart-orange` | `orange/200` (#ffd6a8) |  |
 | `chart/red` | `--chart-red` (color) | `--background-color-chart-red`, `--fill-chart-red`, `--stroke-chart-red` | `bg-chart-red`, `fill-chart-red`, `stroke-chart-red` | `red/200` (#ffc9c9) |  |
-| `chart/gray` | `--chart-gray` (color) | `--background-color-chart-gray`, `--fill-chart-gray`, `--stroke-chart-gray` | `bg-chart-gray`, `fill-chart-gray`, `stroke-chart-gray` | `neutral/300` (#d1d5dc) |  |
+| `chart/gray` | `--chart-gray` (color) | `--background-color-chart-gray`, `--fill-chart-gray`, `--stroke-chart-gray` | `bg-chart-gray`, `fill-chart-gray`, `stroke-chart-gray` | `neutral/300` (#a6abb4) |  |
 | `chart/green-active` | `--chart-green-active` (color) | `--background-color-chart-green-active`, `--fill-chart-green-active`, `--stroke-chart-green-active` | `bg-chart-green-active`, `fill-chart-green-active`, `stroke-chart-green-active` | `emerald/500` (#00bc7d) |  |
 | `chart/orange-active` | `--chart-orange-active` (color) | `--background-color-chart-orange-active`, `--fill-chart-orange-active`, `--stroke-chart-orange-active` | `bg-chart-orange-active`, `fill-chart-orange-active`, `stroke-chart-orange-active` | `orange/400` (#ff8904) |  |
 | `chart/red-active` | `--chart-red-active` (color) | `--background-color-chart-red-active`, `--fill-chart-red-active`, `--stroke-chart-red-active` | `bg-chart-red-active`, `fill-chart-red-active`, `stroke-chart-red-active` | `red/400` (#ff6467) |  |
@@ -642,14 +642,14 @@
 
 | Token | En Paper | Variable Tailwind | Clases | Valor | Otro modo |
 |---|---|---|---|---|---|
-| `shadow/color` | `--shadow-color` (color) | — | — (forma `shadow-elevation-*`) | `neutral/900` (#101828) | Dark: `neutral/1000` (#080c14) |
+| `shadow/color` | `--shadow-color` (color) | — | — (forma `shadow-elevation-*`) | `neutral/950` (#0b0c0d) | Dark: `neutral/1000` (#040405) |
 | `shadow/subtle` | `--shadow-subtle` (opacidad) | — | — (forma `shadow-elevation-*`) | `opacity/05` (5%) | Dark: `opacity/10` (10%) |
 | `shadow/default` | `--shadow-default` (opacidad) | — | — (forma `shadow-elevation-*`) | `opacity/10` (10%) | Dark: `opacity/15` (15%) |
 | `shadow/strong` | `--shadow-strong` (opacidad) | — | — (forma `shadow-elevation-*`) | `opacity/15` (15%) | Dark: `opacity/20` (20%) |
 | `shadow/focus` | `--shadow-focus` (color) | — | — (forma `shadow-focus-ring`) | `primary/200` (#d3dce5) | Dark: `primary/600` (#1f4e79) |
-| `(calculado) shadow.color × shadow.subtle` | — (solo código) | `--shadow-color-subtle` | — (dentro de `shadow-elevation-*`) | #1018280d | Dark: #080c141a |
-| `(calculado) shadow.color × shadow.default` | — (solo código) | `--shadow-color-default` | — (dentro de `shadow-elevation-*`) | #1018281a | Dark: #080c1426 |
-| `(calculado) shadow.color × shadow.strong` | — (solo código) | `--shadow-color-strong` | — (dentro de `shadow-elevation-*`) | #10182826 | Dark: #080c1433 |
+| `(calculado) shadow.color × shadow.subtle` | — (solo código) | `--shadow-color-subtle` | — (dentro de `shadow-elevation-*`) | #0b0c0d0d | Dark: #0404051a |
+| `(calculado) shadow.color × shadow.default` | — (solo código) | `--shadow-color-default` | — (dentro de `shadow-elevation-*`) | #0b0c0d1a | Dark: #04040526 |
+| `(calculado) shadow.color × shadow.strong` | — (solo código) | `--shadow-color-strong` | — (dentro de `shadow-elevation-*`) | #0b0c0d26 | Dark: #04040533 |
 
 ## Semánticos · opacidad (1)
 

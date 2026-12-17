@@ -1,6 +1,6 @@
 // Genera, a partir de tokens/**/*.json:
-//   build/tokens/theme.css        tema de Tailwind 4
-//   build/tokens/paper-tokens.json tokens para importar en Paper
+//   build/tokens/primitives.css   primitivos (--hs-*), Desktop y Mobile
+//   build/tokens/semantic.css     semánticos (Light y Dark) y tema de Tailwind 4
 //   build/tokens/classes.json     clases que genera el tema (para tokens:check y el lint de la app)
 //   tokens/MAPEO-TAILWIND.md      tabla de equivalencias
 //   tokens/CONTRASTE.md           contraste de los pares texto/fondo en Light y Dark
@@ -80,7 +80,7 @@ function refVar(p) {
 }
 const css = (v) => (isRef(v) ? (lookup(refPath(v)), `var(${refVar(refPath(v))})`) : v);
 
-// Valor legible para la tabla: `neutral/50` (#f9f9fa).
+// Valor legible para la tabla: `neutral/50` (#f0f1f2).
 function label(v, ctx = 'base') {
   if (!isRef(v)) return Array.isArray(v) ? bezier(v) : String(v);
   const p = refPath(v);
@@ -95,7 +95,6 @@ const root = [];
 const darkCss = [];
 const mobileCss = [];
 const theme = [];
-const paper = [];
 const classes = new Set();
 const addClasses = (list) => list.forEach((c) => classes.add(c));
 const hex = { base: {}, dark: {} }; // clase -> color resuelto, para el contraste
@@ -104,8 +103,6 @@ function row(section, r) {
   if (!rows.has(section)) rows.set(section, []);
   rows.get(section).push(r);
 }
-// Descripción para Paper: sin Markdown.
-const plain = (s) => s.replace(/`/g, '');
 const code = (list) => list.map((x) => `\`${x}\``).join(', ');
 
 // ---------- primitivos ----------
@@ -170,7 +167,6 @@ for (const { path, token } of leaves(light)) {
       hex[ctx][`${group}-${cls}`] = resolve((ctx === 'dark' ? darkFlat[path.join('.')] ?? token : token).$value, ctx);
     }
     const other = runtime(name, path, token);
-    paper.push({ name, type: 'color', value: resolve(token.$value), description: plain(other) });
     row(section, {
       token: path.join('/'), layer: 'Semántico', paper: `\`${name}\` (color)`,
       tw: code(vars), cls: code(utils.map((u) => `${u}-${cls}`)), value: label(token.$value), other,
@@ -179,7 +175,6 @@ for (const { path, token } of leaves(light)) {
     const type = path[1] === 'subtle' || path[1] === 'default' || path[1] === 'strong' ? 'opacity' : 'color';
     const other = runtime(name, path, token);
     const value = type === 'opacity' ? `${resolve(token.$value)}%` : resolve(token.$value);
-    paper.push({ name, type, value, description: plain(other) });
     row('Semánticos · color y opacidad de sombra', {
       token: path.join('/'), layer: 'Semántico', paper: `\`${name}\` (${type === 'opacity' ? 'opacidad' : 'color'})`,
       tw: '—', cls: `— (forma \`shadow-${path[1] === 'focus' ? 'focus-ring' : 'elevation-*'}\`)`, value: label(token.$value), other,
@@ -190,7 +185,6 @@ for (const { path, token } of leaves(light)) {
     const other = runtime(name, path, token);
     theme.push(`  ${name}: ${other ? `var(${name})` : css(token.$value)};`);
     addClasses([`opacity-${rest.join('-')}`]);
-    paper.push({ name, type: 'opacity', value: `${resolve(token.$value)}%`, description: '' });
     row('Semánticos · opacidad', {
       token: path.join('/'), layer: 'Semántico', paper: `\`${name}\` (opacidad)`,
       tw: code([name]), cls: code([`opacity-${rest.join('-')}`]), value: label(token.$value),
@@ -232,7 +226,6 @@ for (const [file, section, prefix, groups, utils] of SCALES) {
     // --size-N es a la vez el nombre de Paper y el grupo de Tailwind: ahí el tema apunta al primitivo.
     groups.forEach((g) => theme.push(`  ${g}-${key}: ${`${g}-${key}` === name ? css(token.$value) : `var(${name})`};`));
     addClasses(utils.map((u) => `${u}-${cls}`));
-    paper.push({ name, type: 'spacing', value: resolve(token.$value), description: '' });
     row(section, {
       token: `${prefix}/${key}`, layer: 'Semántico', paper: `\`${name}\` (spacing)`,
       tw: code(groups.map((g) => `${g}-${key}`)), cls: code(utils.map((u) => `${u}-${cls}`)), value: label(token.$value),
@@ -249,7 +242,6 @@ for (const { path, token } of leaves(read('shape/border.json'))) {
     root.push(`  ${name}: ${css(token.$value)};`);
     theme.push(`  --radius-${key}: var(${name});`);
     addClasses([`rounded-${key}`]);
-    paper.push({ name, type: 'radius', value: resolve(token.$value), description: '' });
     row('Semánticos · forma', { ...r, paper: `\`${name}\` (radius)`, tw: code([`--radius-${key}`]), cls: code([`rounded-${key}`]) });
   } else if (path[0] === 'border-width') {
     theme.push(`  --border-width-${key}: ${css(token.$value)};`);
@@ -309,7 +301,6 @@ const sans = `${css(styles.font.sans.$value)}, ui-sans-serif, system-ui, sans-se
 root.push(`  --font-sans: ${sans};`);
 theme.push(`  --font-sans: ${sans};`, '  --default-font-family: var(--font-sans);');
 addClasses(['font-sans']);
-paper.push({ name: '--font-sans', type: 'fontFamily', value: `"${resolve(styles.font.sans.$value)}"`, description: '' });
 row('Semánticos · tipografía', {
   token: 'font/sans', layer: 'Semántico', paper: '`--font-sans` (font)', tw: code(['--font-sans', '--default-font-family']),
   cls: `${code(['font-sans'])} y el texto sin clase`, value: `${label(styles.font.sans.$value)} + ui-sans-serif, system-ui, sans-serif`,
@@ -338,7 +329,6 @@ for (const [key, token] of Object.entries(styles.text)) {
     if (type === 'fontSize') theme.push(`  ${name}: ${css(value)};`);
     const mobile = resolve(value, 'mobile');
     const base = resolve(value);
-    paper.push({ name, type, value: String(base), description: base !== mobile ? `Mobile: ${mobile}` : '' });
   }
   theme.push(
     `  --text-${key}--line-height: var(--leading-${key});`,
@@ -361,7 +351,6 @@ for (const [key, token] of Object.entries(screens)) {
   const base = key === 'screen-mobile';
   root.push(`  --${key}: ${token.$value};`);
   if (!base) theme.push(`  --breakpoint-${key}: ${token.$value};`);
-  paper.push({ name: `--${key}`, type: 'breakpoint', value: token.$value, description: '' });
   row('Semánticos · pantallas', {
     token: key, layer: 'Semántico', paper: `\`--${key}\` (breakpoint)`,
     tw: base ? '— (es la base)' : code([`--breakpoint-${key}`]),
@@ -418,12 +407,25 @@ const cmd = [
 ];
 writeFileSync(new URL('CONTRASTE.md', TOKENS), cmd.join('\n'));
 
-// ---------- theme.css ----------
+// ---------- primitives.css y semantic.css ----------
 // Lo que Dark cambia, con su valor Light, para una zona con data-theme="light" dentro de una Dark.
 const lightBack = darkCss.map((l) => root.find((r) => r.startsWith(`${l.split(':')[0]}:`)));
-const out = [
+const USE = '/* Uso: @import "tailwindcss"; @import "<ruta>/primitives.css"; @import "<ruta>/semantic.css"; */';
+const primitivesOut = [
   '/* Generado por tokens/build.mjs: no editar a mano. Ver tokens/README.md. */',
-  '/* Uso: @import "tailwindcss"; @import "<ruta>/theme.css"; */',
+  USE,
+  '',
+  '/* 1. Primitivos: valores crudos. No generan clases. Base: Desktop. */',
+  ':root {', ...prim, '}',
+  '',
+  `/* 2. Mobile (por debajo de ${mobileBelow}): cambia los primitivos de tipografía. */`,
+  `@media (width < ${mobileBelow}) {`, '  :root {', ...mobileCss, '  }', '}',
+  '',
+];
+const semanticOut = [
+  '/* Generado por tokens/build.mjs: no editar a mano. Ver tokens/README.md. */',
+  USE,
+  '/* Necesita primitives.css: los semánticos apuntan a sus variables --hs-*. */',
   '',
   '/* dark: con data-theme="dark", o con el sistema en oscuro si nada fuerza Light. */',
   '@custom-variant dark {',
@@ -433,29 +435,23 @@ const out = [
   '  }',
   '}',
   '',
-  '/* 1. Primitivos: valores crudos. No generan clases ni van a Paper. Base: Desktop. */',
-  ':root {', ...prim, '}',
-  '',
-  '/* 2. Semánticos: los nombres de Paper. Apuntan a primitivos. Base: Light. */',
+  '/* 1. Semánticos: los nombres de Paper. Apuntan a primitivos. Base: Light. */',
   ':root {', '  color-scheme: light;', ...root, '}',
   '',
-  '/* 3. Modo Dark: cambia los semánticos de color. Sigue al sistema; data-theme="light" o "dark" lo fuerza. */',
+  '/* 2. Modo Dark: cambia los semánticos de color. Sigue al sistema; data-theme="light" o "dark" lo fuerza. */',
   '@media (prefers-color-scheme: dark) {', '  :root:not([data-theme="light"]) {', '    color-scheme: dark;',
   ...darkCss.map((l) => `  ${l}`), '  }', '}',
   '[data-theme="dark"] {', '  color-scheme: dark;', ...darkCss, '}',
   '[data-theme="light"] {', '  color-scheme: light;', ...lightBack, '}',
   '',
-  `/* 4. Mobile (por debajo de ${mobileBelow}): cambia los primitivos de tipografía. */`,
-  `@media (width < ${mobileBelow}) {`, '  :root {', ...mobileCss, '  }', '}',
-  '',
-  '/* 5. Tailwind: grupos estrictos que apuntan a los semánticos. Solo existen las clases definidas aquí, */',
+  '/* 3. Tailwind: grupos estrictos que apuntan a los semánticos. Solo existen las clases definidas aquí, */',
   '/*    y el CSS final solo incluye las que la app usa. */',
   '@theme inline {', '  --*: initial;', ...theme, '}',
   '',
 ];
 mkdirSync(BUILD, { recursive: true });
-writeFileSync(new URL('theme.css', BUILD), out.join('\n'));
-writeFileSync(new URL('paper-tokens.json', BUILD), `${JSON.stringify(paper, null, 2)}\n`);
+writeFileSync(new URL('primitives.css', BUILD), primitivesOut.join('\n'));
+writeFileSync(new URL('semantic.css', BUILD), semanticOut.join('\n'));
 writeFileSync(new URL('classes.json', BUILD), `${JSON.stringify([...classes].sort(), null, 2)}\n`);
 
 // ---------- MAPEO-TAILWIND.md ----------
@@ -492,5 +488,5 @@ for (const [section, list] of rows) {
 }
 writeFileSync(new URL('MAPEO-TAILWIND.md', TOKENS), md.join('\n'));
 
-console.log(`theme.css, paper-tokens.json (${paper.length}), classes.json (${classes.size}), MAPEO-TAILWIND.md y CONTRASTE.md generados.`, counts);
+console.log(`primitives.css, semantic.css, classes.json (${classes.size}), MAPEO-TAILWIND.md y CONTRASTE.md generados.`, counts);
 if (failing.length) console.warn(`Contraste: ${failing.length} pares por debajo de 4.5:1 (ver tokens/CONTRASTE.md).`);

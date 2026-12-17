@@ -1,4 +1,4 @@
-// Comprueba build/tokens/theme.css con Tailwind 4 (npm run tokens:check):
+// Comprueba build/tokens/primitives.css + semantic.css con Tailwind 4 (npm run tokens:check):
 // - existen todas las clases de classes.json y las variantes de modo y pantalla;
 // - no existen las clases que el sistema prohíbe (paletas de Tailwind, grupos cruzados);
 // - la fuente, la transición y las sombras por defecto son las del sistema;
@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { compile } from '@tailwindcss/node';
 
 const BUILD = new URL('../build/tokens/', import.meta.url);
-const theme = readFileSync(new URL('theme.css', BUILD), 'utf8');
+const theme = ['primitives.css', 'semantic.css'].map((f) => readFileSync(new URL(f, BUILD), 'utf8')).join('\n');
 const classes = JSON.parse(readFileSync(new URL('classes.json', BUILD), 'utf8'));
 
 const compiler = await compile(`@import "tailwindcss";\n${theme}`, {

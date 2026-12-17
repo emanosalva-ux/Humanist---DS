@@ -14,7 +14,7 @@ Proyecto de Paper del design system: https://app.paper.design/files/01MA2AWSY6C5
 El repositorio es la única fuente de verdad: Paper es la herramienta de diseño. Antes de diseñar, lee `DESIGN.md` en la raíz del repositorio. Si quien te lanza te pasa una **lista de archivos para la tarea**, lee solo esa lista (y lo que necesites de ella). Si no te pasa ninguna, lee esto:
 
 - Las foundations visuales de `design/foundations/` **que afecten a la tarea** (color, typography, spacing, elevation, shape, motion, iconography, accessibility). No hace falta leerlas todas para cada pantalla.
-- `tokens/` para conocer los nombres exactos de los tokens (en Paper se importan desde `build/tokens/paper-tokens.json`).
+- `tokens/` para conocer los nombres exactos de los tokens (en Paper se importan desde `build/tokens/semantic.css` con `/sync-paper`).
 - De cada elemento que vayas a usar (`design/components/`, `patterns/`, `templates/`): `usage.md`, `style.md` y `accessibility.md`. No uses elementos con `status: deprecated`.
 
 Al crear o modificar propiedades de componentes en Paper, usa los mismos nombres que la tabla «Correspondencia Paper ↔ código» de su `code.md`.

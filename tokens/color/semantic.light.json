@@ -2,15 +2,15 @@
   "bg": {
     "page": {
       "$type": "color",
-      "$value": "{color.neutral.50}"
+      "$value": "{color.neutral.10}"
     },
     "surface-1": {
       "$type": "color",
-      "$value": "{color.neutral.75}"
+      "$value": "{color.neutral.50}"
     },
     "raised": {
       "$type": "color",
-      "$value": "{color.neutral.75}"
+      "$value": "{color.neutral.50}"
     },
     "surface-2": {
       "$type": "color",
@@ -97,7 +97,7 @@
       },
       "gray-alpha": {
         "$type": "color",
-        "$value": "#4a556533",
+        "$value": "#555b6833",
         "$extensions": {
           "co.humanist.composite": {
             "color": "{color.neutral.600}",
@@ -180,27 +180,27 @@
     },
     "overlay": {
       "$type": "color",
-      "$value": "#1018284d",
+      "$value": "#0b0c0d4d",
       "$extensions": {
         "co.humanist.composite": {
-          "color": "{color.neutral.900}",
+          "color": "{color.neutral.950}",
           "opacity": "{opacity.30}"
         }
       }
     },
     "page-2": {
       "$type": "color",
-      "$value": "{color.neutral.75}"
+      "$value": "{color.neutral.50}"
     }
   },
   "text": {
     "heading": {
       "$type": "color",
-      "$value": "{color.neutral.900}"
+      "$value": "{color.neutral.950}"
     },
     "default": {
       "$type": "color",
-      "$value": "{color.neutral.800}"
+      "$value": "{color.neutral.850}"
     },
     "secondary": {
       "$type": "color",
@@ -225,7 +225,7 @@
       },
       "base": {
         "$type": "color",
-        "$value": "{color.neutral.800}"
+        "$value": "{color.neutral.850}"
       },
       "primary-event": {
         "$type": "color",
@@ -351,7 +351,7 @@
     "on-color": {
       "base": {
         "$type": "color",
-        "$value": "{color.neutral.50}"
+        "$value": "{color.neutral.10}"
       },
       "secondary": {
         "$type": "color",
@@ -426,7 +426,7 @@
     },
     "on-color": {
       "$type": "color",
-      "$value": "{color.neutral.50}"
+      "$value": "{color.neutral.10}"
     },
     "feedback": {
       "error": {
@@ -538,7 +538,7 @@
   "shadow": {
     "color": {
       "$type": "color",
-      "$value": "{color.neutral.900}",
+      "$value": "{color.neutral.950}",
       "$description": "Color base de las sombras; se combina con shadow.subtle/default/strong."
     },
     "subtle": {

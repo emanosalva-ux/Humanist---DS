@@ -79,7 +79,7 @@ Por ahora la app es solo Desktop.
 
 ## Tokens relacionados
 
-Fuente: `tokens/size/` y `tokens/breakpoints/`; clases `p-N`, `gap-N`, `w-N`, `size-N`… y variantes `screen-<nombre>:`. En Paper se importan desde `build/tokens/paper-tokens.json`.
+Fuente: `tokens/size/` y `tokens/breakpoints/`; clases `p-N`, `gap-N`, `w-N`, `size-N`… y variantes `screen-<nombre>:`. En Paper se importan desde `build/tokens/semantic.css` con `/sync-paper`.
 
 ## Do / Don't
 
