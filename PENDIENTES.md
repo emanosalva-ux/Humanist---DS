@@ -74,7 +74,7 @@ Cada uno tiene una nota `DS/Notas` tipo Provisional en la página `↳ Motivos d
 
 - [ ] Empezar los componentes en React (a la espera de aviso). Antes, decidir TypeScript: Storybook avisa de que TypeScript 7 no trae la API que usa para leer las props; hay que añadir `typescript@^6`.
 - [ ] Cargar `build/tokens/theme.css` (Tailwind 4) en el preview cuando haya componentes.
-- [ ] Publicar Storybook (por ejemplo, GitLab Pages) y rellenar `storybook:` en los metadatos de cada elemento.
+- [ ] Comprobar la primera publicación de Storybook en GitLab Pages (Deploy › Pages: dirección y quién tiene acceso) y rellenar `storybook:` en los metadatos de cada elemento con su enlace.
 - [ ] Decidir si `design/copy/` y `docs/ux/` (documentación de producto, no del sistema) entran en Storybook. Hoy quedan fuera, igual que `_element-template/`.
 
 ### Paper sustituye a Paper
